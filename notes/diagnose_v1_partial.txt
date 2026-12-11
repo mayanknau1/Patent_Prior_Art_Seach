@@ -1,0 +1,41 @@
+case              BM25  agent  judged?  gold  best  verdict
+16905891_c1          1      1      yes   5.0   5.0  ok
+16066067_c10         1      6      yes   0.0   2.0  ok (worse than BM25)
+14729691_c1          -      -       no     -   6.0  SEARCH MISS
+16529534_c16         9      4      yes   3.0   5.0  ok
+15005954_c14         3      3      yes   4.0   6.0  ok
+15005954_c14         2      2      yes   4.0   6.0  ok
+15005954_c14         1      1      yes   6.0   6.0  ok
+15678438_c5          9      1      yes   4.0   4.0  ok
+15678438_c5          -      7      yes   0.0   4.0  ok
+17137390_c10         1      1      yes   4.0   4.0  ok
+17137390_c10         2      2      yes   3.0   4.0  ok
+14977515_c31         -     27       no     -   4.0  SEARCH MISS
+14977515_c31         -     11      yes   0.0   4.0  JUDGE MISS
+15063901_c19         6      9      yes   0.0   3.0  ok (worse than BM25)
+15063901_c19         -      -       no     -   3.0  SEARCH MISS
+14773730_c7          2      1      yes   5.0   5.0  ok
+16639761_c10         1      3      yes   4.0   6.0  ok (worse than BM25)
+14690559_c4          -      -       no     -   5.0  SEARCH MISS
+14690559_c4          -      -       no     -   5.0  SEARCH MISS
+14690559_c4          -      -       no     -   5.0  SEARCH MISS
+16214502_c10         4      1      yes   4.0   4.0  ok
+17485420_c1          -     31       no     -   6.0  SEARCH MISS
+17485420_c1          6      3      yes   4.0   6.0  ok
+17485420_c1         14      5      yes   2.0   6.0  ok
+14725463_c7          1      1      yes   6.0   6.0  ok
+13907313_c15         -      -       no     -   2.0  SEARCH MISS
+16195392_c17         -      -       no     -   3.0  SEARCH MISS
+16195392_c17         2      2      yes   2.0   3.0  ok
+15264805_c22         2      2      yes   5.0   5.0  ok
+17629809_c11         3      3      yes   3.0   5.0  ok
+17629809_c11         1      1      yes   5.0   5.0  ok
+14234583_c10        10     26       no     -   5.0  SEARCH MISS  <-- BM25 had it, agent lost it
+17573169_c15         1      2      yes   5.0   5.0  ok (worse than BM25)
+14865565_c14         1      2      yes   3.0   5.0  ok (worse than BM25)
+
+Summary (one count per examiner patent):
+  ok                       18
+  SEARCH MISS              10
+  ok (worse than BM25)     5
+  JUDGE MISS               1

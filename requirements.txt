@@ -1,0 +1,8 @@
+langgraph>=1.0
+langchain-core
+langchain-openai
+rank_bm25
+pandas
+pyarrow
+huggingface_hub
+python-dotenv

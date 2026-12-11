@@ -1,0 +1,25 @@
+Invention: PLUG CONNECTOR
+
+Features: {'problem': 'Provides a mechanically robust and precisely aligned plug connector that accommodates a larger printed circuit board area for more contacts while preventing misalignment and damage during mating with a socket connector.', 'features': ['An insulative housing comprising a main body, a forward‑projecting reinforcement, and a pair of baffle plates.', 'A printed circuit board (PCB) that is partially received in the housing and extends forward beyond the reinforcement.', 'The reinforcement is designed to wrap around the PCB, offering strain‑relief and structural support.', 'The front end of the PCB exposed outside the main body has a horizontal width greater than that of the reinforcement, allowing a larger contact area.', 'A limiting groove formed between each baffle plate and the PCB that guides and aligns the plug connector during mating with a socket connector.']}
+Queries: ['reinforced PCB plug connector with alignment groove', 'insulative housing strain relief PCB plug mating guide', 'wide front PCB contact plug with baffle plates', 'plug connector reinforcement wraps PCB for structural support', 'reinforced printed circuit board plug with guide groove', 'insulative housing strain‑relief PCB connector alignment', 'wide‑front PCB plug reinforcement baffle plates', 'structural support plug connector PCB extending beyond reinforcement']
+
+Top 10:
+  US10205256  score=5.0  Plug and electrical connector component  <-- examiner cited
+  US8834185  score=3.0  Electrical connector assembly with compact configuration
+  US20120175969  score=3.0  Wireless Power and Data Transfer Device for Harsh and Extrem
+  US8371709  score=3.0  Multipurpose hand lamp and electric cigar lighter assembly
+  US20080186667  score=3.0  Cabling for Rack-Mount Devices
+  US20080073193  score=3.0  Detect switch having an improved moveable contact
+  US8172596  score=2.0  Electrical connector with sacrificial appendage
+  US7619901  score=2.0  Integrated structures and fabrication methods thereof implem
+  US20140217813  score=2.0  POWER SUPPLY CONNECTOR, VEHICLE, AND METHOD FOR IDENTIFYING 
+  US20120064758  score=1.0  HDMI Plug and Cable Assembly
+
+Report:
+ **Prior‑Art Summary (≈130 words)**  
+
+The closest earlier patents are US 10,205,256 (“Plug and electrical connector component”), US 8,834,185 (“Electrical connector assembly with compact configuration”), US 2012/0175969 (“Wireless power and data transfer device”), US 8,371,709 (“Multipurpose hand‑lamp and lighter assembly”), and US 2008/0186667 (“Cabling for rack‑mount devices”).  
+
+All of these disclose an insulating housing that holds a printed‑circuit‑board (PCB) that projects forward, and some include baffle or shielding plates. US 10,205,256 even shows a forward‑extending PCB inside the housing.  
+
+What the new “Plug Connector” adds that the prior art does not teach is: (1) a forward‑projecting reinforcement that wraps around the PCB, (2) a deliberate width relationship where the PCB’s front edge is wider than the reinforcement, and (3) a limiting groove formed between a baffle plate and the PCB to guide mating with a socket. These three features together appear to be novel over the cited references.

@@ -1,0 +1,1303 @@
+[
+ {
+  "case_id": "16905891_c1",
+  "application_number": "16905891",
+  "claim_number": 1,
+  "title": "PLUG CONNECTOR",
+  "abstract": "ABSTRACT A plug connector includes: an insulative housing including a main body, a reinforcement projecting forward from the main body, and a pair of baffle plates; and a printed circuit board partially received in the insulative housing, the printed circuit board extending forward from the main body and beyond the reinforcement, the reinforcement wrapping on the printed circuit board, wherein a width of a front end of the printed circuit board exposed outside the main body in a horizontal direction is greater than a width of the reinforcement, and a limiting groove is formed between the baffle plate and the printed circuit board for guiding the plug connector to mate with a socket connector. Page 9 of 9",
+  "claim": "1. A plug connector comprising: an insulative housing including a main body, a reinforcement projecting forward from the main body, and a pair of baffle plates; and a printed circuit board partially received in the insulative housing, the printed circuit board extending forward from the main body and beyond the reinforcement, the reinforcement wrapping on the printed circuit board, wherein a width of a front end of the printed circuit board exposed outside the main body in a horizontal direction is greater than a width of the reinforcement, and a limiting groove is formed between the baffle plate and the printed circuit board for guiding the plug connector to mate with a socket connector.",
+  "gold": [
+   "US10205256"
+  ],
+  "silver": [
+   "US8834185"
+  ],
+  "candidates": [
+   "US10806274",
+   "US8834185",
+   "US20090125196",
+   "US10205256",
+   "US10536722",
+   "US20150364371",
+   "US9111419",
+   "US20190064983"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "16066067_c10",
+  "application_number": "16066067",
+  "claim_number": 10,
+  "title": "ORGANIC ELECTROLUMINESCENCE DISPLAY DEVICE AND DRIVING METHOD THEREOF",
+  "abstract": "ABSTRACTABST 16066067 1 4 2018-06-26 Abstract Image data having parts that change in sine wave shape or cosine wave shape in the horizontal direction and the vertical direction is used as current measurement patterns. A current measuring unit (22) measures current flowing in a power source line (16) from all of organic EL elements included in a display unit (11). A current distribution pattern generating unit (24) generates a current distribution pattern by performing a two-dimensional inverse discrete Fourier transform on a plurality of current values measured when the current measurement patterns are displayed in order. An image signal correcting unit (27) corrects an image signal (V 1 ) on the basis of the current distribution pattern and a cumulative added value of an image signal. Accordingly, the extent of performance degradation of the organic EL elements is estimated, and uneven brightness in the display screen is prevented. 23",
+  "claim": "10. [Claim 10] The organic electroluminescence display device according to claim 9, wherein the current measuring unit is configured to measure current flowing in the power source line from a cathode terminal common to all of the organic electroluminescence elements included in the display unit.",
+  "gold": [
+   "US20170193920"
+  ],
+  "silver": [
+   "US20170243539"
+  ],
+  "candidates": [
+   "US20170193920",
+   "US20170235638",
+   "US20170206604",
+   "US20030177074",
+   "US20050197894",
+   "US20130207965",
+   "US20170243539",
+   "US20170293748"
+  ],
+  "parent_claims": "An organic electroluminescence display device comprising: a display unit including a plurality of scanning lines, a plurality of data lines, a power source line, and a plurality of pixel circuits, each of the plurality of pixel circuits including an organic electroluminescence element; a driving circuit configured to drive the plurality of scanning lines and the plurality of data lines; a current measuring unit configured to measure current flowing in the power source line from a plurality of the organic electroluminescence elements; a current distribution pattern generating unit configured to generate a current distribution pattern on the basis of a plurality of current values measured by the current measuring unit in a case that a plurality of current measurement patterns that are predetermined are displayed in order; and an image signal correcting unit configured to correct an image signal on the basis of the current distribution pattern, wherein the plurality of current measurement patterns are image data, the image data including parts that change periodically in a horizontal direction and a vertical direction; and the current distribution pattern generating unit is configured to generate the current distribution pattern by carrying out operations on the plurality of current values in accordance with periodic changes in the plurality of current measurement patterns.\nThe organic electroluminescence display device according to claim 1, wherein the current measuring unit is configured to measure current flowing in the power source line from a cathode terminal common to a plurality of the organic electroluminescence elements; and the image signal correcting unit is configured to correct the image signal, based on a current distribution pattern generated, based on a plurality of current values measured by the current measuring unit.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14729691_c1",
+  "application_number": "14729691",
+  "claim_number": 1,
+  "title": "ENDPOINT TRAFFIC PROFILING FOR EARLY DETECTION OF MALWARE SPREAD",
+  "abstract": "ABSTRACT According to one exemplary embodiment, a method for detecting ma l ware in a network  stream to at least one host computer is provided. The method may include initializing a browser  profile corresponding with a first website having a first website source and a first plurality of  content features. The method may include recording the first plurality of content features and a  trusted source based on the first website source. The method may include scanning the network  stream for a second content feature within a second plurality of content features associated with a  second website. The method may include determining if the second content feature matches a  first content feature. The method may include determining if the second plurality of content  features is consistent with the first plurality of content features. The method may include  determining if a second website source matches the trusted source. The method may include  generating an alert. CA920140028US2 Page 19 of 19",
+  "claim": "1. A method for detecting malware in a network stream to at least one host computer, the method comprising: initializing a browser profile corresponding with a first website having a first website source and a first plurality of content features; recording in the browser profile the first plurality of content features and a trusted source based on the first website source; scanning the network stream to the at least one host computer for a second content feature within a second plurality of content features associated with a second website; determining if the second content feature matches a first content feature within the first plurality of content features recorded in the browser profile based on finding the second content feature while scanning the network stream; determining if the second plurality of content features is consistent with the first plurality of content features based on determining the second content feature matches the first content feature; determining if a second website source associated with the second website matches the trusted source based on determining that the second plurality of content features is consistent with the first plurality of content features; and generating an alert based on determining that the second plurality of features is inconsistent with the first plurality of content features or the second website source does not match the trusted source.",
+  "gold": [
+   "US20080172741"
+  ],
+  "silver": [
+   "US20150033340"
+  ],
+  "candidates": [
+   "US20080090323",
+   "US8972961",
+   "US20030026250",
+   "US20130095924",
+   "US20150033340",
+   "US20130039570",
+   "US20090235241",
+   "US20080172741"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "16529534_c16",
+  "application_number": "16529534",
+  "claim_number": 16,
+  "title": "GROUP-BASED HYBRID AUTOMATIC REPEAT REQUEST (HARQ) ACKNOWLEDGEMENT FEEDBACK",
+  "abstract": "ABSTRACT OF T H E DISCLOSURE  A method can include receiving one or more downlink control informations (DC I s) that are associated with first downlink transmissions belonging to a first hybrid automatic repeat request acknowledgement (HARQ-ACK) feedback group at a user equipment (UE) in a wireless communication system, receiving a first request that indicates a first group index (GI) of the first HARQ-ACK feedback group and a first HARQ-ACK transmission opportunity (Tx O P), and transmitting first acknowledge bits for acknowledging receptions of downlink transmissions belonging to the first HARQ-ACK feedback group over the first HARQ-ACK Tx O P indicated by the first request.     25  MediaTek Customer No.: 138220  MediaTek Docket No.: MTK I -19-0510U S /523194U S",
+  "claim": "16. The method of claim 12, wherein the first request is one of the first DCIs that are associated with the first downlink transmissions belonging to the first HARQ-ACK feedback group, and indicates a physical uplink control channel (PUCCH) transmission as the first HARQ- ACK TxOP.",
+  "gold": [
+   "US20190230685"
+  ],
+  "silver": [
+   "US20190230691"
+  ],
+  "candidates": [
+   "US20150144409",
+   "US20190230691",
+   "US20180328289",
+   "US20180053792",
+   "US20190230685",
+   "US20160146616",
+   "US20110057926",
+   "US20170262725"
+  ],
+  "parent_claims": "A method, comprising: transmitting one or more first downlink control informations (DCIs) each associated with first downlink transmissions belonging to a first hybrid automatic repeat request acknowledgement (HARQ-ACK) feedback group from a base station (BS) in a wireless communication system; transmitting a first request indicating a first group index (GI) of the first HARQ-ACK feedback group and a first HARQ-ACK TxOP; and receiving first acknowledge bits for acknowledging receptions of downlink transmissions belonging to the first HARQ-ACK feedback group over the first HARQ-ACK TxOP indicated by the first request.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15005954_c14",
+  "application_number": "15005954",
+  "claim_number": 14,
+  "title": "INTRASCLERAL SHUNT PLACEMENT",
+  "abstract": "ABSTRACTABST 15005954 1 3 2016-01-25 2016-01-25 084988-0127                                                                PATENT  INTRASCLERAL SHUNT PLACEMENT Abstract Glaucoma can be treated by implanting an intraocular shunt into an eye. The eye has an  anterior chamber and sclera. A shunt can be placed into the eye to establish fluid communication  from the anterior chamber of the eye through the sclera. -  38  - SVG 15005954.01-25-2016.IJUOLKSGPXXIFW3.ABST.1.8.300.3120.405.3149.svg 0.097 0.35 Chemistry Black and white 69773713-1 084988 0127",
+  "claim": "14. The method of Claim 13, wherein the positioning comprises positioning the outlet end in the slit.",
+  "gold": [
+   "US8852136",
+   "US9610195",
+   "US9271869"
+  ],
+  "silver": [
+   "US20060155300",
+   "US20040102729"
+  ],
+  "candidates": [
+   "US20100299401",
+   "US8852136",
+   "US20060155300",
+   "US20040102729",
+   "US8443382",
+   "US9560053",
+   "US9610195",
+   "US9271869"
+  ],
+  "parent_claims": "A method comprising inserting an intraocular shunt through a cornea of an eye, and positioning an outlet end of the shunt in a channel formed within sclera and an inlet end of the shunt in an anterior chamber of the eye.\nThe method of Claim 11, further comprising, from within the anterior chamber, forming a slit in sclera.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15678438_c5",
+  "application_number": "15678438",
+  "claim_number": 5,
+  "title": "STACKED IMAGE SENSOR PIXEL CELL WITH DYNAMIC RANGE ENHANCEMENT AND SELECTABLE SHUTTER MODES AND IN-PIXEL CDS",
+  "abstract": "ABSTRACT  A pixel cell has a photodiode, a transfer transistor, a reset transistor, a dynamic range enhancement capacitor, a capacitor control transistor, an amplifier transistor in a source follower configuration and a rolling shutter row select transistor and a readout circuit block.  The photodiode, a transfer transistor, a reset transistor, dynamic range enhancement capacitor, capacitor control transistor, amplifier transistor and rolling shutter row select transistor are disposed within a first substrate of a first semiconductor chip for accumulating an image charge in response to light incident upon the photodiode. The readout circuit block may be partially disposed within a second substrate of a second semiconductor chip and partially disposed within the first substrate wherein the readout circuit block comprises optionally selectable rolling shutter and global shutter readout modes through the use of computer programmable digital register settings. The global shutter readout mode provides in-pixel correlated double sampling.     34  Docket : 1065- 0 7UA  5  10  15",
+  "claim": "5. The pixel cell of claim 1, wherein the selected readout mode is determined by the status of a selectable state register setting within an image sensor.",
+  "gold": [
+   "US20130107093",
+   "US20070035649"
+  ],
+  "silver": [
+   "US20140239152"
+  ],
+  "candidates": [
+   "US20130107093",
+   "US20140239152",
+   "US7924854",
+   "US20070035649",
+   "US8421752",
+   "US20130059583",
+   "US20050278054",
+   "US20160142211"
+  ],
+  "parent_claims": "A pixel cell, comprising: a first substrate having a front surface and a back surface; a set of transfer transistors, each coupled to respective photodiodes and sharing floating drains, disposed within a first substrate for accumulating and transferring an image charge in response to light incident upon the photodiodes; a reset transistor, a dynamic range enhancement capacitor, a capacitor control transistor, an amplifier transistor in a source follower configuration and a rolling shutter row select transistor disposed within the first substrate for converting the image charge to an image signal and for coupling it out of the first substrate when a rolling shutter readout mode is selected; a global shutter readout circuit block disposed within a second substrate stacked upon the front surface of the first substrate for coupling out the image signal through the second substrate when a global shutter readout mode is selected; and an inter-chip electrical interconnect which directly couples the source of the amplifier transistor to the global shutter readout circuit block.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17137390_c10",
+  "application_number": "17137390",
+  "claim_number": 10,
+  "title": "CAP ASSEMBLY AND SECONDARY BATTERY",
+  "abstract": "ABSTRACT The disclosure relates to a cap assembly and a secondary battery. The cap assembly includes: a cap plate including a main portion and a convex portion, the main portion including a first surface, a second surface and an electrode lead-out hole; an electrode terminal including an extension portion that extends beyond a hole wall of the electrode lead-out hole and extends in a circumferential direction of the electrode lead-out hole to form a ring structure, and the extension portion is arranged on a side of the first surface away from the second surface; and a sealing ring at least partially disposed between the extension portion and the main portion. The convex portion is dispos e d on the second surface and around the electrode lead-out hole, and a top surface of the convex portion extends out of the second surface. 23",
+  "claim": "10. The cap assembly according to claim 5, wherein a portion of the sealing ring between the electrode terminal and the main portion has a maximum compression S, and there is a maximum thickness H between a bottom wall of the recess and the top surface, wherein S = kH, and 0<k<1.",
+  "gold": [
+   "US20170040579",
+   "US20120070705"
+  ],
+  "silver": [
+   "US20190006639"
+  ],
+  "candidates": [
+   "US20110229228",
+   "US20110032785",
+   "US20190006639",
+   "US20200221217",
+   "US20170040579",
+   "US20120070705",
+   "US20200127446",
+   "US20120179868"
+  ],
+  "parent_claims": "A cap assembly for a secondary battery, comprising: a cap plate comprising a main portion and a convex portion, wherein the main portion comprises a first surface and a second surface that are disposed opposite to each other in a thickness direction of the main portion and an electrode lead-out hole passing through the first surface and the second surface; an electrode terminal configured to connect to the main portion and cover the electrode lead-out hole, wherein the electrode terminal comprises an extension portion that is configured to extend beyond a hole wall of the electrode lead-out hole in a radial direction of the electrode lead-out hole, the extension portion is configured to extend in a circumferential direction of the electrode lead-out hole to form a ring structure, and the extension portion is arranged on a side of the first surface away from the second surface; and a sealing ring which is at least partially disposed between the extension portion and the main portion to seal the electrode lead-out hole, wherein the convex portion is disposed on the second surface and around the electrode lead-out hole, and a top surface of the convex portion is configured to extend out of the second surface.\nThe cap assembly according to claim 1, wherein the cap assembly further comprises a fixing component, the fixing component is configured to be welded to the cap plate and form a welding zone, and along the radial direction, the convex portion is configured to exceed the welding zone or the convex portion is configured to be flush with an outermost boundary of the welding zone.\nThe cap assembly according to claim 4, wherein the cap plate comprises a recess surrounding the electrode lead-out hole, the fixing component is configured to be welded to a side wall of the recess, a section of the main portion outside of the recess has a maximum thickness D, and there is a maximum thickness H between a bottom wall of the recess and the top surface, wherein 0.4 H/D 0.9.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14977515_c31",
+  "application_number": "14977515",
+  "claim_number": 31,
+  "title": "PROJECTION DEVICE",
+  "abstract": "ABSTRACTABST  14977515  1  1   2015-12-21   NAGAI & ASSOCIATES  00/ 08133(FP 08 1351PUS,EP)  ABS T RACT  A projectiondevice includes: a plate shapedmember that is thermally conductive; a light emitting element that is disposed upon the plate shaped mem ber and emits light; a bending 5 member that bends light from the light emitting element into an orientation parallel to the plate shaped member; a modulation element that modulates light bent by the bending member; and a polarized light separation element that bends light modulated by the modulation element into an orientation 10 going away from the plate shaped member.  159",
+  "claim": "31. The electronic device according to claim 18, further comprising: a display that displays information, wherein: the control unit controls the display to turn off when the projector projects the projection image.",
+  "gold": [
+   "US20060291851",
+   "US20070242229"
+  ],
+  "silver": [
+   "US6979085",
+   "US20010007469"
+  ],
+  "candidates": [
+   "US20060291851",
+   "US6979085",
+   "US20060235785",
+   "US20110188597",
+   "US20080243082",
+   "US20090109426",
+   "US20010007469",
+   "US20070242229"
+  ],
+  "parent_claims": "An electronic device, comprising: a projector that projects a projection image; an image sensor that captures a photography image; and an illumination unit that includes an illumination optical system and emits an illumination light by light from a light source when the image sensor captures the photography image, wherein: the illumination unit does not emit the illumination light when the projector projects the projection image.\nThe electronic device according to claim 15, further comprising: a control unit, which is implemented by a processor, that controls the projector and the illumination unit.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15063901_c19",
+  "application_number": "15063901",
+  "claim_number": 19,
+  "title": "DIFFERENT HDD GAP ARCHITECTURE TO REDUCE UPSTREAM PREHEAT FOR HIGH-DENSITY STORAGE",
+  "abstract": "ABSTRACT  Systems, methods and computer-readable media for reducing upstream preheat for high-density hard disk drive storage. A system can include first and second rows of storage devices installed in a storage rack, the first and second rows having a first distance between consecutive storage devices. The second row can be located behind the first row and farther away from a source of an airflow than the first row. The system can monitor a temperature associated with the second row and when the temperature rises above a threshold, the system can remove a storage device from the first row. The system can then adjust placement within the first row such that the remaining devices have a second, larger distance between each other to increase ai r flow to storage devices in the second row and reduce system impedance.  27",
+  "claim": "19. The method of claim 18, wherein the first row, the second row, and the third row are each capable of housing a same maximum number of storage devices.",
+  "gold": [
+   "US9141156",
+   "US8582299"
+  ],
+  "silver": [],
+  "candidates": [
+   "US9363672",
+   "US9141156",
+   "US20090089658",
+   "US20130158927",
+   "US20040193649",
+   "US20080120312",
+   "US20110234384",
+   "US8582299"
+  ],
+  "parent_claims": "A method comprising: installing a first group of storage devices in a first row of a rack such that any two consecutive storage devices of the first group of storage devices have a first distance between each other; installing a second group of storage devices in a second row of the rack such that any two consecutive storage devices of the second group of storage devices have the first distance between each other, the second row being behind the first row and farther away from a source of an airflow than the first row; installing a third group of storage devices in a third row of the rack such that any two consecutive storage devices of the third group of storage devices have the first distance between each other, the third row being behind the second row and farther away from the source of the airflow than the second row; monitoring a first temperature associated with the second group of storage devices; when the first temperature rises above a first threshold: removing a first storage device from the first group of storage devices in the first row; and adjusting placement, within the first row, of first remaining storage devices of the first group of storage devices in the first row such that any two consecutive storage devices of the first remaining storage devices of the first row have a second distance between each other, the second distance being larger than the first distance; monitoring a second temperature associated with the third group of storage devices; and when the second temperature rises above a second threshold: removing a second storage device from the second group of storage devices in the second row; and adjusting placement, within the second row, of second remaining storage devices of the second group of storage devices in the second row such that any two consecutive storage devices of the second remaining storage devices of the second row have a third distance between each other, the third distance being larger than the first distance and being equal to or smaller than the second distance.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14773730_c7",
+  "application_number": "14773730",
+  "claim_number": 7,
+  "title": "METHOD FOR TRANSMITTING AND RECEIVING INFORMATION FOR INTERFERENCE CANCELLATION, AND APPARATUS THEREFOR",
+  "abstract": "ABSTRACT A method for receiving interference information for interference cancellation of a user equipment (UE) includes receiving a multi-user downlink (DL) control channel including cyclic redundancy check (CRC) parity bits scrambled by a multi-user identifier (ID), from a base station (BS), wherein the multi-user DL control channel includes control information for each of a plurality of transport blocks (TBs) to be transmitted through a plurality of layers, and the TBs are configured to be transmitted to other U E s in a multi-user group, and decoding TBs to be transmitted to other UEs in the multi-user group using the control information.  4  Attorney Docket No. 2101-70204",
+  "claim": "7. [Claim 7] The method according to claim 1, wherein the TBs configured to be transmitted to the other UEs are used by the UE for interference cancellation and not transmitted to a higher layer of the UE.",
+  "gold": [
+   "US20120113794"
+  ],
+  "silver": [
+   "US20130114577"
+  ],
+  "candidates": [
+   "US20070162944",
+   "US10061009",
+   "US20130176398",
+   "US20110275320",
+   "US20090327275",
+   "US20130114577",
+   "US20120113794",
+   "US20100008038"
+  ],
+  "parent_claims": "A method for receiving interference information for interference cancellation of a user equipment (UE), the method comprising: receiving a multi-user downlink (DL) control channel with cyclic redundancy check (CRC) parity bits scrambled by a multi-user identifier (ID), from a base station (BS), wherein the multi-user DL control channel includes control information for each of a plurality of transport blocks (TBs) to be transmitted through a plurality of layers, and the TBs are configured to be transmitted to other UEs in a multi-user group; and decoding the TBs to be transmitted to the other UEs in the multi-user group using the control information.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16639761_c10",
+  "application_number": "16639761",
+  "claim_number": 10,
+  "title": "TOUCH PANEL AND DISPLAY DEVICE THEREOF",
+  "abstract": "ABSTRACT A touch panel and a display device thereof are provided, including a first metal layer, an insulating layer, and a second metal layer. The second metal layer includes a plurality of first metal lines and a plurality of second metal lines, and the first metal lines and the second metal lines are interlaced with each other to form a mesh pattern. The insulating layer is disposed with a via hole, and the first metal layer is electrically connected to the second metal layer through the via hole. A dummy pattern is disposed in a non-functional area of the first metal layer. 15",
+  "claim": "10. The touch panel according to claim 1, wherein a material of the insulating layer is a transparent material.",
+  "gold": [
+   "US20180173346"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20040257208",
+   "US20150188774",
+   "US20060230289",
+   "US8453717",
+   "US20130310942",
+   "US20070174660",
+   "US20180173346",
+   "US20110083705"
+  ],
+  "parent_claims": "A touch panel, comprising a first metal layer, an insulating layer, and a second metal layer, wherein the second metal layer comprises a plurality of first metal lines and a plurality of second metal lines, and the first metal lines and the second metal lines are interlaced with each other to form a mesh pattern, and wherein the insulating layer is disposed with a via hole, the first metal layer is electrically connected to the second metal layer through the via hole, and a dummy pattern is disposed in a non-functional area of the first metal layer.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14690559_c4",
+  "application_number": "14690559",
+  "claim_number": 4,
+  "title": "System and Method for Detecting And Controlling Transmission Devices",
+  "abstract": "ABSTRACT A method of detecting, controlling and managing transmission of a transmitting device within a facility is disclosed. The method involves transmitting information to the transmission device, detecting a response transmission from the transmission device by a least one transmission detection facility, extracting identification information associated with the transmission device in response to the transmitted information; and determining a location of the transmission device based on the response transmission received by the at least one received transmission detection facility, wherein the response transmissions are sorted by the identification information, determining an allowability of the located transmission device with the set area and interacting and manipulating transmission of the detected transmitting device .",
+  "claim": "4. The device of claim 1, wherein said processor transmits an identification code to each of the plurality of transmission devices.",
+  "gold": [
+   "US20070206542",
+   "US20060105758",
+   "US7533188"
+  ],
+  "silver": [
+   "US20040009778"
+  ],
+  "candidates": [
+   "US20130174396",
+   "US20070206542",
+   "US20060105758",
+   "US20030179825",
+   "US20040009778",
+   "US7533188",
+   "US20050020223",
+   "US20120089950"
+  ],
+  "parent_claims": "A device for determining operation of each of a plurality of wireless transmission devices, said device comprising: a processor, receiving information regarding said plurality of wireless transmission devices within an area, said wireless transmission devices being in one of an active state and a stand-by state; establishing a schedule based on a number of said plurality of wireless transmission devices, wherein each of the plurality of devices is assigned a scheduled response window; providing an interrogation signal to said plurality of wireless devices; receiving transmissions from each of the plurality of wireless devices during from said assigned response window, wherein said scheduled response window is determined from said interrogation signal; determining an allowability of a corresponding one of the plurality of transmission devices based at least on an identification of said transmission device, said allowability being one of authorized and unauthorized; identifying said plurality of transmission devices being unauthorized; and causing said unauthorized transmission devices to be denied further communication.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16214502_c10",
+  "application_number": "16214502",
+  "claim_number": 10,
+  "title": "COMPACT PHOTONIC DEVICES",
+  "abstract": "ABSTRACTABST  16214502  1  1  2018-12-10    Abstract A photonic device for splitting optical beams includes an input port configured to receive an input beam having an input power, a power splitter including perturbation segments arranged in a first region and a second region of a guide material having a first refractive index, each segment having a second refractive index, wherein the first region is configured to split the input beam into a first beam and a second beam, wherein and the second region is configured to separately guide the first and second beams, wherein the first refractive index is greater than the second refractive index, and output ports including first and second output ports connected the power splitter to respectively receive and transmit the first and second beams.     30  M ERL-3159  Koji m a et al.",
+  "claim": "10. The photonic device of claim 9, wherein the top and bottom layers are silicon dioxide layers.",
+  "gold": [
+   "US7433562"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20170310804",
+   "US20030041871",
+   "US7433562",
+   "US20030045780",
+   "US20190000477",
+   "US7205775",
+   "US20050029867",
+   "US20050099865"
+  ],
+  "parent_claims": "A photonic device for splitting optical beams, comprising: an input port configured to receive an input beam having an input power; a power splitter including perturbation segments arranged in afirst region and a second region qf a guide material having a first refractive index, each segment having a second refractive index, wherein thefirst region is configured to split the input beam into a first beam and a second beam, wherein and the second region is configured to separately guide the first and second beams, wherein the first refractive index is greater than the second refractive index; and output ports including first and second output ports connected the power splitter to respectively receive and transmit the first and second beams.\nThe photonic device of claim 1, further comprises top and bottom layers, wherein the top and bottom layers having a third refractive index are configured to sandwich the input port, the power splitter and the output ports, wherein the first refractive index is greater than the third refractive index.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17485420_c1",
+  "application_number": "17485420",
+  "claim_number": 1,
+  "title": "GATE-LAST FERROELECTRIC FIELD EFFECT TRANSISTOR AND MANUFACTURING METHOD THEREOF",
+  "abstract": "ABSTRACT  A gate-last ferroelectric field effect transistor includes a substrate, isolation regions, a gate structure, a side wall spacer, source and drain regions, a first metal silicide layer and an interlayer dielectric layer which are sequentially arranged from bottom to top; the present disclosure further provides a manufacturing method of a gate-last ferroelectric field effect transistor; according to structural characteristics of the gate-last ferroelectric field effect transistor and crystalline characteristics of a hafnium oxide-based ferroelectric film, a dummy gate is first introduced in a manufacturing process of the gate-last ferroelectric field effect transistor; afterwards, high-temperature annealing is performed to make sure that an unannealed hafnium oxide-based film is crystallized to form a ferroelectric phase; finally the dummy gate is removed and a gate electrode layer is deposited to meet performance requirements of the gate-last ferroelectric field effect transistor; and the gate-last ferroelectric field effect transistor has an excellent application prospect.     28  Attorney Docket No. XTDX 020 1NUS  Customer No. 75,866",
+  "claim": "1. A ferroelectric field effect transistor, comprising: a substrate; isolation regions symmetrically arranged at two ends of the substrate, wherein upper surfaces of the isolation regions are not lower than an upper surface of the substrate, and bottom surfaces of the isolation regions are higher than that of the substrate; a gate structure arranged at a middle part of the upper surface of the substrate; a side wall spacer arranged outside the gate structure, wherein an inner surface of the side wall spacer is closely attached to the gate structure; source and drain regions, comprising a source region and a drain region which are formed by extending from inner sides of the isolation regions to the middle part of the substrate, wherein upper surfaces of the source region and the drain region are flush with the upper surface of the substrate, and bottom surfaces of the source region and the drain region are higher than those of the isolation regions; a first metal silicide layer formed by extending from the inner sides of the isolation regions to the side wall spacer, wherein an upper surface of the first metal silicide layer is higher than that of the substrate, a bottom surface of the first metal silicide layer is higher than those of the source and drain regions, and the first metal silicide layer is shorter than the source and drain regions; and an interlayer dielectric layer formed by extending from outer sides of the isolation regions to the side wall spacer, wherein an upper surface of the interlayer dielectric layer is flush with that of the side wall spacer, and a lower surface of the interlayer dielectric layer is closely attached to the upper surfaces of the isolation regions and the first metal silicide layer.",
+  "gold": [
+   "US20050230787",
+   "US20160035856",
+   "US20190348424"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20150271840",
+   "US8206371",
+   "US20060150108",
+   "US20050230787",
+   "US9283334",
+   "US20120011340",
+   "US20160035856",
+   "US20190348424"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "14725463_c7",
+  "application_number": "14725463",
+  "claim_number": 7,
+  "title": "LOOP FASTENING MATERIAL",
+  "abstract": "ABSTRACT A  touch  fastener  loop  material  has  a  non-woven  web  of fi be rs forming  both  a  base 5 and a field of high-tenacity hook-engageable loops extending outward from one broad side of the  base.  The fi be rs are  arranged  with  a  particul arly low  den sit y  whi le maintaining  hook-  engageability  ard use fulness  as a f astening  material. 233 97947.dcc  -  28  -",
+  "claim": "7. '7. The touch fastener loop material of claim 1, wherein the tenacity is at least 5 grams per denier.",
+  "gold": [
+   "US20020160143"
+  ],
+  "silver": [
+   "US20050196583",
+   "US20070178273"
+  ],
+  "candidates": [
+   "US20020075805",
+   "US7587484",
+   "US20050196583",
+   "US7200595",
+   "US20110299422",
+   "US20020160143",
+   "US20020180760",
+   "US20070178273"
+  ],
+  "parent_claims": "A touch fastener loop material comprising a non-woven web of fibers forming both a base and a field of hook-engageable loops of a tenacity of at least 1.1 grams per denier extending outward from one broad side of the base, wherein the fibers are distributed such that the loop material has a Loop Loft Density of between 0.6 and 1.3 gram per cubic inch. 2. The touch fastener loop material of claim 1, wherein the Loop Loft Density is between 0.8 and 1.0. 3. The touch fastener loop material of claim 1, having a Critical Fiber Volume Percentage of between 20 and 60 percent, 4. The touch fastener loop material of claim 1, wherein the fibers are distributed such that the field of loops has a Maximum Fiber Volumetric Ratio of between 5 and 25 percent. 5. The touch fastener loop material of claim 4, wherein the Maximum Fiber Volumetric Ratio is between 10 and 15 percent. . The touch fastener loop material of claim 4, wherein the Maximum Fiber Volumetric Ratio occurs within a lower 30% of an elevation span between the Rising 5% Ratio Elevation and the Falling 5% Ratio Elevation. '7. The touch fastener loop material of claim 1, wherein the tenacity is at least 5 grams per denier. The touch fastener loop material of claim 7, wherein the tenacity is at least 8 grams per denier. 9. The touch fastener loop material of claim 1, having a Peel Strength of at least 500 grams force per inch width when mated with an F1TH725 hook and tested according to ASTM D5170-98, 10. The touch fastener loop material of claim 1, having a Shear Strength of at least 8,000 grams force per square inch when mated with an HTH725 hook and tested according to ASTM D5169-98. 11. The touch fastener loop material of claim 1, having Frazier air permeability of at least 500 feet3/feet2/sec. The touch fastener loop material of claim 1, having an overall thickness of less than about 1.5 millimeters. 13. The touch fastener loop material of claim 1, wherein the web has an overall basis weight of between 20 gsm and 70 gstn. 14. The touch fastener loop material of claim 1, wherein the fibers comprise multicomponent fibers. The touch fastener loop material of claim 14, wherein the multicomponent fibers comprise bicomponent fibers having a sheath of a lower melting temperature than a core within the sheath, and wherein the fibers are bonded within the base by resin of the sheath. 16. The touch fastener loop material of claim 1, further comprising a film permanently bonded to a side of the base opposite the field of loops. 17. The touch fastener loop material of claim 16, wherein the loop material is air- impermeable. 26- 18. The touch fastener loop material of claim 1, consisting essentially of the non- woven web of fibers, bonded together by fused material of the fibers. 19. The touch fastener loop material of claim 1, wherein the base is dimensionally stable. . A touch fastener comprising the loop material of claim 1 and a backing bonded across a surface of the base opposite the field of loops. 21. A touch fastener loop material comprising a non-woven web of fibers forming both a base and a field of hook-engageable loops of a tenacity of at least 1.1 grams per denier extending outward from one broad side of the base, wherein the fibers are distributed such that the field of loops has a Maximum Fiber Volume Ratio of between 5 and 25 percent, and the loop material has a Loop Loft Density of between 0.6 and 1.8 gram per cubic inch. T 2",
+  "is_dependent": true
+ },
+ {
+  "case_id": "13907313_c15",
+  "application_number": "13907313",
+  "claim_number": 15,
+  "title": "Printing System",
+  "abstract": "ABSTRACT  An example method for operating a printing system in accordance with aspects of the present disclosure includes receiving, at a printing unit, a print job, receiving, at the printing unit, a trigger generated by a finishing unit, and initiating the print job based on the generated trigger.",
+  "claim": "15. The system of claim 14, wherein the amount of time the printing unit waits to receive the trigger after the print job is received is set by a user of the printing system.",
+  "gold": [
+   "US20130174703"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20050187938",
+   "US20080137743",
+   "US20070233291",
+   "US20130174703",
+   "US20110244952",
+   "US20060165878",
+   "US20070043565",
+   "US20080179394"
+  ],
+  "parent_claims": "A printing system, comprising: a printing unit to receive a print job; and a controller to control input data generated in response to a trigger from a finishing unit communicatively coupled to the printing unit, the trigger initiating the print job at the printing unit.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16195392_c17",
+  "application_number": "16195392",
+  "claim_number": 17,
+  "title": "SYSTEM AND METHOD FOR REMOTE WIPE",
+  "abstract": "ABSTRACT OF THE DISCLOSURE [0106] A remote wipe message or notification may be sent from a server computer to one or more target client devices associated with a user. A managed container running on a target client device associated with the user and having a managed cache storing content managed by or through the server computer may, in response to the remote wipe message or notification, deleting the managed content or a portion thereof from its managed cache. The managed container may send back an acknowledgement or message to the server computer that it had completed the remote wipe. The remote wipe functionality can avoid having to deal with individual applications running on the client device and therefore can eliminate the complexity of having to deal with individual applications. Furthermore, the remote wipe can be done independently of the local operating system and without affecting non-managed information/applications on the client device.",
+  "claim": "17. The computer program product of claim 15, wherein the deleting the enterprise content from the managed cache of the managed container further comprises deleting an enterprise application associated with the enterprise content from the managed cache of the managed container.",
+  "gold": [
+   "US20140245446",
+   "US20140007222"
+  ],
+  "silver": [
+   "US20060236313",
+   "US10078656"
+  ],
+  "candidates": [
+   "US20170116220",
+   "US20060236313",
+   "US8083669",
+   "US20060247577",
+   "US10078656",
+   "US20140245446",
+   "US20150045617",
+   "US20140007222"
+  ],
+  "parent_claims": "A computer program product comprising a non-transitory computer-readable medium storing instructions translatable by a processor of an apparatus for: receiving enterprise content from an application gateway server computer, the apparatus communicatively connected to the application gateway server computer over a network, the apparatus registered with the application gateway server computer as a client device, the client device having a managed container, the managed container having a managed cache; storing the enterprise content in the managed cache of the managed container; receiving, from the application gateway server computer, a notification to remove the enterprise content from the client device, the notification specifically targeting the client device or a user associated with the client device; and responsive to the notification from the application gateway server computer, deleting the enterprise content from the managed cache of the managed container without using any application associated with the enterprise content.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15264805_c22",
+  "application_number": "15264805",
+  "claim_number": 22,
+  "title": "POLYCRYSTALLINE SILICON THIN FILM TRANSISTOR DEVICE AND METHOD OF FABRICATING THE SAME",
+  "abstract": "ABSTRACT  A method of fabricating a polycrystalline silicon thin film transistor device includes the following steps. A substrate is provided, and a buffer layer having dopants is formed on the substrate. An amorphous silicon layer is formed on the buffer layer having 5 the dopants. A thermal process is performed to convert the amorphous silicon layer into a polycrystalline silicon layer by means of polycrystalization, and to simultaneously out-diffuse a portion of the dopants in the buffer layer into the polycrystalline silicon layer for adjusting a threshold voltage. The polycrystalline silicon layer is patterned to form an active layer. A gate insulating layer is formed on the active layer. A gate 10 electrode is formed on the gate insulating layer. A source doped region and a drain doped region are formed in the active layer.  20",
+  "claim": "22. The method of fabricating the polycrystalline silicon thin film transistor device according to claim 20, wherein the buffer layer is a single-layer-structure buffer layer.",
+  "gold": [
+   "US8937313"
+  ],
+  "silver": [
+   "US20120049199",
+   "US20060093807"
+  ],
+  "candidates": [
+   "US20100128510",
+   "US20120049199",
+   "US20070119390",
+   "US20060093807",
+   "US9058595",
+   "US8937313",
+   "US20110242050",
+   "US20150269050"
+  ],
+  "parent_claims": "A polycrystalline silicon thin film transistor device, disposed on a substrate, the polycrystalline silicon thin film transistor device comprising: a buffer layer, disposed on the substrate, wherein the buffer layer has dopants; a polycrystalline silicon layer, disposed on the buffer layer, wherein the polycrystalline silicon layer comprises a channel, a source doped region, and a drain doped region, and the source doped region and the drain doped region are respectively located on two sides of the channel; a gate insulating layer, disposed on the polycrystalline silicon layer; and a gate electrode, disposed on the gate insulating layer, and corresponding to the channel of the polycrystalline silicon layer.\nA method of fabricating the polycrystalline silicon thin film transistor device as claimed in claim 13, the method comprising: providing the substrate; forming the buffer layer having dopants on the substrate; forming an amorphous silicon layer on the buffer layer having the dopants; performing a thermal process, to convert the amorphous silicon layer into the polycrystalline silicon layer by means of polycrystalization, and simultaneously to out- diffuse a portion of the dopants in the buffer layer into the polycrystalline silicon layer for adjusting a threshold voltage; patterning the polycrystalline silicon layer to form an active layer; forming the gate insulating layer on the active layer; forming the gate electrode on the gate insulating layer; and forming the source doped region and the drain doped region in the active layer.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17629809_c11",
+  "application_number": "17629809",
+  "claim_number": 11,
+  "title": "USB PORT CAPABILITY ASSIGNMENT",
+  "abstract": "ABSTRACTABST  17629809  1  28  2022-01-25   INTERNATIONAL APPLICATION PUBLISHED UNDER THE PATENT COOPERATION TREATY (PCT)  (19) World Intellectual Property Organization  International Bureau  (43) International Publication Date 08 April 2021 (08.04.2021)  (51) International Patent Classification:  G06F  1/ 26 (2006.01)  (21) International Application Number:  PCT/U S20 19/053803  (22) International Filing Date:  30 September 2019 (30.09.2019)  (25) Filing Language:  (26) Publication Language:  (71) Applicant: HEWLETT-PACKARD DEVELOPMENT COMPANY, L.P. [US/US]; 10300 Energy Drive, Spring, Texas 77389 (US).  (72) Inventors: FREDERICK, John, W.; 10300 Energy Drive , Spring, Texas 77389 (US). AZAM, Syed, S .; 10300 Energy Drive, Spring, Texas 77389 (US). WILLIAMS, Alexan- der; 10300 Energy Drive, Spring, Texas 77 389 (US).  (74) Agent: GARDINER, Austin, W. et al.; HP Inc., 3390 E.  Harmony Road, Mail Stop  35 , Fort Collins, Colorado 80528 (US).  (81) Designated States (unless otherwise indicated, for every kind of national protection available): AE, AG, AL, AM, AO, AT, AU, AZ, BA, BB, BG, BH, BN, BR, BW, BY, BZ, CA, CH, CL, CN, CO, CR, CU, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, ES, F I , GB, GD, GE, GH, GM, GT, HN, 9  9  I  V  III  11  11  I IIII I  II  II  I  VII  II  I  V III II  I  I II HI  I  I  1  0  V  II  I  I  I  I IIII H III I  liii  I  (10) International Publication Number  WO 2021/066799 A l  WIP O I P CT  HR, HU, ID, IL, IN, IR, IS, JO, JP,  K E, KG, K H, KN, KP,  K R, KW, KZ, LA, LC, LK, LR, LS, LU, LY, MA, MD, ME,  MG, MK, MN, MW, MX, MY, MZ, NA, NG, NI, NO, NZ,  OM, PA, PE, PG, PH, PL, PT, QA, RO, RS, RU, RW, SA,  SC, SD, SE, SG, SK, SL, SM, ST, S V, SY, TH, TJ, TM, TN, TR, TT, TZ, UA, UG, US, UZ, VC, VN, ZA, ZM, ZW.  (84) Designated States (unless otherwise indicated, for every kind of regional protection available): ARIPO (BW, GH, GM, K E, LR, LS, MW, MZ, NA, RW, SD, SL, ST, SZ, TZ, UG, ZM, ZW), Eurasian (AM, AZ, BY, KG, KZ, RU, TJ, TM), European (AL, AT, BE, BG, CH, CY, CZ, DE, DK, EE, ES, F l , FR, GB, GR, HR, HU, I E , IS, IT, LT, LU, LV, MC, MK, MT, NL, NO, PL, PT, RO, RS, SE, SI, SK, SM, TR), OAPI (BF, BJ, CF, CG, C I , CM, GA, GN, GQ, GW, K M, ML, MR, NE, SN, TD, TG).  Declarations under Rule 4.17:  -   as to the identity of the inventor (Rule 4.17( i)) -   as to applicant's entitlement to apply for and be granted a patent (Rule 4. 17(n)) Published:  -   with international search report (Art. 21(3))  (54) Title: USB PORT CAPAB ILI TY ASSIGNMENT English English 100  MEM ORY  110  ACCESS AN IDENTIFICATION OF A  UNIVERSAL SERIAL BUS (USB) PORT  112  GENERATE A REPRESENTATION OF THE  USB PORT TO VIRTUALIZE THE USB PORT  114  ACCESS A RE Q UEST TO ASSIGN A  CAPABILITY TO THE USB PORT  116  STORE AN ASSOCIATION OF THE  CAPABILITY WITH THE REPRESENTATION  TO ASSIGN THE CAPABILITY TO THE USB  PORT RESPONSIVE TO THE RE Q UEST  118  (57) Abstract: According to examples, an apparatus may include a processor that may access an assig nm ent of a capability to a hardware port such as a Universal Serial Bus ( \" USB \" ) port. The apparatus may virtualize a USB port, assign capabilities to the virtual USB port, and provide electrical communication via the USB port subject to the as- signed capabilities. The electrical communication may include power delivered via the USB port, or data communicated via the USB port.  0  0  PROCESSOR  102  FIG. 1    (12)",
+  "claim": "11. A method, comprising: accessing, by an apparatus, an electrical communication to or from a universal serial bus (USB) port; accessing, by the apparatus, information indicating that a capability was assigned to the USB port; and transmitting, by the apparatus, the electrical communication to or from the USB port subject to the assigned capability.",
+  "gold": [
+   "US20100199343",
+   "US20100138564"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20190348424",
+   "US20100199343",
+   "US20100138564",
+   "US20130303923",
+   "US7650392",
+   "US20190378679",
+   "US20030065411",
+   "US20080172366"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "14234583_c10",
+  "application_number": "14234583",
+  "claim_number": 10,
+  "title": "INFORMATION PROCESSING DEVICE, INFORMATION PROCESSING METHOD, AND INFORMATION PROCESSING PROGRAM",
+  "abstract": "ABSTRACT Provided are an in formation process in g device, an in formation process in g method, and an in formation process in g program, which simply switch to a display method which a user desires When an i n formation process in g device ( 100 ) i n which two touch panels ( 40 , 5 50) are rotatably connected by a h in ge ( 30 ) is in a two-screen state, the current screen mode is switched to another screen mode by carry in g out a re-fold operation which, via a prescribed angle with in a prescribed time, returns the i n formation process in g device ( 100 ) to an orig in al state 34",
+  "claim": "10. Claim 10 An information processing method in an information processing apparatus that includes a first housing having a first screen and a second housing having a second screen and that is allowed to switch between a first screen state and a second screen state by changing arrangement of the first housing and the second housing, the first housing and the second housing being rotatably connected to each other, the information processing method comprising detecting an angle formed by the first screen and the second screen, determining a shape of the information processing apparatus based on the detected angle and determining whether or not a fold-and-return operation is performed, the fold-and-return operation being an operation in which a first angle formed by the first screen and the second screen in a two-screen state is changed to a predetermined second angle and then returned to the first angle within a predetermined time, switching a display method for performing a display operation in the first screen and the second screen to another display method when the fold-and-return operation is performed, and performing a display operation in the first screen and the second screen using the display method resulting from the switching",
+  "gold": [
+   "US20070085759"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20090278798",
+   "US8450975",
+   "US20070085759",
+   "US7592756",
+   "US20120172698",
+   "US20100097118",
+   "US20130301403",
+   "US7630193"
+  ],
+  "parent_claims": "",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17573169_c15",
+  "application_number": "17573169",
+  "claim_number": 15,
+  "title": "Log File System (LFS) Invalidation Command and Operational Mode",
+  "abstract": "ABSTRACT OF THE DISCLOSURE A data storage device includes a memory device and a controller coupled to the memory device. The controller is configured to add one or more entries to a log file system (LFS) invalidation table and scan the LFS invalidation table during a storage optimization operation. Each entry of the one or more entries maps a new valid logical block address (LBA) to an old invalidated LBA. The new valid LBA is updated version of the old invalidated LBA. The storage optimization operation includes moving data from a first location to a second location. Docket No: WESD/0709US (WDA-5957-US) 25",
+  "claim": "15. The data storage device of claim 14, wherein the controller is further configured to copy non-updated data from the source block to the destination block.",
+  "gold": [
+   "US20220050620"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20200337623",
+   "US20140213892",
+   "US20180206734",
+   "US20170020562",
+   "US6722603",
+   "US20200056083",
+   "US20220050620",
+   "US20150187080"
+  ],
+  "parent_claims": "A data storage device, comprising: a memory device; and a controller coupled to the memory device, the controller configured to: receive updated data for data previously written to the memory device; program the updated data to the memory device; and add an entry to a log file system (LFS) invalidation table, wherein the entry maps a first logical block address (LBA) corresponding to the data previously written to a second LBA corresponding to the updated data.\nThe data storage device of claim 12, wherein the controller is further configured to: select a source block and a destination block for relocation of valid data; scan the LFS invalidation table for LBAs of the source block; and copy updated data from the source block to the destination block.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14865565_c14",
+  "application_number": "14865565",
+  "claim_number": 14,
+  "title": "DEEP SIMILARITY LEARNING FOR MULTIMODAL MEDICAL IMAGES",
+  "abstract": "ABSTRACT The present embodiments relate to machine learning for multimodal image data.  By way of introduction, the present embodiments described below include apparatuses  and methods for learning a similarity metric using deep learning based techniques for  multimodal medical images. A novel similarity metric for multi-modal images is  provided using the corresponding states of pairs of image patches to generate a  classification setting for each pair. The classification settings are used to train a deep  neural network via supervised learning. A multi-modal stacked denoising auto encoder  (SDAE) is used to pre-train the neural network. A continuous and smooth similarity  metric is constructed based on the output of the neural network before activation in the  last layer. The trained similarity metric may be used to improve the results of image  fusion. 30",
+  "claim": "14. The system of claim 13 wherein training the multimodal stacked denoising auto encoder comprises: training the first denoising auto encoder to generate a first feature vector from the first set of image data; training the second denoising auto encoder to generate a second feature vector from the second set of image data; and training the third denoising auto encoder to generate the shared feature representation from the first feature vector and the second feature vector.",
+  "gold": [
+   "US20150112182"
+  ],
+  "silver": [
+   "US20110170781"
+  ],
+  "candidates": [
+   "US20110276961",
+   "US20150142986",
+   "US20110170781",
+   "US20130227683",
+   "US20160026442",
+   "US20140123123",
+   "US20150112182",
+   "US20100145778"
+  ],
+  "parent_claims": "A system comprising: a first scanner configured to capture a first set of image data of a volume with a first imaging modality; a second scanner configured to capture a second set of image data of the volume with a second imaging modality; and a processor configured to: receive, from the first scanner and the second scanner over a network, the first set of image data and the second set of image data; rigidly align the first set of image data and the second set of image data; train a first set of parameters with a multimodal stacked denoising auto encoder to generate a shared feature representation of the first set of image data and the second set of image data; train a second set of parameters with a denoising auto encoder to generate a transformation of the shared feature representation; initialize, using the first set of parameters and the second set of parameters, a deep neural network classifier; and train, using training data from the aligned first set of image data and the second set of image data, the deep neural network classifier to generate a similarity metric for the first and second imaging modalities.\nThe system of claim 10 wherein the multimodal stacked denoising auto encoder comprises: a first layer comprising a first denoising auto encoder and a second denosing auto encoder; and a second layer comprising a third denoising auto encoder..",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15072808_c8",
+  "application_number": "15072808",
+  "claim_number": 8,
+  "title": "VEHICLE HEIGHT ADJUSTMENT DEVICE",
+  "abstract": "ABSTRACT  A vehicle height adjustment device includes a cylinder, a piston, a rod, a spring, an adjustor, a storage chamber, and a passage switch unit. The piston divides a space inside the cylinder. The rod has one end in the axial direction holding the piston and has the other end supported at a vehicle wheel side. The spring has one end in the axial direction supported at the body side and has the other end supported at the wheel side. The adjustor includes an accommodation chamber of fluid and supports the one end of the spring to adjust a length of the spring in accordance with an amount of the fluid in the accommodation chamber. The passage switch unit closes an opening of the cylinder and includes first and second communication passages to switch a passage for the fluid in accordance with a movement of the piston.  42",
+  "claim": "8. The vehicle height adjustment device according to claim 7, wherein the passage switch unit is configured to control the first communication passage switch valve and the third communication passage switch valve in accordance with an amount of current supplied to the passage switch unit.",
+  "gold": [
+   "US8672334"
+  ],
+  "silver": [],
+  "candidates": [
+   "US7793554",
+   "US20120222224",
+   "US20100010179",
+   "US20150333101",
+   "US20070106508",
+   "US20090293060",
+   "US20110321084",
+   "US8672334"
+  ],
+  "parent_claims": "A vehicle height adjustment device comprising: a cylinder comprising one end in an axial direction supported at a side of a body of a vehicle; a piston dividing a space inside the cylinder; a rod comprising one end in the axial direction holding the piston, and other end in the axial direction supported at a side of a wheel of the vehicle; a spring comprising one end in the axial direction supported at the side of the body of the vehicle, and other end in the axial direction supported at the side of the wheel of the vehicle; an adjustor comprising an accommodation chamber to accommodate a fluid, the adjustor supporting the one end of the spring in the axial direction to adjust a length of the spring in accordance with an amount of the fluid in the accommodation chamber; a storage chamber provided to store the fluid; and a passage switch unit closing an opening of the cylinder on a side of the one end of the cylinder, the passage switch unit comprising a first communication passage through which the space inside the cylinder and the storage chamber communicate with each other and a second communication passage through which the space inside the cylinder and the accommodation chamber communicate with each other, the passage switch unit being configured to switch between the first communication passage and the second communication passage in accordance with a movement of the piston.\nThe vehicle height adjustment device according to claim 1, further comprising a check valve disposed on an intake passage through which the space inside the cylinder and the storage chamber communicate with each other to suction the fluid in the storage chamber into the cylinder, the check valve being configured to allow the fluid to flow from the storage chamber to the space inside the cylinder and to prevent the fluid from flowing from the space inside the cylinder to the storage chamber.\nThe vehicle height adjustment device according to claim 2, wherein the passage switch unit comprises a first communication passage switch valve disposed on the first communication passage to open and close the first communication passage, a second communication passage switch valve disposed on the second communication passage to allow the fluid to flow from the space inside the cylinder into the accommodation chamber and to prevent the fluid from flowing from the accommodation chamber to the space inside the cylinder, a third communication passage through which the accommodation chamber and the storage chamber communicate with each other, and a third communication passage switch valve disposed on the third communication passage to open and close the third communication passage.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "13468587_c15",
+  "application_number": "13468587",
+  "claim_number": 15,
+  "title": "REGULATING CASCODE CIRCUIT WITH SELF-CALIBRATION CAPABILITY",
+  "abstract": "ABSTRACT A circuit comprises a cascode core circuit and a current adjustor circuit. The cascode core circuit has an output node and a current path (ID). The current adjustor circuit is configured to change a current on the current path in response to a change in a voltage at the output node. The cascode core circuit comprises a first transistor, a second transistor, and a third transistor. A first terminal of the first transistor is coupled to a second terminal of the second transistor and to a third terminal of the third transistor. A first terminal of the second transistor is configured as the output node. A first terminal of the third transistor is coupled to a third terminal of the second transistor. The current path is through the first terminal of the third transistor.  TSMC2 0 12-0159                           32 T5057-752",
+  "claim": "15. The method of claim 14, wherein adjusting the current of the cascode core circuit comprises using a fourth transistor; a first terminal of the fourth transistor is coupled to the first terminal of the third transistor; and a third terminal of the fourth transistor is configured to receive the voltage at the first terminal of the second transistor.",
+  "gold": [
+   "US7576613"
+  ],
+  "silver": [
+   "US8183914"
+  ],
+  "candidates": [
+   "US20030223043",
+   "US7576613",
+   "US20070225860",
+   "US20080170776",
+   "US8183914",
+   "US8069186",
+   "US20060252526",
+   "US20070019723"
+  ],
+  "parent_claims": "A method of operating a cascode core circuit having a first transistor, a second transistor, and a third transistor, the method comprising: operating each of the first transistor and the second transistor in a saturation mode; and continuing to operate the first transistor and the second transistor in the saturation mode by adjusting a current of the cascode core circuit in response to a change in a voltage at a first terminal of the second transistor, wherein a first terminal of the first transistor is coupled to a second terminal of the second transistor and to a third terminal of the third transistor; the first terminal of the second transistor is configured as an output node of the cascode core circuit; a first terminal of the third transistor is coupled to a third terminal of the second transistor; and the current of the cascode core circuit flows through the first terminal of the third transistor.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "18011519_c9",
+  "application_number": "18011519",
+  "claim_number": 9,
+  "title": "INDOOR FOOD WASTE FERMENTATION AND RECYCLING PROCESS",
+  "abstract": "ABSTRACTABST  18011519  2  35  2022-12-19   INTERNATIONAL APPLICATION PUBLISHED UNDER THE PATENT COOPERATION TREATY (PCT)  (19) World Intellectual Property Or ganization  International Bureau  (43) International Publication Date 23 December 2021 (23.12.2021)  (51) International Patent Classification:  C05F17/00 (2020.01)      C 05F9/ 02 (2006.01)  C05FJ7/ 02 (2006.0 1)  (21) International Application Number:  PCT/U S 2020/038423  (22) International Filing Date:  18 June 2020 (18.06.2020)  (25) Filing Language:  (26) Publication Language:  1  IIIIl  H  llllll  DI  D  VIII  I  DI  VII  I  HI  D  III  I  l  ID  1111  V  II  II  IIII  III  Dl  l  l  iiil  (10) International Publication Number  WO 2021/257080 A l  WIP O I P CT  sey 07728 (US). BENOIT, Emilie; 138 5th Avenue, Apt  4F , Brooklyn, New Jersey 11217 (US).  (74) Agent: ZELLER, Kyle; Zeller IP Group PLLC, 155 Water  St., Suite 6-6, Brooklyn, NY 11201 (US).  (81) Designated States (unless otherwise indicated, for every kind of national protection available ) : AE, AG, AL, AM, AO , AT, AU, AZ, BA, BB, BG, BH, BN, BR, BW , BY, BZ, CA, CH, CL, CN, CO, CR, CU, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, ES, F l , GB, GD, GE, GH, GM, GT, HN, HR, HU, ID, IL , IN, IR, IS, JO, JP,  K E, KG, K H, KN, KP,  K R, KW, KZ, LA, LC, LK, LR, LS, LU, LY, MA, MD, ME, MG, MK, MN, MW MX, MY, MZ, NA, NG, NI, NO, NZ, OM, PA, PE, PG, PH, PL, PT, QA, RO, RS, RU, RW, SA, SC, SD, SE, SG, SK, SL, ST, S V, SY, TH, TJ, TM, TN, TR, TT, TZ, UA, UG, US, UZ, VC, VN, WS, ZA, ZM, ZW.  (84) Des i gnated States (unless otherwise indicated, for ever y kind of regional protection available ) : ARIPO (BW, G H, GM, K E, LR, LS, MW, MZ, NA, RW, SD, SL, ST, SZ, TZ,  English English  (71) Applicant: RECYCLE    TRACK    SYSTEMS INC.  [US/US]; 477 Madison Ave., Suite  600 , New York, NY  10022 (US).  (72) Inventors: WEEKS, Amanda; 256 12th St. 1 R, Brooklyn, New York 11215 (US). VAN AALSBURG, Brett; 98 Vis- itation P l . #2, Brooklyn, New York 11231 (US). TUREK, Stephen; 281 Ticonderoga Boulevard, Freehold, New Jer-  (54) Title: INDOOR FOOD WASTE FERMENTATION AND RECYCLING PROCESS  1  PodNsn-Fo  ds  --  T reate dl Effluent Vapors I  e  I  '   ag   i    S 1dII`Iy  d3LU~d   PI   I  I  rartdFeedL  q  s  I  Fu 1  I     P perlr  ouate  ro  wh  TJreatmert  chericals  I  i  Dspimker  p  I  y  I  . , dt  12 R  ed  n  9I  -\"e  -  st  sallds  rv er rIe  F  > r  nte  W  splsg  iao  9  1 r  der  -  D\u00b0l  stilate  fr  m  Dry  n  TFeId  ants  Pump  H-eatng  Tep  o  al  [  I  u  19  S~p  G  F- rmentatlo n  T  o~otp~  ,  goI  j  otI  f  //,D`\"  <  l  a  <  S llan dl Grease -t  sllds  --  tsF  asa rme ntatl on  9  Lqis  Reyl < ~prae~  trhs  F  the  Sldt ryingorFe rmen tati onn  1~8  -G-  e  to Fer rm entat o or lnocu ant S Oluton  <  flusti  a  i  entto  ciea  ign gen taee  1    w aste Treatment -.  or  Ftr  nrcesefor  opne  ntslu  Ase  loParret  ducts  .and~g1  urlledw ater N eutral lznggn  Mu  -lateae  FIG. 2  2  (57)  Abstract:  The  invention  is  a  system  and  method  for  transforming  food  waste  into  a  commercial  cleaning  product.  The  system  is containable in an enclosed facility and installable in urban environments. Food waste is sorted and ground into uniformly sized particles, heated to an acceleration temperature, inoculated with an inoculant including lactic acid bacteria, which is mixed into the ground waste. The waste then undergoes sedentary fermentation for times as short as 24 hours or less. The fermented waste is separated into liquids and solids, and liquids are further separated into at least one distillation stream. Solids are dried to obtain a second distillation stream. Distillation  streams  are  combined  to  yield  the  cleaning  product.  [Continued on next page]  10  00  N  In  0  W  O  202  1/257080  A  1  |||||||||  11111  |||H|||I|  HI  |III||  |  ||I  |  H  III||||||l  ||11111||  IHI|||||H||||  I||H||||I|||  I||||| UG, ZM, ZW), Eurasian (AM, AZ, BY, KG, KZ, RU, TJ,  TM), European (AL, AT, BE, BG, CH, CY, CZ, DE, DK,  EE, ES, F l , FR, GB, GR, HR, HU, I E, IS, IT, LT, LU, L V,  MC, MK, MT, NL, NO, PL, PT, RO, RS, SE, SI, SK, SM,  TR), O API (BF, BJ, CF, CG, C I , CM, GA, GN, GQ, GW, KM, ML, MR, NE, SN, TD, TG).  Declarations under Rule 4.17:  -   of inventorship (Rule 4. 1 7(iv )) Published:  -   with international search report (Art. 21(3))    (12)",
+  "claim": "9. The process of Claim 5 wherein distilling a permeate of the second filter comprises a first distillation stream from low boiling point liquids and a second distillation stream from high boiling point liquids, wherein the first liquid stream is equivalent to the first distillation stream, and further comprising the step of applying a third filter to the second distillation stream, resulting in a concentrated acid solution and a purified water.",
+  "gold": [
+   "US20180194698"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20180194556",
+   "US20190347668",
+   "US20200241872",
+   "US20200039508",
+   "US20180194698",
+   "US20160098738",
+   "US7961879",
+   "US20230319533"
+  ],
+  "parent_claims": "A process for producing a cleaning solution from food waste comprising the steps of: removing inorganic items from the food waste, resulting in a screened waste; reducing the screened waste into uniform particles, resulting in a shredded waste; heating the shredded waste to up to 45 degrees Celsius; applying an inoculants solution containing lactic acid bacteria to the shredded waste and mixing the shredded waste with the inoculant for up to 48 hours, resulting in a fermentation-ready waste; fermenting the fermentation-ready waste until pH reaches 4 or below, resulting in a fermented batch; separating the fermented batch into a liquid and a wet solid; further processing the liquid to remove suspended particles resulting in a first liquid stream; drying the wet solid using heat until the wet solid achieves 50% or greater reduction in weight, resulting in a dried fermented waste; collecting condensate from the drying of the wet solid resulting in a second liquid stream; and processing the first and the second liquid streams together by applying up to 0.\nThe process of Claim 1 wherein the further processing of the liquid step comprises applying a first filter and a second filter, recycling a retentate of the first or the second filter to fermentation, and distilling a permeate of the second filter, wherein distilling a permeate of the second filter results in the first liquid stream.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15215941_c8",
+  "application_number": "15215941",
+  "claim_number": 8,
+  "title": "ORGANIC LIGHT EMITTING DIODE DEVICE AND MANUFACTURING METHOD THEREOF",
+  "abstract": "ABSTRACT OF T H E DISCLOSURE An organic light emitting diode device can have an enhanced thin film encapsulation  layer for preventing moisture from permeating from the outside. The thin film encapsulation  layer can have a multilayered structure in which one or more inorganic layers and one or more  organic layers are alternately laminated. A barrier can be formed outside of a portion of the  substrate on which the organic light emitting diode is formed. The organic layers of the thin  film encapsulation layer can be formed inside an area defined by the barrier. 23769821  071916 - 22",
+  "claim": "8. A method of manufacturing an organic light emitting diode device, the method comprising: forming an organic light emitting diode unit on a substrate; and forming a thin film encapsulation layer so as to cover the organic light emitting diode unit, wherein the forming of the organic light emitting diode unit comprises: forming an inorganic insulating layer on the substrate; forming a first electrode on the inorganic insulating layer; forming a pixel defining layer configured to partition the first electrode on a pixel by pixel basis on the inorganic insulating layer on which the first electrode is formed; forming a fisrt barrier spaced apart from the first electrode; forming a second barrier outsude of the first barrier; forming an organic light emitting layer on the first electrode partitioned on the pixel by pixel basis; and forming a second electrode on the organic light emitting layer, wherein forming the thin film encapsulation layer comprises: forming a first inorganic layer on the substrate on which the organic light emitting diode id formed; forming an organic layer on the first inorganic layer; and forming a second inorganic layer on the organic layer, wherein the first inorganic layer is formed on at least one of the first barrier and the second barrier.",
+  "gold": [
+   "US20070194307",
+   "US20120133275",
+   "US20090302751"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20070115183",
+   "US20100316122",
+   "US20070194307",
+   "US20120133275",
+   "US20130173765",
+   "US20100145044",
+   "US8572066",
+   "US20090302751"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "14050042_c19",
+  "application_number": "14050042",
+  "claim_number": 19,
+  "title": "METHOD AND SYSTEM FOR LOW BIT RATE VOICE ENCODING AND DECODING APPLICABLE FOR ANY REDUCED BANDWIDTH REQUIREMENTS INCLUDING WIRELESS",
+  "abstract": "ABSTRACT DOCUMENT DOCKET NO: HOLM 012012 ABS TR ACT A voice encoder/decoder (vocoder) may provide receiving a voice sample and generating zero crossings of the voice sample in response to voice excitation in a first formant and creating a  corresponding  output  signal.     Additional  operations  may include dividing the output signal by two, and sampling the output signal at a predefined frequency such that a resulting combination uses half of a bit rate for an excitation and a remainder for short term spectrum analysis. 52",
+  "claim": "19. The method of claim 13, further comprising: extracting the excitation; multiplying the excitation by two; converting the zero crossings via a Hanning modified sawtooth and generating a Hanning modified sawtooth signal; performing spectral flattening on the Hanning modified sawtooth signal to excite a spectrum generator; and outputting a waveform that produces both even and odd harmonics for both periodic and aperiodic frequencies.",
+  "gold": [
+   "US7970607"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20110282968",
+   "US7970607",
+   "US7113190",
+   "US20090163182",
+   "US20070019723",
+   "US20050273060",
+   "US20060081653",
+   "US20060195789"
+  ],
+  "parent_claims": "A method comprising: receiving a voice sample; generating zero crossings of the voice sample in response to voice excitation in a first formant and creating a corresponding output signal; dividing the output signal by two; and sampling the output signal at a predefined frequency such that a resulting combination uses half of a bit rate for an excitation signal and a remainder for short term spectrum analysis.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "18111967_c28",
+  "application_number": "18111967",
+  "claim_number": 28,
+  "title": "METHODS FOR CONTROLLING A SURGICAL STAPLER",
+  "abstract": "ABSTRACT A method for controlling a powered surgical stapler that includes an end effector with jaws that are movable between an open and a closed position and a firing member that is movable between a starting position and an ending position within the end effector. The jaws and firing member are controlled by separate rotary systems and the end effector includes a firing member lockout system that prevents axial movement of the firing member unless the surgical staple cartridge is in ready to fire condition. 245 314724907.1",
+  "claim": "28. A method for controlling a surgical stapler that includes an end effector with a second jaw that is movable relative to a first jaw between an open position and a closed position and a firing member that is movable between a starting position and an ending position within the end effector, wherein said method comprises:installing a surgical staple cartridge in the first jaw of the end effector, wherein the surgical staple cartridge comprises:a cartridge body;a plurality of surgical staples stored in the cartridge body; anda camming assembly configured to eject the surgical staples from the cartridge body, wherein the camming assembly comprises a tissue cutting installing a surgical staple cartridge in the first jaw of the end effector, wherein the surgical staple cartridge comprises: a cartridge body; a plurality of surgical staples stored in the cartridge body; and a camming assembly configured to eject the surgical staples from the cartridge body, wherein the camming assembly comprises a tissue cutting member movable between a deployed position and a stored position, and wherein said method further comprises: moving the second jaw into the closed position; distally advancing the firing member from the starting position into latching engagement with the tissue cutting member to retain the tissue cutting member in the deployed position; driving the firing member and camming assembly to the ending position; de-latching the firing member from the tissue cutting member; moving the tissue cutting member to the stored position; and returning the firing member to the starting position.",
+  "gold": [
+   "US20130098969",
+   "US20170007247"
+  ],
+  "silver": [
+   "US7380695",
+   "US20150359536"
+  ],
+  "candidates": [
+   "US20130098969",
+   "US20100232602",
+   "US20160352514",
+   "US7380695",
+   "US20160104852",
+   "US20200073467",
+   "US20170007247",
+   "US20150359536"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "16572096_c6",
+  "application_number": "16572096",
+  "claim_number": 6,
+  "title": "WELL PRODUCTION ENHANCEMENT SYSTEMS AND METHODS TO ENHANCE WELL PRODUCTION",
+  "abstract": "ABSTRACTABST 16572096 1 9 2019-09-16 Halliburton Docket No. 2019-IPM-103274U 1US MW.2069464- 0 789PTUS Abstract Wel l production enhancement systems and methods to enhance well production are disclosed. The method includes deploying an outer conveyance into a we l lbore, where a plurality of propellants are deployed along a section of the outer conveyance. The method also includes deploying one or more isolation devices to form one or more isolation zones along the outer conveyance. The method further includes deploying an inner conveyance within the outer conveyance, where the inner conveyance is initially deployed along the section of the outer conveyance. The method further includes detonating the plurality of prope l lants to generate one or more fractures in a formation proximate to the section of the outer conveyance. The method further includes injecting fracture enhancement fluids into the one or more fractures to enhance well production through the one or more fractures. -23- 121 24994 1_1 5  10",
+  "claim": "6. The method of claim 5, further comprising: pressurizing the fracture enhancement fluids prior to detonating the plurality of propellants, wherein injecting the fracture enhancement fluids comprises after perforating a zone of interest along the section of the outer conveyance, injecting the pressurized fracture enhancement fluids through the perforated zone of interest along the section of the outer conveyance.",
+  "gold": [
+   "US20030230406",
+   "US20150007994"
+  ],
+  "silver": [
+   "US20170234116",
+   "US20150083440"
+  ],
+  "candidates": [
+   "US20170234116",
+   "US20160277688",
+   "US20030230406",
+   "US20150007994",
+   "US8930657",
+   "US20070127792",
+   "US20150348712",
+   "US20150083440"
+  ],
+  "parent_claims": "A method to enhance well production, the method comprising: deploying an outer conveyance into a wellbore, wherein a plurality of propellants are deployed along a section of the outer conveyance; deploying one or more isolation devices to form one or more isolation zones along the outer conveyance; deploying an inner conveyance within the outer conveyance, wherein the inner conveyance is initially deployed along the section of the outer conveyance; detonating the plurality of propellants to generate one or more fractures in a formation proximate to the section of the outer conveyance; and injecting fracture enhancement fluids into the one or more fractures to enhance well production through the one or more fractures.\nThe method of claim 1, further comprising: actuating a perforation tool to perforate a zone of interest along the section of the outer conveyance, and wherein the perforation tool is actuated prior to detonating the plurality of propellants; and after injecting the fracture enhancement fluids, injecting an isolation material to isolate the perforated zone of interest along the section of the outer conveyance.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17488757_c11",
+  "application_number": "17488757",
+  "claim_number": 11,
+  "title": "SYSTEM AND METHOD FOR CONTROLLING PRODUCT CONVEYANCE IN RESPONSE TO NEAR-PLUG DETECTION",
+  "abstract": "ABSTRACT A near-plug monitoring system includes particle flow rate sensors coupled to or downstream of a distribution header, wherein the distribution header is coupled to a primary distribution line and a plurality of secondary distribution lines, the distribution header is configured to receive a flow of a granular product from the primary distribution line and to divert the flow of the granular product among the secondary distribution lines. The system includes a controller configured to receive feedback from the particle flow rate sensors, to determine a real-time flow rate of the granular product in the secondary distribution lines, to determine if a near-plug condition is occurring in at least one secondary distribution line based on the real-time flow rate, and to automatically provide a control signal to alter one or more operating parameters of the pneumatic conveyance system when the near-plug condition is occurring to resolve the near-plug condition. 22",
+  "claim": "11. The system of claim 1, wherein the altering the one or more operating parameters of the pneumatic conveyance system when the near plug condition is occurring comprises altering how even the granular product is diverted to the plurality of secondary distribution lines from the primary distribution line.",
+  "gold": [
+   "US10549932",
+   "US11583880"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20110298915",
+   "US20200150230",
+   "US10549932",
+   "US20180241255",
+   "US20160060170",
+   "US20140219544",
+   "US11583880",
+   "US20050214690"
+  ],
+  "parent_claims": "A near-plug monitoring system for a pneumatic conveyance system of an agricultural implement, comprising: one or more particle flow rate sensors coupled to or downstream of a distribution header, wherein the distribution header is coupled to a primary distribution line and a plurality of secondary distribution lines, the distribution header is configured to receive a flow of a granular product from the primary distribution line and to divert the flow of the granular product among the plurality of secondary distribution lines; and a controller coupled to the one or more particle flow rate sensors and configured to receive feedback from the one or more particle flow rate sensors, to determine a real-time flow rate of the granular product in the plurality of secondary distribution lines, to determine if a near-plug condition is occurring in at least one secondary distribution line of the plurality of secondary distribution lines based on the real-time flow rate in the at least one secondary distribution line, and to automatically provide a control signal to alter one or more operating parameters of the pneumatic conveyance system when the near-plug condition is occurring to resolve the near-plug condition.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16700216_c17",
+  "application_number": "16700216",
+  "claim_number": 17,
+  "title": "HIGH POWER BATTERY-POWERED SYSTEM",
+  "abstract": "ABSTRACT  An electrical combination, a tool system, an electric motor, a battery pack, and operating and manufacturing methods. The tool may include a tool housing, a motor supported by the tool housing, the motor having a nominal outer diameter of up to about 80 millimeters (mm), the motor being operable to output at least about 2760 watts (W), and a tool terminal electrically connected to the motor; a battery pack including a pack housing defining a volume of the battery pack, the volume being up to about 5.2 x  10 6 cubic millimeters (mm 3 ), battery cells supported by the pack housing, the battery cells being electrically connected and having a nominal voltage of up to about 80 volts (V), and a pack terminal electrically connectable to the tool terminal to transfer current between the battery pack and the tool; and a controller operable to control the transfer of current.     68  Attorney Docket No. 066042-5601-US O4",
+  "claim": "17. The battery pack of claim 16, further comprising a controller connected to the current sense resistor and operable to sense a current through the current sense resistor.",
+  "gold": [
+   "US20110163701",
+   "US9197146",
+   "US20100218386"
+  ],
+  "silver": [
+   "US20050248320"
+  ],
+  "candidates": [
+   "US20120109244",
+   "US20110163701",
+   "US20150297903",
+   "US9197146",
+   "US20050248320",
+   "US20130230230",
+   "US20110040745",
+   "US20100218386"
+  ],
+  "parent_claims": "A battery pack comprising: a housing having a first end and an opposite second end; a plurality of battery cell supported by the housing proximate the second end, the plurality of battery cells including a first battery cell having a first cell terminal and a second cell terminal; a terminal block supported proximate the first end, the terminal block including a first power terminal electrically connected to the first cell terminal and a second power terminal electrically connected to the second cell terminal; and a current sense resistor electrically connected between the first cell terminal and the first power terminal, the current sense resistor extending from proximate the second end to proximate the first end, wherein the pack housing defines a volume of the battery pack, the pack volume being up to about 2.6x 106 cubic millimeters (mm3) and wherein the plurality of battery cells are electrically connected and have a nominal voltage of up to about 80 V.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16115318_c16",
+  "application_number": "16115318",
+  "claim_number": 16,
+  "title": "DECOY NETWORK-BASED SERVICE FOR DECEIVING ATTACKERS",
+  "abstract": "ABSTRACT  A decoy network-based service uses a decoy credential to lure an attacker to access the decoy network-based service, and monitors the attacker's activity with respect to the decoy network-based service to determine the attacker's motivation. In various examples, a decoy credential is published on an Internet-accessible site, and a system that provides a network-based service (e.g., a service provider network) subsequently receives an access request from a computing device that includes the decoy credential. Based on the decoy credential, the computing device may be provided access to a decoy network-based service, and application programming interface (API) calls made by the computing device may be routed through a decoy control plane. The data relating to the API calls may be stored and analyzed to determine a motivation of the attacker, which may be used in various downstream applications to improve security for customers of the network-based service.     44  Attorney Docket No.: P46473-US OI / AM2-2601US",
+  "claim": "16. The system of claim 15, wherein the computer-executable instructions, when executed by the one or more processors, further cause the system to: receive, via the decoy control plane, a first API call of the one or more API calls; determine, based at least in part on receiving the first API call, at least one of a type of data or a type of resource that the computing device is likely to target using a future API call; create at least one of first decoy data that is of the type of data, or a first decoy resource that is of the type of resource; store, in memory, at least one of the first decoy data or the first decoy resource; receive, via the decoy control plane after the receiving of the first API call, a second API call of the one or more API calls; and return, to the computing device via a decoy data plane, the first decoy data or the first decoy resource.",
+  "gold": [
+   "US10587580"
+  ],
+  "silver": [
+   "US10084762"
+  ],
+  "candidates": [
+   "US20140108913",
+   "US20130336116",
+   "US20100141606",
+   "US9319911",
+   "US20110096668",
+   "US10587580",
+   "US10084762",
+   "US20150035510"
+  ],
+  "parent_claims": "A system comprising: one or more processors; and memory storing computer-executable instructions which, when executed by the one or more processors, cause the system to: receive a request from a computing device to access a network-based service, the request including a decoy credential; provide, to the computing device, access to a decoy network-based service based at least in part on receiving the decoy credential; receive, via a decoy control plane, one or more application programming interface (API) calls made by the computing device; and analyze data relating to the one or more API calls to determine a motivation of an entity associated with the computing device.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "13100442_c15",
+  "application_number": "13100442",
+  "claim_number": 15,
+  "title": "METHOD AND APPARATUS FOR REPRODUCING STEREOPHONIC SOUND",
+  "abstract": "ABSTRACT13100442  2011-05-04      Method and apparatus reproduce a stereophonic sound. The method includes obtaining sound depth information which denotes a distance between at least one object within a sound signal and a reference position, and providing sound perspective to the sound object output from a speaker, based on the sound depth information.   22",
+  "claim": "15. The stereophonic sound reproducing apparatus of claim 11, wherein the perspective providing unit comprises: a level controlling unit which adjusts the power of the sound object based on the sound depth information.",
+  "gold": [
+   "US20110007915"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20040152982",
+   "US7769366",
+   "US20110007915",
+   "US6985895",
+   "US6694331",
+   "US20120143882",
+   "US6737887",
+   "US20040240408"
+  ],
+  "parent_claims": "A stereophonic sound reproducing apparatus comprising: an information obtaining unit which obtains sound depth information which denotes a distance between at least one sound object within a sound signal and a reference position; and a perspective providing unit which provides sound perspective to the sound object based on the sound depth information.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14221515_c4",
+  "application_number": "14221515",
+  "claim_number": 4,
+  "title": "BONDED ABRASIVE ARTICLE AND METHOD OF FORMING",
+  "abstract": "ABSTRACT OF THE DISCLOSURE  [00154] An abrasive article includes a body having abrasive grains contained within a bond material comprising a metal or metal alloy, wherein the body comprises a ratio of V AG/V BM o f at lea s t ab out 1.3, wherein V AG is the volume percent of abrasive grains within the total volume of the body and VBM is the volume percent of bond material within the total volume of the body.  -33-",
+  "claim": "4. The abrasive article of claim 1, wherein the ratio of VP/VBM is within a range between about 1.5 and about 9.0.",
+  "gold": [
+   "US20030097800",
+   "US20100000159"
+  ],
+  "silver": [],
+  "candidates": [
+   "US8024678",
+   "US20040201281",
+   "US20030097800",
+   "US20070185860",
+   "US20090265671",
+   "US20040128682",
+   "US7840630",
+   "US20100000159"
+  ],
+  "parent_claims": "An abrasive article comprising: a body comprising abrasive grains contained within a bond material comprising a metal, wherein the body comprises a ratio of VP/VBM of at least about 1.5, wherein VP is a volume percent of particulate material including abrasive grains and fillers within a total volume of the body and VBM is a volume percent of bond material within the total volume of the body, and wherein the bond material comprises an average fracture toughness (Kic) of not greater about 4.0 MPa m0 5. 2. The abrasive article of claim 1, wherein the bond material comprises an average fracture toughness (Kic) within a range between about 0.6 MPa m05 about 4.0 MPa m0 5. 3. The abrasive article of claim 2, wherein the bond material comprises an average fracture toughness (Kic) within a range between about 0.6 MPa m05 about 3.0 MPa m0 5. 4. The abrasive article of claim 1, wherein the ratio of VP/VBM is within a range between about 1.5 and about 9.0. 5. The abrasive article of claim 4, wherein the ratio of VP/VBM is within a range between about 1.7 and about 6.0. 6. The abrasive article of claim 1, wherein the body comprises a ratio of VAGIVBM of at least about 1.3, wherein VAG is a volume percent of abrasive grains within the total volume of the body and VBM is a volume percent of bond material within the total volume of the body. 7. The abrasive article of claim 6, wherein the ratio of VAGIVBM is within a range between about 1.3 and about 9.0. 8. The abrasive article of claim 1, wherein the body comprises an active bond composition comprising at least 1 vol% of an active bond composition of the total volume of the bond material 9. The abrasive article of claim 8, wherein the active bond composition is present in an amount within a range between about 1 vol% and about 40 vol% of the total volume of the bond material. 10. The abrasive article of claim 8, wherein the active bond composition comprises a compound including a metal. 11. The abrasive article of claim 8, wherein the active bond composition comprises a compound selected from the group consisting of carbides, nitrides, oxides and a combination thereof. 12. The abrasive article of claim 10, wherein the active bond composition comprises a metal element selected from the group of metal elements consisting of titanium, vanadium, chromium, zirconium, hafnium, tungsten, and a combination thereof. 13. The abrasive article of claim 1, wherein the body comprises at least about 5 vol% porosity, wherein a majority of the porosity is interconnected porosity defining a network of interconnected pores extending through the volume of the body. 14. The abrasive article of claim 1, wherein the bond material comprises at least one transition metal element. 15. The abrasive article of claim 14, wherein the bond material comprises a metal selected from the group of metals consisting of copper, tin, silver, molybdenum, zinc, tungsten, iron, nickel, antimony, and a combination thereof. 16. The abrasive article of claim 15, wherein the bond material comprises a metal alloy including copper and tin. 17. The abrasive article of claim 1, wherein the body comprises a bimodal distribution of abrasive grains including fine grains having a fine average grit size and coarse grains having a coarse average grit size, wherein the coarse grit size is greater than the fine average grit size. 18. The abrasive article of claim 1, wherein the fillers comprise a material selected from the group of materials consisting of oxides, carbides, borides, silicides, nitrides, oxynitrides, oxycarbides, silicates, graphite, silicon, inter-metallics, ceramics, hollow-ceramics, fused silica, glass, glass- ceramics, hollow glass spheres, and a combination thereof. 19. The abrasive article of claim 1, wherein the fillers comprise a fracture toughness (Kic) of not greater than about 10 MPa m0 5. 20. The abrasive article of claim 1, wherein the fillers comprise not greater than about 75 vol% of the total volume of the body.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16654441_c13",
+  "application_number": "16654441",
+  "claim_number": 13,
+  "title": "OVERHEAD DOOR SPRING MALFUNCTION DETECTION AND NOTIFICATION",
+  "abstract": "ABSTRACT OF THE DISCLOSURE A system for detecting broken springs in overhead doors having automatic door openers includes an automatic door opener having a motor, a sensor configured to monitor performance of the motor in the door opener, and a processor in communication with the sensor. The processor is configured to compare the motor performance with a predetermined threshold level and send an alert when motor performance exceeds the predetermined threshold level. -14-",
+  "claim": "13. The method of claim 11, further comprising the step of displaying at least one of text and graphics to assist a user in diagnosing a cause of the motor performance exceeding the predetermined threshold level.",
+  "gold": [
+   "US20170359555",
+   "US20100019916",
+   "US20080224642"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20170359555",
+   "US20100019916",
+   "US20140092299",
+   "US10935773",
+   "US20090065189",
+   "US20160124814",
+   "US10186847",
+   "US20080224642"
+  ],
+  "parent_claims": "A method of sending an alert when a door spring breaks comprising the steps of: providing a sensor configured to monitor performance of a door opener motor, and a processor in communication with the sensor; monitoring the motor performance with the sensor; comparing, by the processor, the motor performance with a predetermined threshold level; and causing, when the motor performance exceeds the predetermined threshold level, an alert to be generated and transmitted.\nThe method of claim 10, wherein the alert is sent to a controller.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14572215_c3",
+  "application_number": "14572215",
+  "claim_number": 3,
+  "title": "CONTINUING AN APPLICATION SESSION ON A DIFFERENT DEVICE",
+  "abstract": "ABSTRACTABST  14572215  Attorney Docket No. 022994-0430923  1  1   2014-12-16   Yahoo Ref: Y10246US00  AB STRACT  The present teaching relates to continuing a user session of an application from one device to another device. Information related to a first user session of a first application installed on a first device is received. The first user session information may indicate content and content presentation provided via the first application. A request, based on a pre-defined URL, for the first session information is received from a second device. Responsive to the request, the information related to the first user session is provided to the second device so that a second user session of a second application at the second device provides the same content in the same presentation as in the first user session. The first and second user sessions both may be associated with a same specific user identity, and the first and second applications have at least one common function.  44",
+  "claim": "3. The method of claim 1, further comprising: receiving, by the session information receiving unit, from the second device, information related to the second user session of the second application, wherein the information related to the second user session indicates different content, a different presentation of the content, or both, provided via the second application following the presentation, on the second device, of the content indicated by the information related to the first user session; and storing, at the storage unit, the information related to the second user session of the second application.",
+  "gold": [
+   "US20090063690",
+   "US20110055627"
+  ],
+  "silver": [
+   "US20080289029"
+  ],
+  "candidates": [
+   "US20090063690",
+   "US20080289029",
+   "US6605874",
+   "US7999554",
+   "US20040064431",
+   "US20110210712",
+   "US20120064758",
+   "US20110055627"
+  ],
+  "parent_claims": "A method, implemented on a machine having a processor, storage, and a communication platform capable of making a connection to a network to continue a user session of an application from one device to another device, the method comprising: receiving, via the communication platform, at a session information receiving unit from a first device, information related to a first user session of a first application installed on the first device, wherein the first user session is associated with a certain user identity, and wherein the information related to the first user session indicates content and a presentation of the content provided via the first application on the first device; storing, at a storage unit, the information related to the first user session of the first application; receiving, via the communication platform, at a session information transmission unit from a second device, a request for the information related to the first user session of the first application based on a pre-defined uniform resource locator, wherein the request is associated with the certain user identity; and providing, by the session information transmission unit, the information related to the first user session to the second device so that a second user session of a second application at the second device provides the content in the presentation indicated by the information related to the first user session, wherein the second user session is associated with the certain user identity, and wherein the first and second applications have at least one common function.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15291254_c3",
+  "application_number": "15291254",
+  "claim_number": 3,
+  "title": "METHOD AND APPARATUS FOR OPERATING AT LEAST ONE PARTLY OR HIGHLY AUTOMATED VEHICLE",
+  "abstract": "ABSTRACT A method and an apparatus for operating at least one partly or highly automated vehicle, environmental values that represent the environment of the at least one partly or highly automated 5 vehicle being detected by way of at least one environmental detection system of the at least one partly or highly automatic vehicle; operation of the partly or highly automated vehicle occurring depending on the detected environmental values, and at least two possible trajectories for operation of the at least one 10 partly or highly automated vehicle being determined, of the at least two possible trajectories, one trajectory that is to be used being selected depending on the detected environmental values. 27557661.1  14",
+  "claim": "3. The method as recited in claim 1, wherein the environmental values are detected by way of at least one sensor of the at least one partly or highly automated vehicle.",
+  "gold": [
+   "US20120083947"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20160112328",
+   "US20100310146",
+   "US20050133100",
+   "US20100173183",
+   "US20050066079",
+   "US20120083947",
+   "US20100209455",
+   "US20140047217"
+  ],
+  "parent_claims": "A method for operating at least one partly or highly automated vehicle, the method comprising: detecting environmental values by way of at least one environmental detection system of the at least one partly or highly automatic vehicle, the environmental values representing an environment of the at least one partly or highly automated vehicle; operating the partly or highly automated vehicle depending on the detected environmental values; and determining at least two possible trajectories for operating the at least one partly or highly automated vehicle and selecting one trajectory of the at least two possible trajectories depending on the detected environmental values.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16288953_c6",
+  "application_number": "16288953",
+  "claim_number": 6,
+  "title": "VISION CALIBRATION SYSTEM FOR ROBOTIC CARTON UNLOADING",
+  "abstract": "ABSTRACT The present disclosure relates to a method and system for calibrating a carton detection system. The method includes receiving a three-dimensional (3 D ) point cloud of a calibration object, determining a 3D target pose of the calibration object by comparing the 3D point cloud to a point cloud template, receiving a two-dimensional (2 D ) optical image of the calibration object, identifying one or more markers of the calibration object based on the 2D optical image, determining a marker pose for each of the one or more markers based on the 2D optical image, determining a 2D target pose based on the marker pose for each of the one or more markers, generating a transformation matrix based on the 3D target pose and the 2D target pose, and calibrating the carton detection system based on the transformation matrix. 26 H0065384",
+  "claim": "6. The method of claim 5, further comprising generating the rotation submatrix based on one or more of a roll angle, a pitch angle, or a yaw angle.",
+  "gold": [
+   "US20190096092"
+  ],
+  "silver": [
+   "US20190116354",
+   "US20150360882"
+  ],
+  "candidates": [
+   "US20070135826",
+   "US20190096092",
+   "US20180292502",
+   "US20190116354",
+   "US10191609",
+   "US20030078540",
+   "US20150360882",
+   "US20130218093"
+  ],
+  "parent_claims": "A method of calibrating a carton detection system, the method comprising: receiving a three-dimensional (3D) point cloud of a calibration object; determining a 3D target pose of the calibration object by comparing the 3D point cloud of the calibration object to a point cloud template; receiving a two-dimensional (2D) optical image of the calibration object; identifying one or more markers of the calibration object based on the 2D optical image of the calibration object; determining a marker pose for each of the one or more markers of the calibration object based on the 2D optical image; determining a 2D target pose based on the marker pose for each of the one or more markers of the calibration object; generating a transformation matrix based on the 3D target pose and the 2D target pose; and calibrating the carton detection system based on the transformation matrix.\nThe method of claim 1, wherein generating the transformation matrix comprises generating a rotation submatrix and a translation submatrix.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16270431_c18",
+  "application_number": "16270431",
+  "claim_number": 18,
+  "title": "ONTOLOGY-BASED DOCUMENT ANALYSIS AND ANNOTATION GENERATION",
+  "abstract": "ABSTRACT  Techniques for cognitive annotation are provided. An electronic document including textual data is received. A plurality of importance scores are generated for a plurality of words included in the electronic document by processing the electronic document using a trained passage encoder. Important words are identified based on the plurality of importance scores. One or more clusters of words are generated, where each of the one or more clusters of words includes at least one of the plurality of important words. A representative word is selected for a first cluster, and the representative word is mapped to one or more concepts from a predefined list of concepts. The one or more concepts are disambiguated to identify a set of relevant concepts for the electronic document. An annotated version of the electronic document is generated based at least in p art on the set of relevant conce p ts.    Attorney Docket No.: I BM4/P201706844US01",
+  "claim": "18. The system of claim 15, the operation further comprising: generating a plurality of terms that summarize the electronic document based on mapping the set of relevant concepts to a predefined set of search terms.",
+  "gold": [
+   "US20200035229",
+   "US20080270120",
+   "US8429179"
+  ],
+  "silver": [
+   "US20130031097"
+  ],
+  "candidates": [
+   "US20050126874",
+   "US20150354671",
+   "US20130031097",
+   "US20200035229",
+   "US20080270120",
+   "US8429179",
+   "US20160017971",
+   "US20090318779"
+  ],
+  "parent_claims": "A system comprising: one or more computer processors; and a memory containing a program which when executed by the one or more computer processors performs an operation, the operation comprising: receiving an electronic document including textual data; generating a plurality of importance scores for a plurality of words included in the electronic document by processing the electronic document using a trained passage encoder; identifying a plurality of important words, from the plurality of words, based on the plurality of importance scores; generating one or more clusters of words, from the plurality of important words, wherein each of the one or more clusters of words includes at least one of the plurality of important words; selecting, for a first cluster of the one or more clusters of words, a representative word; mapping the representative word for the first cluster to one or more concepts from a predefined list of concepts; disambiguating the one or more concepts to identify a set of relevant concepts for the electronic document; and generating an annotated version of the electronic document based at least in part on the set of relevant concepts.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14586006_c15",
+  "application_number": "14586006",
+  "claim_number": 15,
+  "title": "MULTI-TOUCH TOUCH SCREEN AND ITS JUNCTION AREA TOUCH SENSING METHOD",
+  "abstract": "ABSTRACT OF THE DISCLOSURE  A multi-touch touch screen and its junction area touch sensing method are disclosed. The multi-touch touch screen consists of multiple touch screens each including a touch-sensing 5 device having a touch-sensing layer for sensing the present of one or multiple points and generating a respective sensing information and a controller for computing the center or centroid of each sensing information and the distance between the centers or centroids of each two sensing information and then comparing each 10 computed distance with a predetermined reference distance and then determining the contact to be a multi-point of contact if the computed distance is larger than the predetermined reference value, or a single-point of contact if the computed distance is smaller than the predetermined reference value.  32",
+  "claim": "15. The junction area touch sensing method as claimed in claim 11, wherein the predetermined reference distance value is larger than or equal to the gap distance of the junction area.",
+  "gold": [
+   "US20110084927"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20110084927",
+   "US20050015436",
+   "US20070288721",
+   "US7002470",
+   "US20070245266",
+   "US20090017796",
+   "US20120148102",
+   "US20140196042"
+  ],
+  "parent_claims": "A multi-touch touch screen, comprising a plurality of touch screens arranged in an array, each the touch screen comprising a touch-sensing device and a controller electrically coupled with the touch-sensing device, the touch-sensing device comprising a touch-sensing layer adapted for sensing the presence of at least one point of contact of at least one external object with the surface thereof, the controller being adapted for computing the center of each the sensing information and the distance between the centers of each two the sensing information, and then comparing each computed distance with a predetermined reference distance, and then determining the contact to be a multi-point of contact if the computed distance is larger than the predetermined reference value, or a single-point of contact if the computed distance is smaller than the predetermined reference value.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "13692384_c13",
+  "application_number": "13692384",
+  "claim_number": 13,
+  "title": "METHOD AND APPARATUS FOR REMOTE WORKSTATION SYNCHRONIZATION",
+  "abstract": "ABSTRACT Methods, apparatuses, and computer program products are described herein that are configured to provide remote access to a workstation operating in a medical domain via a zero configuration protocol. In some example embodiments, a method is provided that comprises activating a viewing application that is configured to connect to a remote workstation, via a zero configuration protocol, and enable a view of medical application data. The method of this embodiment may also include receiving an indication of a current patient context. In some example embodiments, the current patient context identifies the medical application data that is currently being viewed at the remote workstation relating a particular patient that is available for viewing in the viewing application. The method of this embodiment may also include accessing the medical application data in the viewing application based on the current patient context.  LEGAL 0 2/33760 1 28v1                 - 23 -               AttyDktNo: 050704/425193",
+  "claim": "13. A computer program product according to Claim 8, wherein the remote workstation is a picture archiving and communication system.",
+  "gold": [
+   "US20030050802"
+  ],
+  "silver": [
+   "US20070170239",
+   "US20050252971"
+  ],
+  "candidates": [
+   "US20030050802",
+   "US20060005157",
+   "US6547580",
+   "US20090217043",
+   "US20070170239",
+   "US20040088796",
+   "US20050252971",
+   "US20080306999"
+  ],
+  "parent_claims": "A computer program product comprising: at least one computer readable non-transitory memory medium having program code instructions stored thereon, the program code instructions, which when executed by an apparatus cause the apparatus at least to: activate a viewing application that is configured to connect to a remote workstation, via a zero configuration protocol, and enable a view of medical application data; receive an indication of a current patient context, wherein the current patient context identifies the medical application data that is currently being viewed at the remote workstation relating a particular patient that is available for viewing in the viewing application; and access the medical application data in the viewing application based on the current patient context.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15047432_c18",
+  "application_number": "15047432",
+  "claim_number": 18,
+  "title": "Dynamic Customization of Mobile Communication Device Access Point Name (APN) Selection",
+  "abstract": "ABSTRACT  A user equipment (UE) comprising a processor, a non-transitory memory, wherein the non-transitory memory comprises a default access point name (APN), a cellular radio transceiver, a first mobile application, stored in the non-transitory memory, and a dynamic customization application, stored in the non-transitory memory. When executed by the processor, the dynamic customization application receives an index that associates a plurality of mobile applications to APNs via the cellular radio transceiver, wherein the index associates the first mobile application to a first APN that is different from the default APN, stores the index in the non-transitory memory, receives a request to establish a data communication session from the first mobile application, looks up the first APN in the index based on a name of the first mobile application, and establishes a data communication session over a communication channel defined by the first APN via the cellular radio transceiver.  358301 -v1 /4300-65400             35",
+  "claim": "18. The UE of claim 14, wherein the first APN identifies an unbilled traffic communication channel.",
+  "gold": [
+   "US20150215845",
+   "US20150188877",
+   "US20160277889"
+  ],
+  "silver": [
+   "US20140316732"
+  ],
+  "candidates": [
+   "US20150215845",
+   "US20150188877",
+   "US8434492",
+   "US20140316732",
+   "US20160277889",
+   "US20070255934",
+   "US20110013792",
+   "US20050138175"
+  ],
+  "parent_claims": "A user equipment (UE), comprising: a processor; a non-transitory memory, wherein the non-transitory memory comprises a default access point name (APN); a cellular radio transceiver; a first mobile application, stored in the non-transitory memory; and a dynamic customization application, stored in the non-transitory memory that, when executed by the processor, receives an index that associates a plurality of mobile applications to APNs via the cellular radio transceiver, wherein the index associates the first mobile application to a first APN that is different from the default APN, stores the index in the non-transitory memory, receives a request to establish a data communication session from the first mobile application, looks up the first APN in the index based on a name of the first mobile application, and establishes a data communication session over a communication channel defined by the first APN via the cellular radio transceiver.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16180182_c9",
+  "application_number": "16180182",
+  "claim_number": 9,
+  "title": "MOTORIZED AQUATIC ANIMAL DETERRENT",
+  "abstract": "ABSTRACT A motorized, floating device is associated with another aquatic device that carries a passenger or passengers ( \" associated aquatic device\"). The invention comprises components such as one or more magnetic field emitters that deter aquatic animals from approaching the associated aquatic device without interfering with the operation of the associated aquatic device. The associated aquatic device may be a surfboard, a raft, a personal watercraft, or other similar small craft that floats in water. The invention may be used with larger boats and other watercraft. The motorized aquatic animal deterrent is tethered to the associated aquatic device to follow movement of the associated aquatic device but is spaced apart from the associated aquatic device. 11",
+  "claim": "9. A motorized aquatic animal deterrent as described in Claim 1, further comprising a keel that extends below the housing.",
+  "gold": [
+   "US10537095",
+   "US20150183498",
+   "US20080300742"
+  ],
+  "silver": [],
+  "candidates": [
+   "US10537095",
+   "US20080067534",
+   "US20150043575",
+   "US20080296697",
+   "US20150183498",
+   "US9278064",
+   "US20080300742",
+   "US20140111648"
+  ],
+  "parent_claims": "A motorized aquatic animal deterrent, comprising: a housing, the housing comprising propulsion, a guidance control, a propulsion speed controller, a position locator, a magnetic field emitter that broadcasts a magnetic field around a spaced apart and associated aquatic device to which the motorized aquatic animal deterrent is tethered, wherein, in use, the position locator communicates with the guidance control and the motor speed control to tether the motorized aquatic animal deterrent to the associated aquatic device.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14873712_c6",
+  "application_number": "14873712",
+  "claim_number": 6,
+  "title": "INFERRING SOCIAL PROTOCOLS GUIDING THE USE OF PORTABLE DEVICES",
+  "abstract": "ABSTRACT  Interaction data from one or more sensors in an environment are obtained. One or more patterns of use of one or more devices in the environment based on the interaction data are detected. One or more policies of use of the one or more devices in the environment based on 5 the detected pattern are generated. A notification of the one or more policies is provided in the environment.  YO R920150533US1                          21",
+  "claim": "6. The method of claim 5, wherein the notification is provided to an application installed on the one or more devices in the environment.",
+  "gold": [
+   "US20140120961",
+   "US20150215832"
+  ],
+  "silver": [
+   "US8634813"
+  ],
+  "candidates": [
+   "US20140120961",
+   "US20110159324",
+   "US20110307949",
+   "US7780306",
+   "US8634813",
+   "US20070025325",
+   "US20150215832",
+   "US20110231940"
+  ],
+  "parent_claims": "A method comprising: obtaining interaction data from one or more sensors in an environment; detecting one or more patterns of use of one or more devices in the environment based on the interaction data; generating one or more policies of use of the one or more devices in the environment based on the detected pattern; and providing a notification of the one or more policies in the environment.\nThe method of claim 1, wherein the notification is provided to the one or more devices in the environment.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "15210264_c18",
+  "application_number": "15210264",
+  "claim_number": 18,
+  "title": "VIDEO COMPOSITION BY DYNAMIC LINKING",
+  "abstract": "ABSTRACT A computer receives one or more media content source locations. The computer  determines two or more media content items associated with the one or more received media  content source locations. The computer negotiates digital rights associated with the two or  more media content items. The computer pre-fetches the two or more media content items  from the one or more media content source locations. The computer determines at least one  digital characteristic of a first media content item of the two or more media content items does  not match at least one digital characteristic of a second media content item of the two or more  media content items. The computer resamples the first media content item of the two or more  media content items. The computer publishes a composition of the two or more media content  items to appear as one linked asset with uniform digital characteristics. CA920140018US2 Page 27 of 27",
+  "claim": "18. The computer system of claim 15, wherein a media content item includes at least one of a video, a video segment, an audio recording, and an audio segment.",
+  "gold": [
+   "US20110161409",
+   "US20140096263"
+  ],
+  "silver": [
+   "US20100169977",
+   "US20100333154"
+  ],
+  "candidates": [
+   "US20100169977",
+   "US20150215128",
+   "US20140365960",
+   "US20110161409",
+   "US20100333154",
+   "US20140096263",
+   "US8784383",
+   "US20130269019"
+  ],
+  "parent_claims": "A computer system for media content composition from distributed sources, the computer system comprising: one or more computer processors; one or more computer readable storage media; program instructions stored on the computer readable storage media for execution by at least one of the one or more processors, the program instructions comprising: program instructions to receive one or more media content source locations; program instructions to determine two or more media content items associated with the one or more received media content source locations; program instructions to negotiate digital rights associated with the two or more media content items; responsive to negotiating digital rights associated with the two or more media content items, program instructions to pre-fetch the two or more media content items from the one or more media content source locations; program instructions to determine at least one digital characteristic of a first media content item of the two or more media content items does not match at least one digital characteristic of a second media content item of the two or more media content items; responsive to determining at least one digital characteristic of a first media content item of the two or more media content items does not match at least one digital characteristic of a second media content item of the two or more media content items, program instructions to resample the first media content item of the two or more media content items; and program instructions to publish a composition of the two or more media content items to appear as one linked asset with uniform digital characteristics.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "16735862_c12",
+  "application_number": "16735862",
+  "claim_number": 12,
+  "title": "MULTI-INPUT MULTI-OUTPUT GUIDED WAVE SYSTEM AND METHODS FOR USE THEREWITH",
+  "abstract": "ABSTRACT OF THE DISCLOSURE In accordance with one or more embodiments, a MIMO transceiver generates first electromagnetic signals convey first data in accordance with one or more MIMO techniques. The MIMO transceiver generates, responsive to the first electromagnetic signals, first electromagnetic waves on a plurality of transmission lines, wherein the first electromagnetic waves are guided by a plurality of surfaces of the plurality of transmission lines, wherein the first electromagnetic waves propagate along the plurality of transmission lines without requiring an electrical return path, wherein the first electromagnetic waves convey the first data. Page 141 of 141 5",
+  "claim": "12. The communication system of claim 11, wherein the plurality of MIMO techniques includes: a precoding, a spatial multiplexing, a mode division multiplexing, or a diversity coding or a combination thereof.",
+  "gold": [
+   "US10554235",
+   "US20160112115"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20040092901",
+   "US20120208381",
+   "US8547459",
+   "US20130021153",
+   "US20070133263",
+   "US10554235",
+   "US20160112115",
+   "US9379321"
+  ],
+  "parent_claims": "A communication system, comprising: a plurality of couplers; and a multi-input multi-output (MIMO) transceiver, coupled to the plurality of couplers, the MIMO transceiver facilitating a transmission of first electromagnetic waves via the plurality of couplers on a plurality of transmission lines of an electric power transmission system, wherein the first electromagnetic waves are guided by a plurality of surfaces of the plurality of transmission lines, wherein the first electromagnetic waves propagate along the plurality of transmission lines without requiring an electrical return path, wherein the first electromagnetic waves convey first data in accordance with one or more MIMO techniques, and wherein the MIMO transceiver includes a MIMO processor configured to receive channel state feedback indicating channel conditions associated with propagation of the first electromagnetic waves along the plurality of transmission lines, wherein, when the channel conditions correspond to first noise and interference conditions, the MIMO processor selects at least one first MIMO technique to simultaneously send multiple parallel channels of data over differing ones of plurality of transmission lines via the propagation of the first electromagnetic waves, and wherein, when the channel conditions correspond to second noise and interference conditions, the MIMO processor selects a second MIMO technique to simultaneously send the same data over each of the plurality of transmission lines via the propagation of the first electromagnetic waves.\nThe communication system of claim 1, wherein the MIMO transceiver includes a plurality of transceivers.\nThe communication system of claim 6, wherein the MIMO transceiver further includes a plurality of radio frequency front ends, coupled to the plurality of couplers, configured to generate first electromagnetic signals to facilitate launching of the first electromagnetic waves on the plurality of transmission lines via the plurality of couplers.\nThe communication system of claim 7, wherein the MIMO processor is further configured to control the plurality of radio frequency front ends to generate the first electromagnetic signals in accordance with the one or more MIMO techniques, and wherein the MIMO processor selects the at least one first MIMO technique to simultaneously send the multiple parallel channels of data over the differing ones of plurality of transmission lines via the propagation of the first electromagnetic waves via differing wave modes, and wherein the MIMO processor selects the second MIMO technique to simultaneously send the same data over each of the plurality of transmission lines via the propagation of the first electromagnetic waves via the same wave mode.\nThe communication system of claim 8, wherein the MIMO processor selects the one or more MIMO techniques from a plurality of MIMO techniques.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "17274908_c1",
+  "application_number": "17274908",
+  "claim_number": 1,
+  "title": "SYSTEM AND METHOD FOR MULTI-SITE RADIOTHERAPY",
+  "abstract": "ABSTRACTABST  17274908  2  34  2021-03-10   INTERNATIONAL APPLICATION PUBLISHED UNDER THE PATENT COOPERATION TREATY (PCT)  (19) World Intellectual Property Organization  International Bureau  (43) International Publication Date 26 March 2020 (26.03.2020) 9  9  I  V  III  11111  I IIII ~  I  II  I  VII  III  IID II H I  I  I II H I  V  III  V III I  II  I  I  I III H III D I  iii  I  (10) International Publication Number  WO 2020/061179 A l  WIP O I P CT  (51) International Patent Classification:  A6JN5/1 0 (2006.01)        A6 JN 5/0 1 (2006.01)  A6JN  5/ 00 (2006.01)       G OJT  1 /02 (2006.01)  (21) International Application Number:  PCT/US2 0 19/05 1710  (22) International Filing Date:  18 September 2019 (18.09.2019)  (25) Filing Language:  (26) Publication Language:  (30) Priority Data:  62/73 3,263 English English  19 September 2018 (19.09.2018) US  (71) Applicant: THE    UNIVERSITY     OF    CHICAGO [US/US]; 5113 S . Harper Avenue, Suite  2C , Chicago, Illi- nois 60615 (US).  (72) Inventors: CHMURA, Steven J.; 429 E. North Water  Street, Chicago, Illinois 60611 (US). LU, Shan; 405 N.  Wabash Avenue, #4811, Chicago, Illinois 60611 (US).  WEICHSELBAUM, Ralph R.; 209 E. Lakeshore Drive,  #7,  C hicago, Illinois 60611 (US).  (74) Agent: BRENNAN, Patrick E. et al.; Armstrong Teas- dale LLP, 7700 Forsyth Boulevard, St. Louis, Missouri  63 105-1847 (US).  (81) Designated States (unless otherwise indicated, for every kind of national protection available): AE, AG, AL, AM, AO , AT, AU, AZ, BA, BB, BG, BH, BN, BR, BW , BY, BZ, CA, CH, CL, CN, CO, CR, CU, CZ, DE, DJ, DK, DM, DO, DZ, EC, EE, EG, ES, F I , GB, GD, GE, GH, GM, GT, HN, HR, HU, ID, IL, IN, IR, IS, JO, JP,  K E, KG, K H, KN, KP,  K R, KW, KZ, LA, LC, LK, LR, LS, LU, LY, MA, MD, ME, MG, MK, MN, MW , MX, MY, MZ, NA, NG, NI, NO, NZ, O M, PA, PE, PG, PH, PL, PT, QA, RO, RS, RU, RW, SA,  (54) Title: SYSTEM AN D METHOD FOR MULTI-SITE RADIOTHERAPY 300 322  Z  U  BODY  TUMOR  BEAM  BEAM  START  80  320  100 -  _ 318  80 - 316  40  20  -  -10-  0  5  -5  0                      -5        Y  306    308            5 312  X  310             10  FIG. 3  (57) Abstract: A method of radiating a plurality of masses in a patient is provided, including receiving a three-dimensional model of the patient, the model including respective locations of a plurality of OAR s , receiving a set of locations in the model corresponding to the masses, respective prescribed radiation dosages for the masses, and respective radiation limits for the OAR s . The method includes computing a candidate set of beams having respective beam paths that travel through at least one of the masses. The method includes scoring the candidate set of beams based on respective dosages provided to the masses, respective dosages provided to the OAR s , and beams in a set of selected beams for treatment, adding a best-scoring beam among the candidate set of beams to the set of selected beams, and radiating the masses using the set of selected beams.  [Continued on next page]  TREATMENT FOR 10 TUMORS  304 302  0  0  0  0   W  2020/06 1179    A l  |11111|I|I|I||||||||||||I|||||||DI||lI||I|  I||||||||||||||||||  |HI  l|ii||III|DI|  |I|  |I|D||liii SC, SD, SE, SG, SK, SL, SM, ST, S V, SY, TH, TJ, TM, TN,  TR, TT, TZ, UA, UG, US, UZ, VC, VN, ZA, ZM, ZW.  (84) Designated States (unless otherwise indicated, for every kind of regional protection available): ARIPO (BW, GH , GM, K E, LR, LS, MW, MZ, NA, RW, SD, SL, ST, SZ, TZ,  UG, ZM, ZW), Eurasian (AM, AZ, BY, KG, KZ, RU, TJ,  TM), European (AL, AT, BE, BG, CH, CY, CZ, DE, DK,  EE, ES, F l , FR, GB, GR, HR, HU, IE, IS, IT, LT, LU, LV,  MC, M K, MT ,  NL , NO, PL, PT, RO, RS, SE, SI, SK, SM,  TR), OAPI (BF, BJ, CF , CG, C I , CM, GA, GN, GQ, GW, KM, ML, MR , NE, SN, TD, TG).  Published:  -    with international search report ( Art. 2 1(3))    (12)",
+  "claim": "1. A method of radiating a plurality of masses in a patient, the method comprising: receiving a three-dimensional model of the patient, the three-dimensional model including respective locations of a plurality of organs at risk; receiving a set of locations in the three-dimensional model corresponding to the plurality of masses; receiving respective prescribed radiation dosages for the plurality of masses; receiving respective radiation limits for the plurality of organs at risk; computing a candidate set of beams having respective beam paths that travel through at least one of the plurality of masses; scoring the candidate set of beams based on respective dosages provided to the plurality of masses, respective dosages provided to the plurality of organs at risk, and beams in a set of selected beams for treatment; adding a best-scoring beam among the candidate set of beams to the set of selected beams; and radiating the plurality of masses using the set of selected beams.",
+  "gold": [
+   "US20160016008"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20130078371",
+   "US20170006387",
+   "US20060083466",
+   "US20150241925",
+   "US20160141865",
+   "US20160016008",
+   "US20140248708",
+   "US9608592"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "16356144_c10",
+  "application_number": "16356144",
+  "claim_number": 10,
+  "title": "WEAR LINER FOR BLADE OUTER AIR SEAL",
+  "abstract": "ABSTRACT A blade outer air seal assembly includes a seal segment that has a base portion that extends between a first circumferential side and a second circumferential side and from a first axial side to a second axial side. A first wall is axially spaced from a second wall. The first and second walls extend from the base portion to an outer wall to define a circumferentially extending seal passage. A wear liner is within the seal passage. 16",
+  "claim": "10. The assembly of claim 1, wherein the wear liner extends a circumferential width of the outer wall.",
+  "gold": [
+   "US10458268"
+  ],
+  "silver": [],
+  "candidates": [
+   "US20150223149",
+   "US9633511",
+   "US10458268",
+   "US8425377",
+   "US20140329117",
+   "US20120242617",
+   "US20100061360",
+   "US20110111915"
+  ],
+  "parent_claims": "A blade outer air seal assembly, comprising: a seal segment having a base portion extending between a first circumferential side and a second circumferential side and from a first axial side to a second axial side, a first wall axially spaced from a second wall, the first and second walls extending from the base portion to an outer wall to define a circumferentially extending seal passage; and a wear liner within the seal passage.",
+  "is_dependent": true
+ },
+ {
+  "case_id": "14043574_c18",
+  "application_number": "14043574",
+  "claim_number": 18,
+  "title": "CONTROL OF IMPEDANCE OF RF DELIVERY PATH",
+  "abstract": "ABSTRACT A plasma system includes an RF generator and a matchbox including an impedance match in g circuit, which is coupled to the RF generator via an RF cable The plasma system includes a chuck and a plasma reactor coupled to the matchbox via an RF line The RF line forms a portion of an RF supply path, which extends between the RF generator through the matchbox, and to the chuck The plasma system further includes a phase adjust in g circuit coupled to the RF supply path between the impedance match in g circuit and the chuck The phase adjusting circuit has an end coupled to the RF supply path and another end that is grounded The plasma system includes a controller coupled to the phase adjust in g circuit The controller is used for chang in g a parameter of the phase adjust in g circuit to control an impedance of the RF supply path based on a tune recipe LAM2P782/ASP/NVP                  45                       PATENT APPLICATION",
+  "claim": "18. A system comprising a filter, the filter located between an impedance matching circuit and a plasma chamber, wherein the filter is coupled to ground, the filter used to control an impedance of a radio frequency (RF) signal to be delivered to the plasma chamber, the RF signal output from the impedance matching circuit towards the plasma reactor.",
+  "gold": [
+   "US20130133834",
+   "US6583572"
+  ],
+  "silver": [
+   "US6727655"
+  ],
+  "candidates": [
+   "US20060085200",
+   "US20130133834",
+   "US20110107264",
+   "US7382448",
+   "US6737887",
+   "US6727655",
+   "US20090318844",
+   "US6583572"
+  ],
+  "parent_claims": "",
+  "is_dependent": false
+ },
+ {
+  "case_id": "16949224_c18",
+  "application_number": "16949224",
+  "claim_number": 18,
+  "title": "GOLF CLUB HEADS COMPRISING A THERMOPLASTIC COMPOSITE MATERIAL",
+  "abstract": "ABSTRACT  A golf club head includes a front body and a rear body coupled to the front body to define a hollow cavity therebetween. The front body includes a strike face that defines a ball striking surface, a hosel, and a frame that at least partially surrounds the strikeface and extends rearward from a perimeter of the strikeface away from the ball striking surface. The strike face and frame are formed from a thermoplastic composite comprising a thermoplastic polymer having a plurality of discontinuous fibers embedded therein. Each of the plurality of discontinuous fibers have a length of less than about 40 mm. The specific gravity of the thermoplastic can range between 1.0 and 2.0. In some embodiments, the thermoplastic composite is 20 % to 70 % fibers by volume.     29  K MC-18- 0 16-A-C 1 -US",
+  "claim": "18. The polymeric front body of claim 12, wherein, the specific gravity of the thermoplastic composite is in a range of 1.0 to 2.0.",
+  "gold": [
+   "US9033822",
+   "US10806977"
+  ],
+  "silver": [
+   "US20060079349",
+   "US20130225320"
+  ],
+  "candidates": [
+   "US9033822",
+   "US9599581",
+   "US20060079349",
+   "US20170281211",
+   "US20130225320",
+   "US20190050621",
+   "US20180068160",
+   "US10806977"
+  ],
+  "parent_claims": "A polymeric front body of a golf club head comprising: a strike face defining a ball striking surface, the strike face having a geometric center and defining a horizontal axis extending through the geometric center; a frame that at least partially surrounds the strikeface and extends rearward from a perimeter of the strikeface away from the ball striking surface, the frame defining a crown portion and a sole portion; a hosel, wherein the horizontal axis extends between the geometric center and the hosel and between the crown and at least a portion of the sole; wherein the strike face and frame comprise a thermoplastic composite comprising a thermoplastic polymer having a plurality of discontinuous fibers embedded therein, each of the plurality of discontinuous fibers have a length in range of 5 mm to 12 mm.",
+  "is_dependent": true
+ }
+]

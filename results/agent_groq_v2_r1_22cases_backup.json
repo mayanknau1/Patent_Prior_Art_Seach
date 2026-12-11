@@ -1,0 +1,3027 @@
+{
+ "metrics": {
+  "n_cases": 22,
+  "recall@5": 0.689,
+  "hit@5": 0.773,
+  "recall@10": 0.735,
+  "hit@10": 0.818,
+  "recall@20": 0.75,
+  "hit@20": 0.818,
+  "MRR": 0.623
+ },
+ "cases": [
+  {
+   "case_id": "16905891_c1",
+   "gold": [
+    "US10205256"
+   ],
+   "ranked": [
+    "US10205256",
+    "US8834185",
+    "US20070026905",
+    "US20120064758",
+    "US20040152982",
+    "US20190195788",
+    "US20200020647",
+    "US20120295539",
+    "US8371709",
+    "US20190049314",
+    "US20070070645",
+    "US20150182285",
+    "US20080186667",
+    "US20190088241",
+    "US20060236313",
+    "US20120175969",
+    "US20140188325",
+    "US20120208381",
+    "US20130042865",
+    "US9254047",
+    "US20050133100",
+    "US20120241211",
+    "US20150282322",
+    "US6950314",
+    "US20120127412",
+    "US20150364371",
+    "US8172596",
+    "US20140338923",
+    "US20150080708",
+    "US20100008038",
+    "US20170171440",
+    "US20060083466",
+    "US7038133",
+    "US9486663",
+    "US20120154222",
+    "US20060205141",
+    "US20080007931",
+    "US20050286240",
+    "US9141156",
+    "US20130075567",
+    "US20150129899",
+    "US20140132856",
+    "US20050113927",
+    "US20130140231",
+    "US20140217813",
+    "US20160181399",
+    "US20080073193",
+    "US20080014777",
+    "US20100276132",
+    "US20070241378"
+   ],
+   "features": {
+    "problem": "Provides a mechanically robust and precisely aligned plug connector that accommodates a larger printed circuit board area for more contacts while preventing mis\u2011alignment and strain on the PCB during mating with a socket connector.",
+    "features": [
+     "An insulative housing comprising a main body, a forward\u2011projecting reinforcement, and a pair of baffle plates.",
+     "A printed circuit board (PCB) that is partially received in the housing and extends forward beyond the reinforcement.",
+     "The reinforcement is designed to wrap around the PCB, offering strain\u2011relief and structural support.",
+     "The front end of the PCB exposed outside the main body has a horizontal width greater than the reinforcement, allowing a larger contact area.",
+     "A limiting groove formed between each baffle plate and the PCB that guides and aligns the plug connector during mating with a socket connector."
+    ]
+   },
+   "queries": [
+    "reinforced plug connector with PCB strain relief",
+    "insulative housing baffle plates alignment groove connector",
+    "wide PCB front end plug connector reinforcement",
+    "structural support plug connector PCB wrap reinforcement"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US8834185": {
+     "score": 2.0,
+     "reason": "Only generic insulative housing and latch, no PCB or reinforcement features.",
+     "final": 0.52
+    },
+    "US10205256": {
+     "score": 4.0,
+     "reason": "Discloses a plug with insulating body and fixed circuit board extending forward, but lacks reinforcement, baffle plates, and limiting groove.",
+     "final": 0.637
+    },
+    "US20120064758": {
+     "score": 1.0,
+     "reason": "Describes a generic HDMI plug body and pins, without PCB or structural details of the claim.",
+     "final": 0.364
+    },
+    "US20190195788": {
+     "score": 0.0,
+     "reason": "Unrelated wheel\u2011mounted soil sensor technology.",
+     "final": 0.295
+    },
+    "US20200020647": {
+     "score": 0.0,
+     "reason": "Semiconductor chip module, not a plug connector.",
+     "final": 0.294
+    },
+    "US20120295539": {
+     "score": 0.0,
+     "reason": "Electrical isolation system, unrelated to plug connector structure.",
+     "final": 0.279
+    },
+    "US20190049314": {
+     "score": 0.0,
+     "reason": "Unrelated; no housing, PCB, or connector features.",
+     "final": 0.261
+    },
+    "US20070026905": {
+     "score": 2.0,
+     "reason": "Same general electronics field with a PCB, but lacks housing, reinforcement, baffle plates, or limiting groove.",
+     "final": 0.373
+    },
+    "US20040152982": {
+     "score": 1.0,
+     "reason": "Only shares a generic housing concept; no connector-specific elements.",
+     "final": 0.297
+    },
+    "US8371709": {
+     "score": 1.0,
+     "reason": "General housing and PCB presence, but no reinforcement, baffle plates, or guiding groove.",
+     "final": 0.262
+    },
+    "US20070070645": {
+     "score": 1.0,
+     "reason": "Mentions housing and components on a PCB, yet lacks connector-specific structures.",
+     "final": 0.225
+    }
+   },
+   "version": 2,
+   "tokens": 5788,
+   "llm_calls": 4,
+   "seconds": 30.9,
+   "error": null
+  },
+  {
+   "case_id": "16066067_c10",
+   "gold": [
+    "US20170193920"
+   ],
+   "ranked": [
+    "US20170243539",
+    "US20160190228",
+    "US20170193920",
+    "US20110164018",
+    "US20100073358",
+    "US20170122991",
+    "US8330772",
+    "US20070229446",
+    "US20120132824",
+    "US20120133275",
+    "US20180151045",
+    "US20120293466",
+    "US20090009180",
+    "US20160148104",
+    "US20190050621",
+    "US20180206734",
+    "US20130111237",
+    "US20150035510",
+    "US8482722",
+    "US20170302508",
+    "US20190365224",
+    "US20130207965",
+    "US7592756",
+    "US20110163701",
+    "US20130044801",
+    "US20070115183",
+    "US20140049449",
+    "US10326358",
+    "US20150145889",
+    "US8450975",
+    "US20150187279",
+    "US20150009108",
+    "US20050213387",
+    "US20100138026",
+    "US20110242050",
+    "US20120123711",
+    "US6737887",
+    "US20070106508",
+    "US8069186",
+    "US20150091850",
+    "US20110068700",
+    "US20040178737",
+    "US20140089764",
+    "US20050214690",
+    "US20050270236",
+    "US20130141070",
+    "US20120154588",
+    "US20100134786",
+    "US20110068701",
+    "US6853174"
+   ],
+   "features": {
+    "problem": "Non\u2011uniform current flow and brightness across an organic electroluminescence (OLED) display caused by variations in the electrical characteristics of individual OLED elements, leading to degraded image quality and requiring a method to detect and compensate for these variations without complex per\u2011pixel sensing.",
+    "features": [
+     "A display unit comprising scanning lines, data lines, a power\u2011source line, and pixel circuits each containing an OLED element.",
+     "A driving circuit that sequentially drives the scanning and data lines to render image data.",
+     "A current\u2011measuring unit that measures the total current flowing in the power\u2011source line from a cathode terminal that is common to all OLED elements.",
+     "A current\u2011distribution\u2011pattern generating unit that creates a two\u2011dimensional current distribution map by displaying a series of predetermined current\u2011measurement patterns (e.g., sine\u2011wave or cosine\u2011wave shaped patterns) and using the measured currents.",
+     "An image\u2011signal correcting unit that adjusts the image signal for each pixel based on the derived current distribution pattern to compensate for element\u2011wise variations."
+    ]
+   },
+   "queries": [
+    "global current measurement OLED display uniformity compensation",
+    "pixelwise brightness correction using line current sensing",
+    "display power line current mapping for OLED variation",
+    "inverse pattern current profiling organic electroluminescent panel"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20170193920": {
+     "score": 1.0,
+     "reason": "Only same general OLED display field, no current measurement feature.",
+     "final": 0.46
+    },
+    "US20170243539": {
+     "score": 2.0,
+     "reason": "Describes OLED panel with power line but lacks current measuring unit.",
+     "final": 0.511
+    },
+    "US20170122991": {
+     "score": 0.0,
+     "reason": "Unrelated power\u2011distribution impedance estimation technology.",
+     "final": 0.366
+    },
+    "US8330772": {
+     "score": 0.0,
+     "reason": "Unrelated image\u2011signal processing, no OLED display or current measurement.",
+     "final": 0.364
+    },
+    "US20120132824": {
+     "score": 0.0,
+     "reason": "Radiographic sensor apparatus, unrelated to OLED display devices.",
+     "final": 0.304
+    },
+    "US20160190228": {
+     "score": 3.0,
+     "reason": "Shows common cathode line in OLED display but lacks a current measuring unit.",
+     "final": 0.466
+    },
+    "US20100073358": {
+     "score": 2.0,
+     "reason": "Same general OLED display field but no current\u2011measuring unit or common\u2011cathode measurement disclosed.",
+     "final": 0.388
+    },
+    "US20070229446": {
+     "score": 1.0,
+     "reason": "LED driving apparatus; unrelated to OLED current measurement from a common cathode.",
+     "final": 0.324
+    },
+    "US20120133275": {
+     "score": 0.0,
+     "reason": "Method of manufacturing a flat\u2011panel display; does not address current measurement or common cathode.",
+     "final": 0.239
+    },
+    "US20110164018": {
+     "score": 3.0,
+     "reason": "Pixel circuit for OLED display shares device type, but lacks a current\u2011measuring unit tied to a common cathode.",
+     "final": 0.416
+    }
+   },
+   "version": 2,
+   "tokens": 6017,
+   "llm_calls": 4,
+   "seconds": 47.8,
+   "error": null
+  },
+  {
+   "case_id": "14729691_c1",
+   "gold": [
+    "US20080172741"
+   ],
+   "ranked": [
+    "US20090282485",
+    "US20110035784",
+    "US20070186269",
+    "US7444508",
+    "US20160063117",
+    "US20100195655",
+    "US20070055564",
+    "US20140324827",
+    "US20110321084",
+    "US20100333154",
+    "US20120123865",
+    "US9003554",
+    "US20110161409",
+    "US20150172760",
+    "US20120284597",
+    "US20080306999",
+    "US20040128682",
+    "US10963924",
+    "US20110212717",
+    "US20070266047",
+    "US7650392",
+    "US20070237136",
+    "US8594931",
+    "US20210380126",
+    "US20130346868",
+    "US20050020223",
+    "US20100332595",
+    "US9122832",
+    "US20110202453",
+    "US20050071280",
+    "US20200099698",
+    "US20070240221",
+    "US9589048",
+    "US20090327275",
+    "US20060271947",
+    "US20100281107",
+    "US20040019853",
+    "US20160098561",
+    "US20160330074",
+    "US20100199343",
+    "US11504560",
+    "US7543005",
+    "US20150112883",
+    "US20150269050",
+    "US20030177074",
+    "US20060230289",
+    "US20070255934",
+    "US20110153236",
+    "US20030081539",
+    "US20120265637"
+   ],
+   "features": {
+    "problem": "Malware can spread silently through network traffic by masquerading as legitimate web content. The invention provides a way to detect such malicious activity early by creating a trusted profile of known\u2011good website content and source, then continuously comparing live network streams against this profile to spot inconsistencies that indicate malware infection or compromise.",
+    "features": [
+     "Initialize a browser profile that stores a trusted source and a first set of content features extracted from a known\u2011good (first) website.",
+     "Record the first plurality of content features and the trusted source within the browser profile for later reference.",
+     "Continuously scan the inbound network stream to the host for a second content feature that belongs to a second website\u2019s content feature set.",
+     "Compare the second content feature with the stored first content features to determine a match and assess whether the overall second feature set is consistent with the trusted profile.",
+     "Verify that the source of the second website matches the trusted source recorded in the profile.",
+     "Generate an alert when either the feature set is inconsistent with the trusted profile or the website source does not match the trusted source, indicating possible malware activity."
+    ]
+   },
+   "queries": [
+    "trusted website profile malware detection network stream",
+    "browser content fingerprint anomaly detection malicious traffic",
+    "web source verification early malware spread prevention",
+    "network traffic profiling against known good web content"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20090282485": {
+     "score": 6.0,
+     "reason": "discloses browser\u2011based malware detection in network streams, but lacks profiling of content features",
+     "final": 0.76
+    },
+    "US20160063117": {
+     "score": 1.0,
+     "reason": "only shares generic content\u2011analysis context, no malware detection",
+     "final": 0.434
+    },
+    "US20070055564": {
+     "score": 0.0,
+     "reason": "unrelated to malware detection or browser profiling",
+     "final": 0.36
+    },
+    "US20140324827": {
+     "score": 1.0,
+     "reason": "focuses on tagging search results, not security or malware detection",
+     "final": 0.355
+    },
+    "US20120123865": {
+     "score": 0.0,
+     "reason": "concerns shopping UI, no relevance to malware detection",
+     "final": 0.282
+    },
+    "US20110035784": {
+     "score": 7.0,
+     "reason": "covers cyber\u2011threat detection using browser\u2011stored data (cookies/history) and trusted source concepts",
+     "final": 0.7
+    },
+    "US20100333154": {
+     "score": 1.0,
+     "reason": "Only shares generic content handling concepts, no security or network profiling.",
+     "final": 0.337
+    },
+    "US20100195655": {
+     "score": 2.0,
+     "reason": "Deals with packet forwarding in networks, but lacks content feature profiling or malware detection.",
+     "final": 0.396
+    },
+    "US20070186269": {
+     "score": 3.0,
+     "reason": "Uses a user profile and content feature monitoring, yet unrelated to malware detection or network streams.",
+     "final": 0.448
+    },
+    "US7444508": {
+     "score": 3.0,
+     "reason": "Involves trusted source and profile setup for secure access, but no content feature matching or malware detection.",
+     "final": 0.441
+    },
+    "US20110321084": {
+     "score": 2.0,
+     "reason": "Extracts visual features from video frames, but does not address network streams, profiling, or malware.",
+     "final": 0.352
+    },
+    "US9003554": {
+     "score": 0.0,
+     "reason": "Focuses on human verification, unrelated to malware detection or content feature profiling.",
+     "final": 0.228
+    }
+   },
+   "version": 2,
+   "tokens": 6305,
+   "llm_calls": 4,
+   "seconds": 48.5,
+   "error": null
+  },
+  {
+   "case_id": "16529534_c16",
+   "gold": [
+    "US20190230685"
+   ],
+   "ranked": [
+    "US9801166",
+    "US20180026770",
+    "US20190230691",
+    "US20090241004",
+    "US20170288817",
+    "US20210298049",
+    "US9226202",
+    "US20130114577",
+    "US20190230685",
+    "US20110280169",
+    "US20130130703",
+    "US20190253193",
+    "US20190140730",
+    "US20120134279",
+    "US20060286994",
+    "US20110122968",
+    "US20170289202",
+    "US20180310283",
+    "US20150223149",
+    "US20180069679",
+    "US20160374009",
+    "US20100061360",
+    "US20150271840",
+    "US20120113794",
+    "US20080153497",
+    "US20100158031",
+    "US20230319533",
+    "US20190289497",
+    "US20130235737",
+    "US7428497",
+    "US20130083670",
+    "US20180039763",
+    "US7592756",
+    "US20100316122",
+    "US9589048",
+    "US20100008038",
+    "US20070223826",
+    "US20160119159",
+    "US20100290025",
+    "US20130246635",
+    "US20110208755",
+    "US10547397",
+    "US8005360",
+    "US7533188",
+    "US20040025180",
+    "US20200098477",
+    "US8183914",
+    "US7916675",
+    "US20170371024",
+    "US20140059160"
+   ],
+   "features": {
+    "problem": "In conventional HARQ operation each downlink transmission requires an individual ACK/NACK feedback, causing excessive uplink control overhead, increased latency, and inefficient use of PUCCH resources, especially in high\u2011throughput scenarios.",
+    "features": [
+     "Reception of multiple downlink control information (DCI) messages that are each associated with downlink transmissions belonging to a common HARQ\u2011ACK feedback group.",
+     "Embedding a request within one of those DCIs that conveys the group index (GI) of the HARQ\u2011ACK feedback group and designates a specific HARQ\u2011ACK transmission opportunity (TxOP).",
+     "Specification that the indicated TxOP is a Physical Uplink Control Channel (PUCCH) transmission slot for sending the feedback.",
+     "Aggregation of acknowledgment bits for all downlink transmissions in the identified group and transmission of the aggregated ACK/NACK bits over the indicated PUCCH TxOP.",
+     "Use of the group index to map the aggregated ACK bits to the corresponding downlink transmissions, enabling the base station to correctly interpret the group\u2011based feedback."
+    ]
+   },
+   "queries": [
+    "grouped HARQ acknowledgment feedback via PUCCH",
+    "aggregated ACK NACK transmission for downlink control group",
+    "common HARQ feedback group index signaling method",
+    "uplink control channel group-based HARQ ACK aggregation"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20210298049": {
+     "score": 2.0,
+     "reason": "Only generic HARQ ACK/NACK in unlicensed band, no DCI request or PUCCH indication.",
+     "final": 0.52
+    },
+    "US20190230691": {
+     "score": 3.0,
+     "reason": "Describes HARQ process IDs and resource configuration, but lacks DCI\u2011based request and PUCCH TxOP.",
+     "final": 0.569
+    },
+    "US20090241004": {
+     "score": 3.0,
+     "reason": "Focuses on bundled downlink subframes and representative ACK/NACK, not on DCI requests or PUCCH.",
+     "final": 0.565
+    },
+    "US20180026770": {
+     "score": 4.0,
+     "reason": "Covers PUCCH usage for uplink control information, yet does not disclose DCI\u2011based HARQ\u2011ACK group request.",
+     "final": 0.625
+    },
+    "US20130114577": {
+     "score": 2.0,
+     "reason": "Deals with HS\u2011DPCCH feedback for HSDPA, unrelated to DCI or PUCCH HARQ\u2011ACK grouping.",
+     "final": 0.498
+    },
+    "US20170288817": {
+     "score": 3.0,
+     "reason": "Addresses grant\u2011free HARQ ACK/NACK timing, but lacks the DCI request and PUCCH TxOP specifics.",
+     "final": 0.553
+    },
+    "US20190230685": {
+     "score": 2.0,
+     "reason": "general wireless uplink control, no HARQ-ACK or DCI-as-request detail",
+     "final": 0.482
+    },
+    "US9226202": {
+     "score": 3.0,
+     "reason": "covers HARQ feedback concatenation but lacks DCI request and PUCCH indication",
+     "final": 0.511
+    },
+    "US20110280169": {
+     "score": 0.0,
+     "reason": "focuses on power control, unrelated to HARQ-ACK or DCI request",
+     "final": 0.302
+    },
+    "US9801166": {
+     "score": 6.0,
+     "reason": "discloses DCI carrying PUCCH resource info, matching the request\u2011as\u2011DCI concept",
+     "final": 0.661
+    }
+   },
+   "version": 2,
+   "tokens": 6930,
+   "llm_calls": 4,
+   "seconds": 50.7,
+   "error": null
+  },
+  {
+   "case_id": "15005954_c14",
+   "gold": [
+    "US8852136",
+    "US9610195",
+    "US9271869"
+   ],
+   "ranked": [
+    "US9271869",
+    "US8852136",
+    "US9610195",
+    "US20060155300",
+    "US20040102729",
+    "US20120092612",
+    "US20180126147",
+    "US20110163701",
+    "US8662779",
+    "US20070083224",
+    "US20130310942",
+    "US20050126874",
+    "US20070274810",
+    "US20130018477",
+    "US20090096988",
+    "US20150245765",
+    "US20140213892",
+    "US20090245603",
+    "US10671160",
+    "US20150309399",
+    "US20190365224",
+    "US20130276636",
+    "US20130215401",
+    "US20170119250",
+    "US20050273060",
+    "US20200056083",
+    "US20190373127",
+    "US20110310232",
+    "US20130095924",
+    "US20100013225",
+    "US11142813",
+    "US8784383",
+    "US20140338923",
+    "US20030093032",
+    "US20090318844",
+    "US20110164783",
+    "US6748906",
+    "US20090212645",
+    "US20150083440",
+    "US20140152934",
+    "US20170125806",
+    "US20130245375",
+    "US20140329117",
+    "US20110321084",
+    "US7753826",
+    "US8083669",
+    "US8388583",
+    "US20170043133",
+    "US20120125202",
+    "US20120081358"
+   ],
+   "features": {
+    "problem": "Elevated intraocular pressure in glaucoma patients requires a safe, minimally invasive method to create a controlled fluid pathway from the anterior chamber to the exterior of the eye, reducing pressure without extensive external incisions or tissue damage.",
+    "features": [
+     "Transcorneal insertion of an intraocular shunt through the cornea into the anterior chamber.",
+     "Creation of a scleral slit or channel from within the anterior chamber, eliminating the need for an external scleral incision.",
+     "Positioning the inlet end of the shunt within the anterior chamber to receive aqueous humor.",
+     "Positioning the outlet end of the shunt within the internally formed scleral slit/channel to establish fluid communication through the sclera.",
+     "Use of a dedicated intraocular shunt designed to maintain patency and proper alignment within the scleral channel."
+    ]
+   },
+   "queries": [
+    "transcorneal insertion intraocular shunt glaucoma",
+    "internal scleral slit formation aqueous drainage",
+    "anterior chamber to sclera fluid pathway device",
+    "minimally invasive intraocular fluid shunt placement"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US9271869": {
+     "score": 6.0,
+     "reason": "discloses shunt insertion and placement in scleral space but no slit",
+     "final": 0.76
+    },
+    "US8852136": {
+     "score": 6.0,
+     "reason": "covers intra\u2011ocular shunt insertion and scleral piercing, lacking slit detail",
+     "final": 0.757
+    },
+    "US9610195": {
+     "score": 6.0,
+     "reason": "teaches creating a scleral passage and shunt positioning, no slit",
+     "final": 0.752
+    },
+    "US20060155300": {
+     "score": 5.0,
+     "reason": "shows tract creation from anterior chamber, but different target and no slit",
+     "final": 0.685
+    },
+    "US20040102729": {
+     "score": 3.0,
+     "reason": "relates to glaucoma stents to Schlemm's canal, not slit placement",
+     "final": 0.563
+    },
+    "US20180126147": {
+     "score": 0.0,
+     "reason": "focuses on valve assembly, unrelated to shunt placement method",
+     "final": 0.269
+    },
+    "US20110163701": {
+     "score": 0.0,
+     "reason": "Unrelated field (battery pack for power tools).",
+     "final": 0.258
+    },
+    "US20120092612": {
+     "score": 1.0,
+     "reason": "Both concern the eye, but P2 is about a variable\u2011power lens, not shunt placement.",
+     "final": 0.3
+    },
+    "US8662779": {
+     "score": 0.0,
+     "reason": "Unrelated field (fluid dispenser apparatus).",
+     "final": 0.232
+    },
+    "US20070083224": {
+     "score": 0.0,
+     "reason": "Unrelated field (gastric bariatric balloon).",
+     "final": 0.227
+    }
+   },
+   "version": 2,
+   "tokens": 5480,
+   "llm_calls": 4,
+   "seconds": 44.9,
+   "error": null
+  },
+  {
+   "case_id": "15678438_c5",
+   "gold": [
+    "US20130107093",
+    "US20070035649"
+   ],
+   "ranked": [
+    "US20140239152",
+    "US20120314124",
+    "US20140042507",
+    "US20070035649",
+    "US20110164018",
+    "US20060208977",
+    "US20170243539",
+    "US20110018893",
+    "US6737887",
+    "US20090040802",
+    "US20110057926",
+    "US20070194307",
+    "US20050117094",
+    "US20160099063",
+    "US20120049199",
+    "US20100073358",
+    "US20150372104",
+    "US20100140595",
+    "US7999554",
+    "US7576613",
+    "US20150333101",
+    "US20130107093",
+    "US8183914",
+    "US20120127412",
+    "US20170212195",
+    "US20150009108",
+    "US20130158927",
+    "US20150187279",
+    "US20050213387",
+    "US20110163701",
+    "US10186847",
+    "US20190049314",
+    "US20130039444",
+    "US20140049449",
+    "US7002470",
+    "US20220202198",
+    "US20060291851",
+    "US20110192820",
+    "US20190304366",
+    "US11142813",
+    "US20080090350",
+    "US9857999",
+    "US20100259636",
+    "US20150160332",
+    "US20140244082",
+    "US20140103491",
+    "US20100079872",
+    "US20130009622",
+    "US20140213892",
+    "US20070271938"
+   ],
+   "features": {
+    "problem": "Conventional image sensors lack a compact way to provide both global and rolling shutter operation while also extending dynamic range and reducing noise, limiting performance in high\u2011speed or high\u2011contrast imaging applications.",
+    "features": [
+     "A stacked sensor architecture with a first substrate containing the photodiode, transfer, reset, dynamic\u2011range\u2011enhancement capacitor, capacitor\u2011control, source\u2011follower amplifier, and rolling\u2011shutter row\u2011select transistors, and a second substrate stacked on top that houses a global\u2011shutter readout circuit block.",
+     "Transfer transistors that share floating drains to accumulate photo\u2011generated charge in each photodiode and transfer it on command.",
+     "A dynamic\u2011range\u2011enhancement capacitor and a dedicated control transistor that temporarily store excess charge to extend the sensor\u2019s usable illumination range.",
+     "In\u2011pixel correlated double sampling (CDS) implemented with the reset transistor and capacitor\u2011control transistor to cancel reset noise and fixed\u2011pattern noise.",
+     "Selectable shutter mode determined by a state\u2011register setting, enabling either rolling\u2011shutter readout via the row\u2011select transistor or global\u2011shutter readout via the stacked readout block, with direct inter\u2011chip electrical interconnects for fast signal routing."
+    ]
+   },
+   "queries": [
+    "stacked CMOS image sensor dual shutter architecture",
+    "global rolling shutter pixel with dynamic range capacitor",
+    "in-pixel correlated double sampling dual mode sensor",
+    "floating drain transfer transistor stacked sensor design"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20140239152": {
+     "score": 2.0,
+     "reason": "Only shares general pixel architecture; no readout mode selection via register.",
+     "final": 0.52
+    },
+    "US20140042507": {
+     "score": 2.0,
+     "reason": "Describes pixel semiconductor regions; lacks any selectable shutter or register control.",
+     "final": 0.435
+    },
+    "US20070035649": {
+     "score": 2.0,
+     "reason": "Focuses on dual conversion gain and reset; does not disclose readout mode selection.",
+     "final": 0.411
+    },
+    "US20120314124": {
+     "score": 3.0,
+     "reason": "Shows a control unit setting exposure parameters, but no register\u2011driven readout mode choice.",
+     "final": 0.458
+    },
+    "US20110018893": {
+     "score": 0.0,
+     "reason": "Unrelated liquid\u2011crystal sensing device.",
+     "final": 0.275
+    },
+    "US6737887": {
+     "score": 0.0,
+     "reason": "Pertains to CMOS interconnects, not image sensor readout mode control.",
+     "final": 0.251
+    },
+    "US20110164018": {
+     "score": 1.0,
+     "reason": "Display pixel circuit, no image sensor readout mode or register selection.",
+     "final": 0.291
+    },
+    "US20060208977": {
+     "score": 1.0,
+     "reason": "Pixel for display with aperture\u2011ratio focus, lacks sensor readout or register control.",
+     "final": 0.29
+    },
+    "US20170243539": {
+     "score": 1.0,
+     "reason": "Display panel driving architecture, unrelated to image sensor readout mode selection.",
+     "final": 0.287
+    },
+    "US20090040802": {
+     "score": 0.0,
+     "reason": "Memory device, no relevance to pixel sensor or readout mode.",
+     "final": 0.213
+    }
+   },
+   "version": 2,
+   "tokens": 6146,
+   "llm_calls": 4,
+   "seconds": 44.5,
+   "error": null
+  },
+  {
+   "case_id": "17137390_c10",
+   "gold": [
+    "US20170040579",
+    "US20120070705"
+   ],
+   "ranked": [
+    "US20170040579",
+    "US20120070705",
+    "US20140329117",
+    "US20180013136",
+    "US20150208724",
+    "US20190006639",
+    "US8371709",
+    "US20170079706",
+    "US20170125806",
+    "US20100237397",
+    "US8268484",
+    "US20040194970",
+    "US20150189915",
+    "US20150144409",
+    "US20050286240",
+    "US20100018264",
+    "US6545332",
+    "US20100276132",
+    "US20080014777",
+    "US20110242612",
+    "US20130075567",
+    "US20180226731",
+    "US20120241211",
+    "US20140152934",
+    "US20160017971",
+    "US20070075408",
+    "US20120262037",
+    "US20030230406",
+    "US20070017029",
+    "US20120056245",
+    "US20170222008",
+    "US20080087342",
+    "US20190189602",
+    "US20040080112",
+    "US20140065467",
+    "US9608262",
+    "US20090001553",
+    "US9808775",
+    "US20120001145",
+    "US20160093596",
+    "US11504560",
+    "US20150215799",
+    "US8827216",
+    "US7999554",
+    "US20050099865",
+    "US20120252524",
+    "US20070299325",
+    "US20120101769",
+    "US20080289736",
+    "US20110163701"
+   ],
+   "features": {
+    "problem": "In secondary batteries, the cap assembly must provide a reliable electrical connection while preventing electrolyte leakage and accommodating dimensional tolerances. Conventional designs can suffer from insufficient sealing, uneven compression of sealing elements, and poor mechanical stability of the electrode terminal, leading to performance degradation and safety risks.",
+    "features": [
+     "A cap plate comprising a main portion with opposing first and second surfaces and a convex portion, the main portion defining an electrode lead\u2011out hole that penetrates both surfaces.",
+     "An electrode terminal that covers the lead\u2011out hole and includes an extension portion that projects radially beyond the hole wall and extends circumferentially to form a ring structure on the side of the first surface opposite the second surface.",
+     "A sealing ring positioned at least partially between the extension portion of the electrode terminal and the main portion of the cap plate, providing a seal around the lead\u2011out hole.",
+     "A defined compression relationship for the sealing ring where the maximum compression S of the ring segment between the electrode terminal and the main portion satisfies S = k\u00b7H (0 < k < 1), with H being the maximum thickness between the recess bottom wall and the top surface.",
+     "The convex portion of the cap plate that mates with the battery cell to distribute mechanical load and enhance the overall structural integrity of the assembly."
+    ]
+   },
+   "queries": [
+    "battery cap plate electrode lead out sealing ring",
+    "secondary cell terminal ring seal compression relationship",
+    "convex cap assembly electrolyte leak prevention",
+    "electrode terminal extension circumferential ring seal"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20170040579": {
+     "score": 5.0,
+     "reason": "discloses a cap plate and terminal unit for a secondary battery, but no sealing\u2011ring compression relationship",
+     "final": 0.7
+    },
+    "US20140329117": {
+     "score": 2.0,
+     "reason": "same technical field (secondary battery) but focuses on winding support, not cap assembly",
+     "final": 0.503
+    },
+    "US20120070705": {
+     "score": 5.0,
+     "reason": "covers a cap plate and external terminal on a rechargeable battery, lacking the specific sealing\u2011ring feature",
+     "final": 0.639
+    },
+    "US20180013136": {
+     "score": 1.0,
+     "reason": "relates to electrode materials only, no cap or sealing\u2011ring disclosure",
+     "final": 0.334
+    },
+    "US20150208724": {
+     "score": 1.0,
+     "reason": "electronic cigarette with battery cavity, unrelated to cap assembly details",
+     "final": 0.331
+    },
+    "US20170079706": {
+     "score": 0.0,
+     "reason": "unrelated medical ratcheting device",
+     "final": 0.265
+    },
+    "US20170125806": {
+     "score": 0.0,
+     "reason": "Only discusses electrode materials, no cap or sealing features.",
+     "final": 0.253
+    },
+    "US8371709": {
+     "score": 1.0,
+     "reason": "Mentions a rechargeable battery in a lamp, but no cap assembly or sealing ring.",
+     "final": 0.309
+    },
+    "US20100237397": {
+     "score": 0.0,
+     "reason": "Semiconductor memory device, unrelated to battery caps.",
+     "final": 0.247
+    },
+    "US8268484": {
+     "score": 0.0,
+     "reason": "Focuses on electrode layers and production, not on cap or sealing mechanisms.",
+     "final": 0.229
+    },
+    "US20190006639": {
+     "score": 2.0,
+     "reason": "Describes a conductive member passing through a case with a concave periphery, loosely related to a hole and sealing concept but lacks specific cap or compression details.",
+     "final": 0.33
+    }
+   },
+   "version": 2,
+   "tokens": 6235,
+   "llm_calls": 4,
+   "seconds": 47.5,
+   "error": null
+  },
+  {
+   "case_id": "14977515_c31",
+   "gold": [
+    "US20060291851",
+    "US20070242229"
+   ],
+   "ranked": [
+    "US20100033680",
+    "US20060146560",
+    "US20150309399",
+    "US20170153769",
+    "US20100066926",
+    "US7780306",
+    "US9310696",
+    "US20140369039",
+    "US20190050621",
+    "US8371709",
+    "US20110076080",
+    "US20150182285",
+    "US20070070645",
+    "US20070090387",
+    "US20150261070",
+    "US20110242612",
+    "US20070091274",
+    "US20070229446",
+    "US20130200796",
+    "US7146743",
+    "US8845132",
+    "US20170000573",
+    "US20090302751",
+    "US20100145044",
+    "US20190171092",
+    "US20180068160",
+    "US20190326486",
+    "US20100195328",
+    "US7686524",
+    "US20140118221",
+    "US20050133100",
+    "US20190189728",
+    "US20210162911",
+    "US20150021628",
+    "US20060208977",
+    "US20130194744",
+    "US8453717",
+    "US6547580",
+    "US6748906",
+    "US20170119250",
+    "US20170106892",
+    "US20140285973",
+    "US20060022214",
+    "US20130265561",
+    "US9177912",
+    "US20070242229",
+    "US20130115506",
+    "US20070091632",
+    "US20130100695",
+    "US20020109879"
+   ],
+   "features": {
+    "problem": "Conventional compact projection devices suffer from poor heat dissipation, inefficient optical routing, and unnecessary power consumption when the projector is active, leading to overheating, bulky designs, and reduced image quality.",
+    "features": [
+     "A thermally conductive plate-shaped member that acts as a heat sink for the light emitting element.",
+     "A light emitting element (e.g., LED or laser) directly mounted on the plate-shaped member to minimize thermal resistance.",
+     "A bending member (such as a prism or waveguide) that redirects light from the emitter into a path parallel to the plate, enabling a compact optical layout.",
+     "A modulation element positioned in the parallel light path to modulate the redirected light (e.g., spatial light modulator or DMD).",
+     "A polarized light separation element that splits or manages polarization states of the modulated light to improve contrast and efficiency."
+    ]
+   },
+   "queries": [
+    "heat spreader plate LED projector thermal management",
+    "plate-shaped heat sink with mounted light source",
+    "prism waveguide redirects LED light parallel to plate",
+    "polarization beam splitter spatial light modulator projection system"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20060146560": {
+     "score": 2.0,
+     "reason": "Only shares projection illumination basics, no display control",
+     "final": 0.52
+    },
+    "US20150309399": {
+     "score": 2.0,
+     "reason": "Illumination apparatus for projection, lacks display turn\u2011off feature",
+     "final": 0.516
+    },
+    "US20140369039": {
+     "score": 1.0,
+     "reason": "Heat\u2011transfer for LEDs, unrelated to display or control logic",
+     "final": 0.438
+    },
+    "US7780306": {
+     "score": 2.0,
+     "reason": "Backlight plate for displays, but no projector\u2011display interaction",
+     "final": 0.49
+    },
+    "US8371709": {
+     "score": 0.0,
+     "reason": "Hand lamp, unrelated technical field",
+     "final": 0.348
+    },
+    "US20170153769": {
+     "score": 3.0,
+     "reason": "Projection display apparatus shares modulation and control concepts, but no explicit display\u2011off behavior",
+     "final": 0.512
+    },
+    "US20190050621": {
+     "score": 1.0,
+     "reason": "Only shares general optical sensing field, no display or projector control.",
+     "final": 0.39
+    },
+    "US9310696": {
+     "score": 2.0,
+     "reason": "Projection system disclosed, but no display or control logic for turning off display.",
+     "final": 0.447
+    },
+    "US20100033680": {
+     "score": 4.0,
+     "reason": "Describes a display device with light manipulation, yet lacks projector and turn\u2011off control.",
+     "final": 0.56
+    },
+    "US20100066926": {
+     "score": 3.0,
+     "reason": "Covers a display apparatus with optical components, but no projector\u2011display coordination.",
+     "final": 0.498
+    },
+    "US20110076080": {
+     "score": 1.0,
+     "reason": "General imaging apparatus, unrelated to display\u2011projector control.",
+     "final": 0.308
+    }
+   },
+   "version": 2,
+   "tokens": 6203,
+   "llm_calls": 4,
+   "seconds": 45.0,
+   "error": null
+  },
+  {
+   "case_id": "15063901_c19",
+   "gold": [
+    "US9141156",
+    "US8582299"
+   ],
+   "ranked": [
+    "US8456840",
+    "US9141156",
+    "US20100110747",
+    "US8151102",
+    "US20050015436",
+    "US7200595",
+    "US20100073358",
+    "US20190064983",
+    "US20050125256",
+    "US6985895",
+    "US20190189602",
+    "US20070159897",
+    "US10935773",
+    "US20110122968",
+    "US20090028679",
+    "US20100008038",
+    "US20080172366",
+    "US10491901",
+    "US20080186667",
+    "US20120291680",
+    "US20150009108",
+    "US20190191813",
+    "US20080023522",
+    "US20140247892",
+    "US20030035719",
+    "US20130120922",
+    "US20070143174",
+    "US20150360882",
+    "US20120307288",
+    "US20140239152",
+    "US20100274886",
+    "US9857999",
+    "US20080046387",
+    "US20130268931",
+    "US20100315383",
+    "US20160183406",
+    "US20180194556",
+    "US20130286590",
+    "US20190171092",
+    "US20080105410",
+    "US20150372104",
+    "US20120240591",
+    "US7861871",
+    "US9946569",
+    "US20030016288",
+    "US20080114930",
+    "US20030005457",
+    "US20180174860",
+    "US20170206604",
+    "US7793554"
+   ],
+   "features": {
+    "problem": "In high\u2011density hard\u2011disk\u2011drive racks, devices located farther downstream from the airflow source experience elevated temperatures (upstream preheat) due to airflow obstruction by upstream devices, limiting storage density and reliability.",
+    "features": [
+     "Installing multiple rows (first, second, third) of storage devices in a rack, with a uniform inter\u2011device spacing (first distance) within each row.",
+     "Positioning each subsequent row behind the previous one so that it is farther from the primary airflow source, creating a controlled airflow gradient across rows.",
+     "Equipping the rack with temperature sensors to continuously monitor the temperature of downstream rows (e.g., the second row).",
+     "Defining a temperature threshold and, when the monitored temperature exceeds this threshold, automatically initiating a corrective action such as removing or relocating a storage device from the affected row.",
+     "Designing each row to have the same maximum capacity, allowing equal numbers of storage devices per row while still mitigating upstream preheat."
+    ]
+   },
+   "queries": [
+    "rack mounted hard disk rows airflow gradient cooling",
+    "multi\u2011row storage rack temperature monitoring device removal",
+    "high density HDD rack upstream preheat mitigation",
+    "uniform spacing disk array airflow obstruction control"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US8456840": {
+     "score": 4.0,
+     "reason": "Describes back\u2011to\u2011back rack rows but does not disclose equal maximum capacity per row.",
+     "final": 0.64
+    },
+    "US9141156": {
+     "score": 2.0,
+     "reason": "Covers chassis and cooling of computing devices, only a general field overlap.",
+     "final": 0.488
+    },
+    "US20050015436": {
+     "score": 0.0,
+     "reason": "Focuses on data replication software, unrelated to rack rows.",
+     "final": 0.249
+    },
+    "US7200595": {
+     "score": 0.0,
+     "reason": "Pertains to database access control, no relevance to hardware rows.",
+     "final": 0.249
+    },
+    "US20100073358": {
+     "score": 0.0,
+     "reason": "Describes a luminescence display device, unrelated to storage rack architecture.",
+     "final": 0.242
+    },
+    "US20100110747": {
+     "score": 1.0,
+     "reason": "Deals with semiconductor memory cells, only a broad field connection to storage.",
+     "final": 0.296
+    },
+    "US20190064983": {
+     "score": 0.0,
+     "reason": "Unrelated touch\u2011sensor technology.",
+     "final": 0.231
+    },
+    "US20050125256": {
+     "score": 0.0,
+     "reason": "Medical information system, no relevance to HDD rack layout.",
+     "final": 0.216
+    },
+    "US6985895": {
+     "score": 0.0,
+     "reason": "Database spreadsheet operations, unrelated to storage device arrangement.",
+     "final": 0.213
+    },
+    "US8151102": {
+     "score": 1.0,
+     "reason": "Mentions hard\u2011disk drives but only for boot prefetch, not rack row capacity.",
+     "final": 0.271
+    }
+   },
+   "version": 2,
+   "tokens": 6051,
+   "llm_calls": 4,
+   "seconds": 46.8,
+   "error": null
+  },
+  {
+   "case_id": "14773730_c7",
+   "gold": [
+    "US20120113794"
+   ],
+   "ranked": [
+    "US20120113794",
+    "US20190230685",
+    "US20110038407",
+    "US20190230691",
+    "US9801166",
+    "US20210298049",
+    "US20150223149",
+    "US20160337975",
+    "US8953580",
+    "US20230319533",
+    "US20190289497",
+    "US10554235",
+    "US20090241004",
+    "US20180310283",
+    "US20200120738",
+    "US20170288817",
+    "US10687300",
+    "US20150271840",
+    "US20190140730",
+    "US20060286994",
+    "US20140128075",
+    "US20150282043",
+    "US20190253193",
+    "US20160157120",
+    "US20160277889",
+    "US20180026770",
+    "US20050148368",
+    "US20080153497",
+    "US20030093451",
+    "US20110280169",
+    "US20150131080",
+    "US20150215845",
+    "US7689609",
+    "US11245921",
+    "US20120123711",
+    "US10063888",
+    "US20090042601",
+    "US20130194744",
+    "US20160334154",
+    "US20100061360",
+    "US20150262430",
+    "US20070019723",
+    "US20120252524",
+    "US11592836",
+    "US9226202",
+    "US20070223826",
+    "US20130083670",
+    "US20080253279",
+    "US20100309779",
+    "US20130114577"
+   ],
+   "features": {
+    "problem": "In multi\u2011user downlink transmissions, a user equipment (UE) suffers interference from transport blocks (TBs) intended for other UEs in the same MU group; existing methods either cannot identify those interfering TBs or require higher\u2011layer processing, leading to reduced performance and increased complexity.",
+    "features": [
+     "Reception of a multi\u2011user downlink control channel whose CRC parity bits are scrambled with a multi\u2011user identifier (ID) to distinguish the UE\u2019s own data from other UEs\u2019 data.",
+     "Inclusion in the control channel of per\u2011transport\u2011block control information for each TB transmitted over multiple layers.",
+     "Configuration of certain transport blocks to be destined for other UEs within the same multi\u2011user group.",
+     "Decoding of the other\u2011UE transport blocks at the UE using the received control information, despite those TBs not being intended for it.",
+     "Utilization of the decoded other\u2011UE TBs solely for local interference cancellation, without forwarding them to higher protocol layers."
+    ]
+   },
+   "queries": [
+    "multi user downlink control channel CRC scrambling identifier",
+    "interference cancellation using decoded transport blocks",
+    "per transport block control information multi user MIMO",
+    "UE local interference mitigation other user data decoding"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20120113794": {
+     "score": 7.0,
+     "reason": "discloses UE receiving interference vectors for cancellation, similar to using other UEs' TBs",
+     "final": 0.82
+    },
+    "US20110038407": {
+     "score": 2.0,
+     "reason": "covers equalizer and phase info generation, only same technical field",
+     "final": 0.459
+    },
+    "US20190230691": {
+     "score": 1.0,
+     "reason": "focuses on grant\u2011free HARQ, unrelated to interference cancellation",
+     "final": 0.387
+    },
+    "US20210298049": {
+     "score": 1.0,
+     "reason": "deals with unlicensed band transmission, no relevance to TB\u2011based interference cancellation",
+     "final": 0.333
+    },
+    "US9801166": {
+     "score": 2.0,
+     "reason": "involves downlink control channel resource mapping, but lacks interference\u2011cancellation aspect",
+     "final": 0.385
+    },
+    "US20150223149": {
+     "score": 1.0,
+     "reason": "pertains to discovery signal timing, unrelated to TB usage for interference cancellation",
+     "final": 0.323
+    },
+    "US20160337975": {
+     "score": 1.0,
+     "reason": "Only shares general wireless field; no control channel or interference cancellation.",
+     "final": 0.321
+    },
+    "US8953580": {
+     "score": 1.0,
+     "reason": "Discusses MAC timestamps, unrelated to multi\u2011user DL control or interference cancellation.",
+     "final": 0.292
+    },
+    "US20230319533": {
+     "score": 1.0,
+     "reason": "Focuses on user\u2011plane data analytics, not on DL control channels or TB\u2011based interference cancellation.",
+     "final": 0.29
+    },
+    "US20190230685": {
+     "score": 4.0,
+     "reason": "Covers receiving downlink control information and handling transport blocks, but lacks TB use for interference cancellation.",
+     "final": 0.469
+    },
+    "US20190289497": {
+     "score": 0.0,
+     "reason": "Pertains to fronthaul bandwidth reduction in C\u2011RAN, unrelated to UE interference\u2011cancellation methods.",
+     "final": 0.218
+    }
+   },
+   "version": 2,
+   "tokens": 6525,
+   "llm_calls": 4,
+   "seconds": 46.5,
+   "error": null
+  },
+  {
+   "case_id": "16639761_c10",
+   "gold": [
+    "US20180173346"
+   ],
+   "ranked": [
+    "US20180173346",
+    "US20130196596",
+    "US20140132856",
+    "US20130015581",
+    "US20170222008",
+    "US20120223355",
+    "US20100123204",
+    "US20100073358",
+    "US20140227843",
+    "US20120001145",
+    "US20130089956",
+    "US20110242050",
+    "US20130008500",
+    "US20160366273",
+    "US20050032349",
+    "US20130256871",
+    "US20160181399",
+    "US20080067534",
+    "US20190050621",
+    "US20080090323",
+    "US20170148947",
+    "US20090267906",
+    "US20120319303",
+    "US20090065042",
+    "US20110242612",
+    "US20210004114",
+    "US20140103491",
+    "US20120127412",
+    "US20070194307",
+    "US8357978",
+    "US20160035856",
+    "US20080079837",
+    "US20150372104",
+    "US20190304366",
+    "US20120223865",
+    "US6504208",
+    "US20120329252",
+    "US20100141606",
+    "US20100225607",
+    "US8039960",
+    "US20100315383",
+    "US20120105358",
+    "US6605874",
+    "US20110018893",
+    "US7619901",
+    "US20070085759",
+    "US20130161756",
+    "US20190189728",
+    "US20110202453",
+    "US20130100695"
+   ],
+   "features": {
+    "problem": "The invention addresses the need for a touch panel that maintains high optical transparency and uniform touch sensing while providing reliable electrical interconnection between multiple metal electrode layers and minimizing visual or electrical non\u2011uniformities.",
+    "features": [
+     "A first metal layer positioned on the substrate.",
+     "A transparent insulating layer disposed over the first metal layer and formed with at least one via hole.",
+     "A second metal layer comprising a plurality of first metal lines and a plurality of second metal lines that are interlaced to create a mesh electrode pattern.",
+     "Electrical connection between the first metal layer and the second metal layer achieved through the via hole in the insulating layer.",
+     "A dummy pattern placed in a non\u2011functional area of the first metal layer to improve uniformity and reduce edge effects."
+    ]
+   },
+   "queries": [
+    "transparent touch sensor multilayer metal via interconnect",
+    "interlaced mesh electrode touch panel dummy pattern",
+    "dual metal layer touch screen via hole uniformity",
+    "optically clear insulating layer touch panel interconnect"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20180173346": {
+     "score": 5.0,
+     "reason": "Discloses a touch panel with metal electrodes and an insulating layer but does not specify a transparent insulating material.",
+     "final": 0.7
+    },
+    "US20130196596": {
+     "score": 2.0,
+     "reason": "Mentions a touch screen display but provides no details on insulating layer composition.",
+     "final": 0.462
+    },
+    "US20130015581": {
+     "score": 1.0,
+     "reason": "Relates to interconnect structures, not to touch panels or transparent insulators.",
+     "final": 0.367
+    },
+    "US20170222008": {
+     "score": 1.0,
+     "reason": "Describes semiconductor contact formation, unrelated to touch panel insulating layers.",
+     "final": 0.331
+    },
+    "US20140132856": {
+     "score": 2.0,
+     "reason": "Covers a glass-based touch-sensitive device but lacks the metal\u2011layer mesh and transparent insulating layer details.",
+     "final": 0.387
+    },
+    "US20120223355": {
+     "score": 0.0,
+     "reason": "Pertains to a light\u2011emitting semiconductor device, unrelated to touch panels.",
+     "final": 0.263
+    },
+    "US20100123204": {
+     "score": 0.0,
+     "reason": "Semiconductor gate structure, no touch panel or transparent insulating layer.",
+     "final": 0.261
+    },
+    "US20140227843": {
+     "score": 0.0,
+     "reason": "Memory cell fabrication, unrelated to touch panels or transparent insulators.",
+     "final": 0.206
+    },
+    "US20120001145": {
+     "score": 0.0,
+     "reason": "Phase\u2011change memory stack, no relevance to touch panel or transparent layer.",
+     "final": 0.196
+    },
+    "US20130089956": {
+     "score": 0.0,
+     "reason": "CNT transistor process, unrelated to touch panel technology.",
+     "final": 0.196
+    },
+    "US20100073358": {
+     "score": 1.0,
+     "reason": "Display device context only; does not disclose a transparent insulating layer for a touch panel.",
+     "final": 0.226
+    }
+   },
+   "version": 2,
+   "tokens": 5961,
+   "llm_calls": 4,
+   "seconds": 45.5,
+   "error": null
+  },
+  {
+   "case_id": "14690559_c4",
+   "gold": [
+    "US20070206542",
+    "US20060105758",
+    "US7533188"
+   ],
+   "ranked": [
+    "US20160374009",
+    "US20180241255",
+    "US20150271840",
+    "US20080179394",
+    "US20150282043",
+    "US20110280169",
+    "US20110124349",
+    "US20080274802",
+    "US20100305414",
+    "US20080220803",
+    "US20120244896",
+    "US6437685",
+    "US20190230691",
+    "US20050102363",
+    "US10327203",
+    "US20120113794",
+    "US20170288817",
+    "US20150319794",
+    "US20050143220",
+    "US20150139213",
+    "US20020198954",
+    "US20190140730",
+    "US8842521",
+    "US20070103007",
+    "US20160371475",
+    "US20160050516",
+    "US7916675",
+    "US20150223149",
+    "US9801166",
+    "US20110111915",
+    "US20180069679",
+    "US20080273581",
+    "US11663312",
+    "US10685518",
+    "US20110153236",
+    "US20110025494",
+    "US20060053423",
+    "US20060068917",
+    "US20050270236",
+    "US20140189808",
+    "US20150112883",
+    "US20180310283",
+    "US20080001730",
+    "US7120274",
+    "US20130021153",
+    "US20170005415",
+    "US20060286994",
+    "US20060030402",
+    "US7543005",
+    "US20190230685"
+   ],
+   "features": {
+    "problem": "Uncontrolled or unauthorized wireless transmission devices within a facility can cause interference, security breaches, and difficulty in locating devices; the invention provides a systematic way to detect, identify, locate, and manage the operation of multiple wireless transmitters.",
+    "features": [
+     "A processor that receives information about all wireless transmission devices in the area and assigns each device a scheduled response window based on a generated schedule.",
+     "Transmission of an interrogation signal to the entire group of devices, prompting them to respond only within their assigned response windows.",
+     "Reception of device responses during the scheduled windows, allowing the system to extract identification information from each responding device.",
+     "Evaluation of each device\u2019s allowability (authorized vs. unauthorized) using the extracted identification data.",
+     "Transmission of a unique identification code from the processor to each device to facilitate subsequent recognition and control."
+    ]
+   },
+   "queries": [
+    "wireless transmitter interrogation scheduling system",
+    "facility device detection and authorization via response windows",
+    "processor controlled wireless device identification and location",
+    "scheduled response window for multiple RF emitters management"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20180241255": {
+     "score": 2.0,
+     "reason": "Only shares wireless communication field; no ID code transmission to devices.",
+     "final": 0.52
+    },
+    "US20150271840": {
+     "score": 3.0,
+     "reason": "Describes scheduling assignment transmission, but not an identification code to each device.",
+     "final": 0.495
+    },
+    "US20160374009": {
+     "score": 5.0,
+     "reason": "Discloses embedding and transmitting identification information in frames, similar to sending ID codes.",
+     "final": 0.612
+    },
+    "US20080274802": {
+     "score": 0.0,
+     "reason": "Unrelated to wireless transmission device identification.",
+     "final": 0.295
+    },
+    "US20110280169": {
+     "score": 1.0,
+     "reason": "Focuses on power control; no ID code transmission.",
+     "final": 0.352
+    },
+    "US20080179394": {
+     "score": 2.0,
+     "reason": "Involves reading identifiers for access, not transmitting IDs from a processor to devices.",
+     "final": 0.364
+    },
+    "US20150282043": {
+     "score": 2.0,
+     "reason": "Same wireless communication field but only conveys channel access info, not an ID code.",
+     "final": 0.354
+    },
+    "US20100305414": {
+     "score": 1.0,
+     "reason": "Focuses on biological data transmission; unrelated to transmitting device IDs.",
+     "final": 0.287
+    },
+    "US20110124349": {
+     "score": 2.0,
+     "reason": "Discusses scheduling and location services, but does not disclose sending identification codes.",
+     "final": 0.341
+    },
+    "US20080220803": {
+     "score": 1.0,
+     "reason": "Deals with power\u2011adjustment requests, not with transmitting identification codes to devices.",
+     "final": 0.28
+    }
+   },
+   "version": 2,
+   "tokens": 5592,
+   "llm_calls": 4,
+   "seconds": 42.2,
+   "error": null
+  },
+  {
+   "case_id": "16214502_c10",
+   "gold": [
+    "US7433562"
+   ],
+   "ranked": [
+    "US7433562",
+    "US20080273019",
+    "US20030016288",
+    "US20170119250",
+    "US20150003040",
+    "US9310696",
+    "US20150129939",
+    "US20100140595",
+    "US20100290025",
+    "US20030035719",
+    "US20130265561",
+    "US20180310283",
+    "US20090256223",
+    "US20090147239",
+    "US20100033680",
+    "US20160191201",
+    "US20160035856",
+    "US20070070645",
+    "US20120056245",
+    "US20190289497",
+    "US20140064445",
+    "US20170235126",
+    "US20160245262",
+    "US8556668",
+    "US20120092612",
+    "US20130008500",
+    "US20120172698",
+    "US20150187279",
+    "US20070242229",
+    "US20170053998",
+    "US20120222224",
+    "US7826848",
+    "US20150380728",
+    "US20130100695",
+    "US20150372104",
+    "US8937313",
+    "US20120049199",
+    "US8005360",
+    "US10461320",
+    "US20150155170",
+    "US20110151677",
+    "US8256350",
+    "US20180013136",
+    "US20200091288",
+    "US20190063301",
+    "US8201748",
+    "US20110181769",
+    "US20170018499",
+    "US20060146560",
+    "US7992020"
+   ],
+   "features": {
+    "problem": "The need for a compact, integrated photonic device that can efficiently split an incoming optical beam into multiple beams and guide them separately while minimizing device footprint, loss, and fabrication complexity.",
+    "features": [
+     "An input port configured to receive an input optical beam with a defined input power.",
+     "A power splitter comprising perturbation segments arranged in a first region and a second region within a guide material, where the guide material has a higher refractive index than the perturbation segments.",
+     "The first region of the power splitter is designed to split the input beam into a first beam and a second beam.",
+     "The second region of the power splitter is configured to separately guide the first and second beams after splitting.",
+     "Top and bottom layers of silicon dioxide that sandwich the input port, power splitter, and output ports, providing cladding and structural support."
+    ]
+   },
+   "queries": [
+    "integrated photonic power splitter perturbation segments",
+    "compact waveguide beam splitter silicon dioxide cladding",
+    "multibeam splitting guide material high index contrast",
+    "dual-region optical splitter layered silicon oxide"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20030016288": {
+     "score": 0.0,
+     "reason": "Unrelated video system, no photonic device",
+     "final": 0.4
+    },
+    "US20170119250": {
+     "score": 0.0,
+     "reason": "Fundoscopy fixture, no SiO2 layers or beam splitting",
+     "final": 0.345
+    },
+    "US20080273019": {
+     "score": 2.0,
+     "reason": "Optical waveguide touch sensor, same field but no SiO2 layers",
+     "final": 0.427
+    },
+    "US20150129939": {
+     "score": 0.0,
+     "reason": "Semiconductor contact process, unrelated",
+     "final": 0.263
+    },
+    "US20150003040": {
+     "score": 1.0,
+     "reason": "Light\u2011emitting device with low\u2011index layer, not top/bottom SiO2",
+     "final": 0.322
+    },
+    "US7433562": {
+     "score": 4.0,
+     "reason": "Photonic crystal coupler splits beams, but no SiO2 layer disclosure",
+     "final": 0.498
+    },
+    "US20100290025": {
+     "score": 0.0,
+     "reason": "Purely a modeling method, no device layers",
+     "final": 0.238
+    },
+    "US20030035719": {
+     "score": 0.0,
+     "reason": "Mechanical compressor, unrelated to photonics",
+     "final": 0.235
+    },
+    "US20130265561": {
+     "score": 0.0,
+     "reason": "Laser headlight device, no silicon dioxide layers",
+     "final": 0.233
+    },
+    "US9310696": {
+     "score": 1.0,
+     "reason": "Optical projection system, same field but no SiO2 layers",
+     "final": 0.284
+    },
+    "US20100140595": {
+     "score": 1.0,
+     "reason": "OLED display with substrates, not a photonic splitter",
+     "final": 0.258
+    },
+    "US20180310283": {
+     "score": 0.0,
+     "reason": "Wireless beamforming, unrelated technology",
+     "final": 0.195
+    }
+   },
+   "version": 2,
+   "tokens": 6226,
+   "llm_calls": 4,
+   "seconds": 47.1,
+   "error": null
+  },
+  {
+   "case_id": "17485420_c1",
+   "gold": [
+    "US20050230787",
+    "US20160035856",
+    "US20190348424"
+   ],
+   "ranked": [
+    "US8357978",
+    "US20160035856",
+    "US20190348424",
+    "US20140227843",
+    "US20100123204",
+    "US20150372104",
+    "US20170222008",
+    "US20080230832",
+    "US20120056245",
+    "US20080090350",
+    "US20130161756",
+    "US20200091288",
+    "US20150129939",
+    "US20120049199",
+    "US20160181399",
+    "US20130089956",
+    "US20170053998",
+    "US20050230787",
+    "US20180301531",
+    "US20120329252",
+    "US20090026547",
+    "US20140138745",
+    "US20050117094",
+    "US8937313",
+    "US20120127412",
+    "US20130084682",
+    "US20100237397",
+    "US20070187718",
+    "US20160172358",
+    "US20100140595",
+    "US20130158927",
+    "US20130009622",
+    "US20130221307",
+    "US20140103491",
+    "US8183914",
+    "US20110057926",
+    "US9857999",
+    "US7576613",
+    "US7376006",
+    "US20180151442",
+    "US20120001145",
+    "US20110164018",
+    "US20120063196",
+    "US8172596",
+    "US20110151677",
+    "US20060093807",
+    "US20060233112",
+    "US20060205141",
+    "US20190063301",
+    "US20110260643"
+   ],
+   "features": {
+    "problem": "Integrating a hafnium\u2011oxide\u2011based ferroelectric layer into a field\u2011effect transistor without degrading the gate electrode, while achieving the required ferroelectric phase and maintaining device planarization and performance.",
+    "features": [
+     "Use of a dummy gate during early processing to protect the gate region from subsequent high\u2011temperature annealing.",
+     "High\u2011temperature annealing performed while the dummy gate is present, enabling crystallization of the unannealed HfO\u2082\u2011based ferroelectric film into its ferroelectric phase.",
+     "Removal of the dummy gate after annealing and deposition of the final gate electrode layer (gate\u2011last approach) to meet electrical performance specifications.",
+     "Isolation regions whose upper surfaces are level with or above the substrate surface and whose bottom surfaces are raised, providing a stepped topology that facilitates source/drain and silicide formation.",
+     "First metal silicide layer extending from the inner sides of the isolation regions to the side\u2011wall spacer, with its top surface higher than the substrate, improving contact resistance and device planarization."
+    ]
+   },
+   "queries": [
+    "gate-last hafnium oxide ferroelectric transistor process",
+    "dummy gate high temperature anneal ferroelectric HfO2",
+    "ferroelectric phase crystallization using sacrificial gate",
+    "stepped isolation metal silicide sidewall spacer FET"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20100123204": {
+     "score": 2.0,
+     "reason": "Only generic MOSFET fabrication, no ferroelectric or gate\u2011last features.",
+     "final": 0.52
+    },
+    "US20150372104": {
+     "score": 2.0,
+     "reason": "GAA FET structure unrelated to ferroelectric or gate\u2011last processing.",
+     "final": 0.507
+    },
+    "US20160035856": {
+     "score": 6.0,
+     "reason": "Discloses a ferroelectric transistor but lacks the gate\u2011last process.",
+     "final": 0.721
+    },
+    "US20150129939": {
+     "score": 1.0,
+     "reason": "Focuses on contact formation; no relevance to ferroelectric or gate\u2011last FET.",
+     "final": 0.404
+    },
+    "US8357978": {
+     "score": 7.0,
+     "reason": "Teaches a replacement\u2011gate (gate\u2011last) method with dummy gate removal and sidewall spacers.",
+     "final": 0.756
+    },
+    "US20190348424": {
+     "score": 5.0,
+     "reason": "Shows a ferroelectric transistor architecture but without gate\u2011last processing.",
+     "final": 0.629
+    },
+    "US20080230832": {
+     "score": 2.0,
+     "reason": "Only a generic transistor structure; no ferroelectric layer or gate\u2011last process.",
+     "final": 0.432
+    },
+    "US20080090350": {
+     "score": 2.0,
+     "reason": "Describes a strained MOS device with a gate stack, but lacks ferroelectric material and dummy\u2011gate steps.",
+     "final": 0.423
+    },
+    "US20140227843": {
+     "score": 5.0,
+     "reason": "Includes dummy\u2011gate formation and source/drain steps, yet does not disclose a ferroelectric film or gate\u2011last flow.",
+     "final": 0.601
+    },
+    "US20130161756": {
+     "score": 2.0,
+     "reason": "Nanowire transistor techniques; unrelated to ferroelectric or gate\u2011last concepts.",
+     "final": 0.419
+    },
+    "US20120056245": {
+     "score": 3.0,
+     "reason": "Shows silicide and gate structures similar to the claim, but no ferroelectric material or dummy\u2011gate removal.",
+     "final": 0.427
+    },
+    "US20200091288": {
+     "score": 3.0,
+     "reason": "Focuses on nanosheet FET sidewall and contact engineering; shares some device features but not ferroelectric or gate\u2011last steps.",
+     "final": 0.419
+    },
+    "US20170222008": {
+     "score": 4.0,
+     "reason": "covers semiconductor device fabrication and silicide formation but lacks ferroelectric gate-last specifics",
+     "final": 0.475
+    }
+   },
+   "version": 2,
+   "tokens": 7698,
+   "llm_calls": 5,
+   "seconds": 55.9,
+   "error": null
+  },
+  {
+   "case_id": "14725463_c7",
+   "gold": [
+    "US20020160143"
+   ],
+   "ranked": [
+    "US20020160143",
+    "US20070178273",
+    "US20050196583",
+    "US20090313843",
+    "US20140196314",
+    "US20130042865",
+    "US8201748",
+    "US20190088241",
+    "US20130075567",
+    "US20130196596",
+    "US9822539",
+    "US9765923",
+    "US20130310942",
+    "US20070206542",
+    "US20140352704",
+    "US9121242",
+    "US20180173346",
+    "US20060114858",
+    "US8256350",
+    "US20140132856",
+    "US9004417",
+    "US6612310",
+    "US8434492",
+    "US20070091632",
+    "US20130204785",
+    "US6367081",
+    "US20130161756",
+    "US7753826",
+    "US20150238197",
+    "US20170235126",
+    "US20080243082",
+    "US20170053998",
+    "US20050230787",
+    "US20100208500",
+    "US20030093451",
+    "US9693660",
+    "US20110299422",
+    "US20060233112",
+    "US9354421",
+    "US20130153666",
+    "US6600980",
+    "US7689609",
+    "US9033822",
+    "US20130008500",
+    "US20120329640",
+    "US20130322752",
+    "US20140278435",
+    "US10806977",
+    "US8296848",
+    "US20140285973"
+   ],
+   "features": {
+    "problem": "Conventional touch\u2011fastener loop materials either lack sufficient strength (tenacity) or are too dense, leading to poor flexibility, bulk, and reduced hook\u2011engagement performance. The invention provides a lightweight, low\u2011density loop material that retains high tensile strength, improving durability and fastening reliability while minimizing material thickness and weight.",
+    "features": [
+     "A non\u2011woven web of fibers forming a base layer and a field of hook\u2011engageable loops extending outward from one broad side of the base.",
+     "Fibers are distributed to achieve a Loop Loft Density between 0.6 and 1.3\u202fg/in\u00b3, providing low bulk while maintaining loop structure.",
+     "Critical Fiber Volume Percentage is controlled within 20\u202f%\u201360\u202f% to balance strength and openness of the loop field.",
+     "Maximum Fiber Volumetric Ratio of the loop field is limited to 5\u202f%\u201325\u202f% (preferably 10\u202f%\u201315\u202f%) to ensure adequate spacing for hook engagement.",
+     "Loop fibers possess a tenacity of at least 5\u202fgrams per denier, delivering high tensile strength despite the low\u2011density construction."
+    ]
+   },
+   "queries": [
+    "low density loop fastener nonwoven web",
+    "high tenacity loop fibers touch fastener material",
+    "lightweight hook-engageable loop field tensile strength",
+    "sparse loop loft density nonwoven fastening layer"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20020160143": {
+     "score": 6.0,
+     "reason": "Discloses a non\u2011woven loop material with entangled fibers, matching the main features but lacks the specific tenacity value.",
+     "final": 0.76
+    },
+    "US20050196583": {
+     "score": 5.0,
+     "reason": "Describes a method for forming loop fastener material; shares some features but does not disclose material tenacity.",
+     "final": 0.69
+    },
+    "US20070178273": {
+     "score": 6.0,
+     "reason": "Provides a planar nonwoven base with loop structures, covering the core concept but no tenacity specification.",
+     "final": 0.75
+    },
+    "US20090313843": {
+     "score": 0.0,
+     "reason": "Unrelated picture\u2011hanger device; no relevance to loop fastener material.",
+     "final": 0.298
+    },
+    "US20140196314": {
+     "score": 0.0,
+     "reason": "Spacer textile material unrelated to hook\u2011and\u2011loop loop fasteners.",
+     "final": 0.297
+    },
+    "US20130042865": {
+     "score": 0.0,
+     "reason": "Electronic vaporization device; unrelated technical field.",
+     "final": 0.268
+    },
+    "US8201748": {
+     "score": 0.0,
+     "reason": "Unrelated RFID tag technology, no loop or fiber tenacity.",
+     "final": 0.24
+    },
+    "US20190088241": {
+     "score": 0.0,
+     "reason": "Acoustic fixture, unrelated to textile loop material.",
+     "final": 0.235
+    },
+    "US20130075567": {
+     "score": 0.0,
+     "reason": "Heat\u2011dissipating support apparatus, no relevance to fibers or tenacity.",
+     "final": 0.229
+    },
+    "US20130196596": {
+     "score": 0.0,
+     "reason": "NFC communication device, unrelated to loop fastener material.",
+     "final": 0.203
+    },
+    "US9822539": {
+     "score": 0.0,
+     "reason": "Drain cover assembly, no connection to textile fibers or tenacity.",
+     "final": 0.161
+    }
+   },
+   "version": 2,
+   "tokens": 6596,
+   "llm_calls": 4,
+   "seconds": 49.4,
+   "error": null
+  },
+  {
+   "case_id": "13907313_c15",
+   "gold": [
+    "US20130174703"
+   ],
+   "ranked": [
+    "US10293365",
+    "US20090293060",
+    "US20130114107",
+    "US20060187481",
+    "US20160096318",
+    "US20040184100",
+    "US20200213455",
+    "US20120307288",
+    "US20060279780",
+    "US20180005163",
+    "US20020011707",
+    "US20040098447",
+    "US20140211226",
+    "US20170013169",
+    "US9242776",
+    "US20030050802",
+    "US10542143",
+    "US20080262387",
+    "US10327203",
+    "US20120110572",
+    "US20060165878",
+    "US20150021628",
+    "US20020198954",
+    "US20120133275",
+    "US6728349",
+    "US20090042601",
+    "US20090190914",
+    "US20140278435",
+    "US20190188590",
+    "US20150290411",
+    "US20120331313",
+    "US7781019",
+    "US20150223149",
+    "US8469264",
+    "US20200120738",
+    "US7451194",
+    "US20160072626",
+    "US9822539",
+    "US20140126469",
+    "US20150318939",
+    "US20150188774",
+    "US20070230463",
+    "US20120240591",
+    "US20020013915",
+    "US20070025325",
+    "US20080062211",
+    "US8024678",
+    "US9724561",
+    "US20020095508",
+    "US20130044801"
+   ],
+   "features": {
+    "problem": "Ensuring proper synchronization between a printing unit and a downstream finishing unit by allowing the printing unit to delay starting a print job until a user\u2011defined waiting period has elapsed after receiving a trigger from the finishing unit, thus preventing premature printing and improving workflow coordination.",
+    "features": [
+     "A printing unit configured to receive a print job from a host system.",
+     "A finishing unit that generates a trigger signal indicating readiness to receive printed output.",
+     "A controller that monitors both the receipt of the print job and the trigger from the finishing unit.",
+     "A configurable timer, set by a user, that defines the maximum waiting interval after the print job is received before the trigger must be received.",
+     "Logic to initiate the print job only after the trigger is received within the user\u2011set waiting interval."
+    ]
+   },
+   "queries": [
+    "printing unit delay timer trigger synchronization finishing device",
+    "print job start after downstream ready signal timer",
+    "user configurable wait interval printer finishing unit handshake",
+    "printer controller holds job until finish unit cue"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US10293365": {
+     "score": 1.0,
+     "reason": "Only general printing of patterns, no trigger or user-set wait time",
+     "final": 0.46
+    },
+    "US20130114107": {
+     "score": 1.0,
+     "reason": "User selects device for printing, but no trigger or configurable wait",
+     "final": 0.452
+    },
+    "US20160096318": {
+     "score": 1.0,
+     "reason": "3D printing with user-defined material, unrelated to trigger timing",
+     "final": 0.426
+    },
+    "US20200213455": {
+     "score": 1.0,
+     "reason": "Prints images from a messaging timeline, no trigger or wait setting",
+     "final": 0.408
+    },
+    "US20060187481": {
+     "score": 2.0,
+     "reason": "Mentions elapsed time measurement but not user-set wait after job receipt",
+     "final": 0.446
+    },
+    "US20120307288": {
+     "score": 1.0,
+     "reason": "Focuses on driver abstraction, no trigger or user-configurable wait interval",
+     "final": 0.385
+    },
+    "US20060279780": {
+     "score": 1.0,
+     "reason": "only general data output field, no printing or trigger timing",
+     "final": 0.378
+    },
+    "US20040184100": {
+     "score": 2.0,
+     "reason": "printing system context but no user\u2011set wait time or trigger feature",
+     "final": 0.421
+    },
+    "US20090293060": {
+     "score": 3.0,
+     "reason": "job scheduling concept similar, but no printing trigger or user\u2011set delay",
+     "final": 0.454
+    },
+    "US20180005163": {
+     "score": 0.0,
+     "reason": "unrelated employment\u2011resource system",
+     "final": 0.267
+    }
+   },
+   "version": 2,
+   "tokens": 5023,
+   "llm_calls": 4,
+   "seconds": 36.7,
+   "error": null
+  },
+  {
+   "case_id": "16195392_c17",
+   "gold": [
+    "US20140245446",
+    "US20140007222"
+   ],
+   "ranked": [
+    "US20140007222",
+    "US20170302531",
+    "US20030005457",
+    "US20160026442",
+    "US10078656",
+    "US20130166507",
+    "US20110035784",
+    "US20100281107",
+    "US20100017606",
+    "US20160277889",
+    "US7587484",
+    "US20080162527",
+    "US20170364046",
+    "US20030009536",
+    "US8953580",
+    "US20150304506",
+    "US20130269019",
+    "US20110124349",
+    "US20130204785",
+    "US20100269135",
+    "US7444508",
+    "US20160034481",
+    "US20150142986",
+    "US20080181141",
+    "US20050278118",
+    "US20140189808",
+    "US7065674",
+    "US20090282485",
+    "US8443382",
+    "US20090083833",
+    "US20020059457",
+    "US20190215241",
+    "US20070255934",
+    "US20150188774",
+    "US7467333",
+    "US20150364009",
+    "US7475207",
+    "US20040025185",
+    "US20110202453",
+    "US7200595",
+    "US20120240591",
+    "US20130083670",
+    "US7689609",
+    "US8572066",
+    "US20110192820",
+    "US8925049",
+    "US20110212717",
+    "US20040257208",
+    "US20130227683",
+    "US20140094124"
+   ],
+   "features": {
+    "problem": "Enterprises need a reliable way to ensure that confidential or corporate data stored on employee devices can be securely removed remotely (e.g., when a device is lost, stolen, or the user leaves the organization) without requiring the user to manually uninstall applications or access the data.",
+    "features": [
+     "A managed container installed on the client device that maintains a managed cache for storing enterprise content received from a server.",
+     "The client device registers with an application gateway server and can receive targeted remote\u2011wipe notifications addressed to the device or to a specific user.",
+     "Upon receipt of the remote\u2011wipe notification, the managed container autonomously deletes the specified enterprise content from its managed cache.",
+     "The deletion process can also remove any enterprise application associated with the content, all performed without invoking the application itself.",
+     "The remote\u2011wipe operation is executed over a network connection, enabling selective or complete removal of cached data from any registered client device."
+    ]
+   },
+   "queries": [
+    "managed container remote wipe enterprise content",
+    "secure remote deletion of cached corporate data",
+    "application gateway triggered wipe of client cache",
+    "selective enterprise data purge from mobile device"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20140007222": {
+     "score": 7.0,
+     "reason": "discloses a managed container for enterprise apps and ability to delete apps/content",
+     "final": 0.82
+    },
+    "US20030005457": {
+     "score": 1.0,
+     "reason": "only shares generic cache concept, no enterprise wipe functionality",
+     "final": 0.378
+    },
+    "US10078656": {
+     "score": 1.0,
+     "reason": "covers data storage immutability, not deletion of enterprise apps from a managed cache",
+     "final": 0.333
+    },
+    "US20100017606": {
+     "score": 0.0,
+     "reason": "unrelated peer\u2011to\u2011peer orchestration technology",
+     "final": 0.262
+    },
+    "US20160277889": {
+     "score": 0.0,
+     "reason": "focuses on proximity alerts, no managed container or remote wipe",
+     "final": 0.248
+    },
+    "US7587484": {
+     "score": 0.0,
+     "reason": "pertains to client\u2011side logging, not to deleting enterprise content or apps",
+     "final": 0.248
+    },
+    "US20160026442": {
+     "score": 2.0,
+     "reason": "covers software containers but lacks any remote\u2011wipe or deletion of cached applications",
+     "final": 0.365
+    },
+    "US20170302531": {
+     "score": 3.0,
+     "reason": "manages applications via compliance policies, but does not teach deleting cached content on a client",
+     "final": 0.42
+    },
+    "US20110035784": {
+     "score": 1.0,
+     "reason": "focuses on cyber\u2011threat detection with cookies, unrelated to managed containers or remote wipe",
+     "final": 0.3
+    },
+    "US20100281107": {
+     "score": 1.0,
+     "reason": "addresses WebSocket emulation for web apps, no relevance to cache deletion or remote wipe",
+     "final": 0.295
+    },
+    "US20130166507": {
+     "score": 2.0,
+     "reason": "deals with data synchronization, not with managed containers or remote deletion of applications",
+     "final": 0.317
+    }
+   },
+   "version": 2,
+   "tokens": 6028,
+   "llm_calls": 4,
+   "seconds": 45.2,
+   "error": null
+  },
+  {
+   "case_id": "15264805_c22",
+   "gold": [
+    "US8937313"
+   ],
+   "ranked": [
+    "US20120049199",
+    "US8937313",
+    "US20060093807",
+    "US20070194307",
+    "US20100123204",
+    "US20150372104",
+    "US20070187718",
+    "US20170365613",
+    "US20200091288",
+    "US20130221307",
+    "US20180301531",
+    "US20150155170",
+    "US20120329252",
+    "US20150129939",
+    "US20100140595",
+    "US20170148947",
+    "US20130089956",
+    "US20140138745",
+    "US20080230832",
+    "US20050117094",
+    "US20120127412",
+    "US20020140891",
+    "US20120056245",
+    "US20160035856",
+    "US20170125806",
+    "US20180013136",
+    "US8268484",
+    "US20170222008",
+    "US20110151677",
+    "US20140049449",
+    "US20160365567",
+    "US20090256223",
+    "US20060205141",
+    "US20110057926",
+    "US20130084682",
+    "US9608262",
+    "US20120235156",
+    "US20090040802",
+    "US20190348424",
+    "US6504208",
+    "US10030292",
+    "US20150009108",
+    "US20070035649",
+    "US20100237397",
+    "US20050230787",
+    "US20140152934",
+    "US20080090323",
+    "US6605874",
+    "US20110057232",
+    "US20070241378"
+   ],
+   "features": {
+    "problem": "Conventional polycrystalline silicon TFTs require separate high\u2011temperature doping steps to create low\u2011resistance source/drain regions, which increase process complexity, thermal budget, and can degrade device uniformity and performance.",
+    "features": [
+     "A doped buffer layer is formed directly on the substrate to serve as a dopant source.",
+     "An amorphous silicon layer is deposited on the doped buffer layer.",
+     "A thermal annealing step simultaneously crystallizes the amorphous silicon into polycrystalline silicon and out\u2011diffuses dopants from the buffer into the poly\u2011Si, forming the source and drain regions in\u2011situ.",
+     "The buffer layer is implemented as a single\u2011layer structure, eliminating the need for multi\u2011layer buffer stacks.",
+     "A gate insulating layer and a gate electrode are subsequently formed over the polycrystalline silicon, defining the channel between the doped source and drain regions."
+    ]
+   },
+   "queries": [
+    "doped buffer layer polycrystalline silicon TFT fabrication",
+    "in situ source drain formation amorphous silicon anneal",
+    "single layer dopant source thin film transistor",
+    "thermal diffusion dopants poly\u2011Si TFT process"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20060093807": {
+     "score": 1.0,
+     "reason": "Only mentions a buffer layer in a thermal resistive structure, unrelated to TFT fabrication.",
+     "final": 0.46
+    },
+    "US20120049199": {
+     "score": 7.0,
+     "reason": "Discloses the core TFT fabrication steps including a buffer layer, amorphous Si, and poly\u2011Si formation.",
+     "final": 0.799
+    },
+    "US20170365613": {
+     "score": 0.0,
+     "reason": "Pertains to 3\u2011D memory with germanium channels; no relevance to poly\u2011Si TFT or buffer layer.",
+     "final": 0.348
+    },
+    "US20150372104": {
+     "score": 1.0,
+     "reason": "Describes a GAA FET; lacks any buffer\u2011layer detail relevant to the claim.",
+     "final": 0.381
+    },
+    "US20070187718": {
+     "score": 1.0,
+     "reason": "HEMT device with a buffer layer, but unrelated to thin\u2011film transistor method.",
+     "final": 0.378
+    },
+    "US8937313": {
+     "score": 4.0,
+     "reason": "Shows a buffer layer and hydrogenated poly\u2011Si layer, but does not specify a single\u2011layer buffer as required.",
+     "final": 0.553
+    },
+    "US20070194307": {
+     "score": 2.0,
+     "reason": "Only discloses TFTs in an OLED device; no buffer layer described.",
+     "final": 0.421
+    },
+    "US20100123204": {
+     "score": 2.0,
+     "reason": "Describes polysilicon layer formation but does not disclose a buffer layer.",
+     "final": 0.408
+    },
+    "US20130221307": {
+     "score": 0.0,
+     "reason": "Unrelated resistive memory technology; no TFT or buffer layer.",
+     "final": 0.283
+    },
+    "US20200091288": {
+     "score": 1.0,
+     "reason": "Covers nanosheet transistors; no mention of a buffer layer.",
+     "final": 0.341
+    }
+   },
+   "version": 2,
+   "tokens": 6676,
+   "llm_calls": 4,
+   "seconds": 50.2,
+   "error": null
+  },
+  {
+   "case_id": "17629809_c11",
+   "gold": [
+    "US20100199343",
+    "US20100138564"
+   ],
+   "ranked": [
+    "US20100138564",
+    "US20100199343",
+    "US20140143545",
+    "US20070170239",
+    "US20080001730",
+    "US10616382",
+    "US20040152982",
+    "US8371709",
+    "US20150183498",
+    "US20100322076",
+    "US6694331",
+    "US20110009824",
+    "US20120101769",
+    "US20180126147",
+    "US20130027273",
+    "US20060152484",
+    "US9801166",
+    "US20060065870",
+    "US10030292",
+    "US20190182531",
+    "US20180310283",
+    "US20110159324",
+    "US20170267105",
+    "US20130158927",
+    "US20130083670",
+    "US20160174069",
+    "US11142813",
+    "US20100276132",
+    "US9808775",
+    "US20100018174",
+    "US9656806",
+    "US20190049314",
+    "US7992020",
+    "US20120175969",
+    "US20050029867",
+    "US20060235785",
+    "US20200073467",
+    "US20030078540",
+    "US8111147",
+    "US20150207586",
+    "US20130162056",
+    "US9319911",
+    "US20170106892",
+    "US20180288694",
+    "US20120123711",
+    "US20120154588",
+    "US8484608",
+    "US7345454",
+    "US20060190608",
+    "US10326358"
+   ],
+   "features": {
+    "problem": "In conventional computers and peripherals, USB ports have fixed, static capabilities (e.g., power delivery limits, data rates, and role assignments) that cannot be dynamically re\u2011configured to match the needs of different attached devices, leading to inefficient power usage, incompatibility with newer USB standards, and the inability to safely share limited power resources among multiple high\u2011draw devices.",
+    "features": [
+     "A programmable USB port controller that monitors the connection state of each USB port and reads the attached device\u2019s capability descriptors (e.g., USB Power Delivery, USB 3.x, or legacy USB specifications).",
+     "A capability\u2011assignment engine, implemented in firmware or hardware logic, that maps the detected device capabilities to a set of port configuration parameters such as voltage level, current limit, data lane activation, and host/device role.",
+     "Dynamic re\u2011allocation circuitry that can adjust power delivery (e.g., switch between 5\u202fV\u202f0.5\u202fA, 5\u202fV\u202f1.5\u202fA, 9\u202fV, 12\u202fV, or higher PD profiles) and data mode (USB 2.0, USB 3.0, USB 3.1/3.2) on a per\u2011port basis without requiring a system reboot.",
+     "A safety management module that enforces compliance with USB specifications, monitors real\u2011time current draw, and throttles or disables ports when over\u2011current or over\u2011voltage conditions are detected.",
+     "An interface (e.g., ACPI/SMBIOS or OS driver API) that allows the host operating system or management software to query current port capabilities, request capability changes, and receive status notifications."
+    ]
+   },
+   "queries": [
+    "programmable USB port controller dynamic power allocation",
+    "adaptive USB power delivery and data lane management",
+    "reconfigurable USB port firmware capability assignment engine",
+    "smart USB hub voltage current monitoring safety module"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20100138564": {
+     "score": 7.0,
+     "reason": "discloses virtual USB port assignment, a core aspect of the claim",
+     "final": 0.82
+    },
+    "US20080001730": {
+     "score": 0.0,
+     "reason": "unrelated vehicle\u2011child detection technology",
+     "final": 0.316
+    },
+    "US20100199343": {
+     "score": 4.0,
+     "reason": "assigns capabilities to network ports, similar concept but different domain",
+     "final": 0.51
+    },
+    "US8371709": {
+     "score": 0.0,
+     "reason": "hand lamp with lighter port, no relevance to USB capability assignment",
+     "final": 0.266
+    },
+    "US20150183498": {
+     "score": 0.0,
+     "reason": "submersible drone system, unrelated field",
+     "final": 0.255
+    },
+    "US10616382": {
+     "score": 1.0,
+     "reason": "generic port data handling, no specific USB capability assignment",
+     "final": 0.311
+    },
+    "US20140143545": {
+     "score": 4.0,
+     "reason": "discloses secure data transfer to USB devices, but not capability assignment",
+     "final": 0.489
+    },
+    "US20040152982": {
+     "score": 1.0,
+     "reason": "mentions an I/O port in a medical device, no USB capability control",
+     "final": 0.296
+    },
+    "US20100322076": {
+     "score": 0.0,
+     "reason": "focuses on network load balancing and port proxying, unrelated to USB",
+     "final": 0.235
+    },
+    "US20070170239": {
+     "score": 2.0,
+     "reason": "portable storage device (USB\u2011like) but lacks capability assignment features",
+     "final": 0.337
+    },
+    "US6694331": {
+     "score": 0.0,
+     "reason": "concerns IP search organization, no relevance to USB ports",
+     "final": 0.172
+    }
+   },
+   "version": 2,
+   "tokens": 7284,
+   "llm_calls": 4,
+   "seconds": 54.1,
+   "error": null
+  },
+  {
+   "case_id": "14234583_c10",
+   "gold": [
+    "US20070085759"
+   ],
+   "ranked": [
+    "US20070085759",
+    "US20120291847",
+    "US20060080571",
+    "US20120105358",
+    "US20170070624",
+    "US20190012056",
+    "US20110235103",
+    "US20130196596",
+    "US20090303231",
+    "US20120242579",
+    "US20070091274",
+    "US20150183498",
+    "US20070290999",
+    "US20100225607",
+    "US20120199711",
+    "US20090265671",
+    "US7630193",
+    "US20190373127",
+    "US20100315383",
+    "US20140355058",
+    "US20160366273",
+    "US20040019853",
+    "US20090197615",
+    "US20100066926",
+    "US20190026012",
+    "US20100141606",
+    "US8421752",
+    "US6979085",
+    "US20100174583",
+    "US20150358550",
+    "US20020095508",
+    "US20150162865",
+    "US20110202453",
+    "US20170113356",
+    "US20130219345",
+    "US20150045617",
+    "US20050111866",
+    "US20080169339",
+    "US20110243380",
+    "US20060115130",
+    "US20080170776",
+    "US20110252373",
+    "US20110211073",
+    "US20030223043",
+    "US20150241925",
+    "US20180068160",
+    "US20080036659",
+    "US20140111648",
+    "US20100097118",
+    "US20180053792"
+   ],
+   "features": {
+    "problem": "Users of dual\u2011screen devices need an intuitive way to change the display configuration (e.g., from extended to compact mode) without navigating menus; the invention provides a simple gesture\u2011based method to switch the display method based on the device\u2019s folding motion.",
+    "features": [
+     "A dual\u2011screen apparatus whose first and second housings are rotatably connected by a hinge, allowing a first screen state (folded) and a second screen state (extended).",
+     "Sensors or detection means that measure the angle formed between the two screens.",
+     "Logic that determines the current shape of the device from the detected angle and monitors for a specific \u201cfold\u2011and\u2011return\u201d gesture, defined as changing the angle to a predetermined second angle and then returning to the original angle within a set time interval.",
+     "When the fold\u2011and\u2011return gesture is recognized, the system automatically switches the active display method (e.g., from separate\u2011screen mode to unified\u2011screen mode).",
+     "Execution of the display operation on both screens using the newly selected display method."
+    ]
+   },
+   "queries": [
+    "foldable dual-screen device angle gesture display switch",
+    "hinge connected two displays fold\u2011and\u2011return mode change",
+    "rotatable hinge sensor detects angle for screen configuration",
+    "gesture based re\u2011fold operation switches unified screen mode"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20120291847": {
+     "score": 1.0,
+     "reason": "Mechanical pivot of panels only, no screens or angle detection.",
+     "final": 0.46
+    },
+    "US20060080571": {
+     "score": 2.0,
+     "reason": "Single control panel display, unrelated to dual\u2011screen folding.",
+     "final": 0.454
+    },
+    "US20120105358": {
+     "score": 2.0,
+     "reason": "Force\u2011sensing single touch screen, no dual housings or folding.",
+     "final": 0.446
+    },
+    "US20070085759": {
+     "score": 7.0,
+     "reason": "Discloses two displays and a sensor for rotational movement, matching main folding concept.",
+     "final": 0.741
+    },
+    "US20110235103": {
+     "score": 1.0,
+     "reason": "Focuses on web\u2011based screen switching, no dual\u2011screen or hinge mechanism.",
+     "final": 0.379
+    },
+    "US20130196596": {
+     "score": 1.0,
+     "reason": "Single touch screen with NFC, no dual screens or folding operation.",
+     "final": 0.379
+    },
+    "US20090303231": {
+     "score": 1.0,
+     "reason": "only same general touch-screen UI field, no dual-screen or folding",
+     "final": 0.375
+    },
+    "US20070091274": {
+     "score": 0.0,
+     "reason": "unrelated optical projection technology",
+     "final": 0.312
+    },
+    "US20120242579": {
+     "score": 1.0,
+     "reason": "single-screen text input, no angle or folding features",
+     "final": 0.37
+    },
+    "US20170070624": {
+     "score": 2.0,
+     "reason": "display input device but lacks dual-screen, angle detection, folding",
+     "final": 0.428
+    },
+    "US20190012056": {
+     "score": 3.0,
+     "reason": "information processing apparatus with user-state detection, but no dual-screen or fold operation",
+     "final": 0.401
+    },
+    "US20150183498": {
+     "score": 0.0,
+     "reason": "completely unrelated aquatic drone",
+     "final": 0.273
+    }
+   },
+   "version": 2,
+   "tokens": 6180,
+   "llm_calls": 4,
+   "seconds": 46.8,
+   "error": null
+  },
+  {
+   "case_id": "17573169_c15",
+   "gold": [
+    "US20220050620"
+   ],
+   "ranked": [
+    "US20220050620",
+    "US20160034481",
+    "US20080114930",
+    "US20070159897",
+    "US20080215800",
+    "US20130151770",
+    "US20190324903",
+    "US20150095555",
+    "US9037556",
+    "US20130073789",
+    "US7467333",
+    "US20110035784",
+    "US20110099324",
+    "US20120179868",
+    "US20160112328",
+    "US20120011340",
+    "US20180314587",
+    "US9857999",
+    "US8707104",
+    "US7689609",
+    "US8930657",
+    "US20120150824",
+    "US10346374",
+    "US20070016804",
+    "US20070139443",
+    "US20160124814",
+    "US20130268931",
+    "US8682866",
+    "US7831800",
+    "US6694331",
+    "US10733088",
+    "US8429179",
+    "US20140245446",
+    "US20050270299",
+    "US20050283602",
+    "US20070288721",
+    "US20100215333",
+    "US20110282835",
+    "US9883385",
+    "US20100195655",
+    "US20080040553",
+    "US20070266047",
+    "US20150015307",
+    "US20040025108",
+    "US7475207",
+    "US20160063230",
+    "US20140269729",
+    "US20140137131",
+    "US20170006387",
+    "US20160224530"
+   ],
+   "features": {
+    "problem": "When data is updated on a storage device, the original logical block addresses become obsolete, causing stale data to remain in memory and increasing overhead during garbage\u2011collection or other storage\u2011optimization processes. The invention provides a mechanism to efficiently track and invalidate old LBAs, reducing write amplification and simplifying relocation of valid data.",
+    "features": [
+     "A controller that receives updated data and programs the updated data to the memory device.",
+     "An LFS invalidation table where each entry maps a newly written valid logical block address (LBA) to the previously invalidated LBA.",
+     "During a storage\u2011optimization operation, the controller scans the LFS invalidation table to identify LBAs in a source block that have been superseded.",
+     "The controller selects a source block and a destination block, then copies the updated data identified by the invalidation table from the source to the destination.",
+     "The controller also copies non\u2011updated (still valid) data from the source block to the destination block."
+    ]
+   },
+   "queries": [
+    "log structured storage invalidation table mapping old LBA",
+    "controller tracking superseded logical block addresses during garbage collection",
+    "method reducing write amplification by invalidating stale LBAs",
+    "relocation of valid data using LBA invalidation mapping"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20220050620": {
+     "score": 4.0,
+     "reason": "discloses mapping old to new LBA for overwrite but lacks copying of non\u2011updated data",
+     "final": 0.64
+    },
+    "US20080215800": {
+     "score": 2.0,
+     "reason": "same SSD field, no discussion of LFS invalidation or data copying",
+     "final": 0.511
+    },
+    "US20080114930": {
+     "score": 3.0,
+     "reason": "covers cache data movement between volatile and non\u2011volatile memory, but not block\u2011level non\u2011updated copy",
+     "final": 0.557
+    },
+    "US20150095555": {
+     "score": 1.0,
+     "reason": "only thin provisioning allocation, unrelated to copying non\u2011updated data",
+     "final": 0.411
+    },
+    "US20190324903": {
+     "score": 3.0,
+     "reason": "manages moving data between intermediate and main storage, similar concept of data copy",
+     "final": 0.477
+    },
+    "US20160034481": {
+     "score": 5.0,
+     "reason": "snapshot\u2011based replication copies unchanged data, akin to copying non\u2011updated data",
+     "final": 0.574
+    },
+    "US20130073789": {
+     "score": 2.0,
+     "reason": "Only shares general NVM field; no copying or invalidation features.",
+     "final": 0.387
+    },
+    "US7467333": {
+     "score": 1.0,
+     "reason": "Focuses on fault simulation, unrelated to data copying or LFS.",
+     "final": 0.318
+    },
+    "US20130151770": {
+     "score": 4.0,
+     "reason": "Describes remote copying between storage blocks, but lacks invalidation table and non\u2011updated data handling.",
+     "final": 0.491
+    },
+    "US20070159897": {
+     "score": 5.0,
+     "reason": "Covers block replacement and copying data without rewriting unchanged blocks, similar to copying non\u2011updated data.",
+     "final": 0.542
+    },
+    "US9037556": {
+     "score": 3.0,
+     "reason": "Involves log files in a storage system, but does not disclose LFS invalidation or selective data copying.",
+     "final": 0.401
+    }
+   },
+   "version": 2,
+   "tokens": 6864,
+   "llm_calls": 4,
+   "seconds": 50.5,
+   "error": null
+  },
+  {
+   "case_id": "14865565_c14",
+   "gold": [
+    "US20150112182"
+   ],
+   "ranked": [
+    "US20110170781",
+    "US20150112182",
+    "US10635943",
+    "US20170340304",
+    "US20160364862",
+    "US20190258671",
+    "US20110321084",
+    "US20100179812",
+    "US20030179825",
+    "US8676815",
+    "US20040111507",
+    "US8069186",
+    "US10935773",
+    "US20040181461",
+    "US20130230230",
+    "US20130031037",
+    "US10438055",
+    "US20180365529",
+    "US20100138026",
+    "US20090003698",
+    "US20160148104",
+    "US20080138799",
+    "US20210234668",
+    "US9881235",
+    "US20190121979",
+    "US20180234797",
+    "US11743151",
+    "US20190243644",
+    "US8330772",
+    "US20120154588",
+    "US8543576",
+    "US20200098477",
+    "US20070185860",
+    "US20120069007",
+    "US20090318779",
+    "US20130059583",
+    "US20190163896",
+    "US10687300",
+    "US20130310942",
+    "US20090190914",
+    "US20120153135",
+    "US8248928",
+    "US20160301960",
+    "US20130201212",
+    "US20170235126",
+    "US20090009180",
+    "US20040024311",
+    "US20150261070",
+    "US9106432",
+    "US20030036927"
+   ],
+   "features": {
+    "problem": "Existing methods lack a robust way to quantify similarity between medical images acquired with different imaging modalities, especially when the data are noisy and limited labeled pairs are available. This hampers accurate registration, fusion, and analysis of multimodal medical scans.",
+    "features": [
+     "Rigid alignment of the first and second modality image volumes prior to learning.",
+     "A multimodal stacked denoising auto\u2011encoder composed of three denoising auto\u2011encoders.",
+     "Training the first denoising auto\u2011encoder to produce a feature vector from the first\u2011modality image data.",
+     "Training the second denoising auto\u2011encoder to produce a feature vector from the second\u2011modality image data.",
+     "Training the third denoising auto\u2011encoder to fuse the two modality\u2011specific feature vectors into a shared feature representation.",
+     "Initializing and training a deep neural network classifier using the shared feature representation to learn a similarity metric for multimodal image patches."
+    ]
+   },
+   "queries": [
+    "multimodal medical image similarity deep autoencoder",
+    "rigid registration stacked denoising encoder for scans",
+    "cross\u2011modality feature fusion neural network classifier",
+    "learned similarity metric multimodal image patches"
+   ],
+   "rounds": 1,
+   "judged": {
+    "US20150112182": {
+     "score": 2.0,
+     "reason": "General ML on medical images, no multimodal autoencoder.",
+     "final": 0.52
+    },
+    "US20110170781": {
+     "score": 5.0,
+     "reason": "Describes multimodal embeddings for similarity, but not stacked denoising autoencoders.",
+     "final": 0.634
+    },
+    "US10635943": {
+     "score": 3.0,
+     "reason": "Covers denoising autoencoders for image data, but not multimodal stacked architecture.",
+     "final": 0.464
+    },
+    "US20190258671": {
+     "score": 0.0,
+     "reason": "Unrelated video tagging domain.",
+     "final": 0.278
+    },
+    "US20110321084": {
+     "score": 0.0,
+     "reason": "Focuses on video overlay placement, not medical imaging or autoencoders.",
+     "final": 0.276
+    },
+    "US20170340304": {
+     "score": 2.0,
+     "reason": "Deals with multimodal (spectral) CT data, but no autoencoder training.",
+     "final": 0.389
+    },
+    "US20100179812": {
+     "score": 0.0,
+     "reason": "Unrelated voice command recognition, no image or autoencoder content",
+     "final": 0.262
+    },
+    "US20030179825": {
+     "score": 0.0,
+     "reason": "Unrelated image encoding via pattern matching, no autoencoders or multimodal learning",
+     "final": 0.255
+    },
+    "US8676815": {
+     "score": 0.0,
+     "reason": "Unrelated document clustering using suffix trees, no image or autoencoder aspects",
+     "final": 0.248
+    },
+    "US20040111507": {
+     "score": 0.0,
+     "reason": "Unrelated network communication monitoring, no imaging or learning components",
+     "final": 0.233
+    },
+    "US20160364862": {
+     "score": 2.0,
+     "reason": "General image analytics for clinical images, but lacks autoencoder or multimodal training details",
+     "final": 0.327
+    }
+   },
+   "version": 2,
+   "tokens": 6324,
+   "llm_calls": 4,
+   "seconds": 48.5,
+   "error": null
+  }
+ ]
+}
